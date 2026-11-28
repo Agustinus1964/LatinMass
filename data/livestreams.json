@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-11-28T13:50:50.505Z",
+  "lastUpdated": "2026-11-28T21:29:57.038Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "ktgF75yi-Rk",
-          "title": "The Blessed Virgin Mary on Saturday",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/ktgF75yi-Rk/mqdefault.jpg?v=4d",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "Ix8aAxItITc",
           "title": "Simple I Vespers - First Sunday of Advent - 11/28/26",
@@ -57,6 +48,33 @@
           "thumbnail": "https://i.ytimg.com/vi/2CK0sb4CXME/mqdefault.jpg?v=6b0973bb",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T12:20:00Z"
+        },
+        {
+          "id": "oZj_PCpEAMY",
+          "title": "Solemn High Mass - First Sunday of Advent - 11/29/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/oZj_PCpEAMY/mqdefault.jpg?v=6b0973c3",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T15:00:00Z"
+        },
+        {
+          "id": "fpmnuaWwK60",
+          "title": "Vesper und Sakramentsandacht - 1. Adventssonntag - 29. November 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/fpmnuaWwK60/mqdefault.jpg?v=6b03403b",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T16:30:00Z"
+        },
+        {
+          "id": "-4Z8yYewiXg",
+          "title": "I Sunday of Advent | November 29th",
+          "channel": "Our Lady of the Angels",
+          "channelId": "UC9YlPkoxPrcjbqH6fL-sJ7g",
+          "thumbnail": "https://i.ytimg.com/vi/-4Z8yYewiXg/mqdefault.jpg?v=6b0b257a",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T18:00:00Z"
         }
       ]
     },
@@ -71,42 +89,6 @@
           "thumbnail": "https://i.ytimg.com/vi/X-Q-WG3yRM8/mqdefault.jpg?v=6af78cdd",
           "status": "live",
           "scheduledTime": null
-        },
-        {
-          "id": "BIukPbZ6gm8",
-          "title": "Saturday 9 AM Traditional Catholic Mass 11/28/2026",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/BIukPbZ6gm8/mqdefault.jpg?v=6b07828a",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-28T13:58:00Z"
-        },
-        {
-          "id": "CTFelkF6pDM",
-          "title": "Live Stream Holy Mass from Cleveland USA (Saturday of Our Lady)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/CTFelkF6pDM/mqdefault.jpg?v=6b0a1bb0",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-28T14:00:00Z"
-        },
-        {
-          "id": "fbnEry36lc0",
-          "title": "ADVENT REFLECTIONS SERIES 2026: PART I",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/fbnEry36lc0/mqdefault.jpg?v=6ad642fd",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-28T14:00:00Z"
-        },
-        {
-          "id": "4KIklDvJZJ8",
-          "title": "[Diffusion privée] Mariage de Yuliana & Dylan",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/4KIklDvJZJ8/mqdefault.jpg?v=6b0aa661",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-28T14:30:00Z"
         },
         {
           "id": "-lbsRs19HU8",
@@ -143,6 +125,42 @@
           "thumbnail": "https://i.ytimg.com/vi/OVBs521FSFU/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T11:00:00Z"
+        },
+        {
+          "id": "PhwAq7QW9VY",
+          "title": "Live Streamm Holy Mass (Low) from Cleveland USA (The First Sunday of Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/PhwAq7QW9VY/mqdefault.jpg?v=6b0afc5f",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T13:00:00Z"
+        },
+        {
+          "id": "s4OwOfgUVbM",
+          "title": "Live Stream Holy Mass (High) from Cleveland USA (The First Sunday of Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/s4OwOfgUVbM/mqdefault.jpg?v=6b0afca1",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T15:30:00Z"
+        },
+        {
+          "id": "pxsZI51wAZk",
+          "title": "FIRST SUNDAY OF ADVENT, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/pxsZI51wAZk/mqdefault.jpg?v=6afc655e",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T16:30:00Z"
+        },
+        {
+          "id": "F6ZTDbDr7T4",
+          "title": "Vespers and Benediction - 1st Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/F6ZTDbDr7T4/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T17:00:00Z"
         }
       ]
     }
