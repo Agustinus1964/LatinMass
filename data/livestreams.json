@@ -1,54 +1,9 @@
 {
-  "lastUpdated": "2026-11-29T11:26:44.246Z",
+  "lastUpdated": "2026-11-29T19:28:51.985Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "xaVqvjCFd6w",
-          "title": "First Sunday of Advent",
-          "channel": "SSPX Scotland",
-          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
-          "thumbnail": "https://i.ytimg.com/vi/xaVqvjCFd6w/mqdefault.jpg?v=6",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "2CK0sb4CXME",
-          "title": "Low Mass - First Sunday of Advent - 11/29/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/2CK0sb4CXME/mqdefault.jpg?v=6b0973bb",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T12:20:00Z"
-        },
-        {
-          "id": "oZj_PCpEAMY",
-          "title": "Solemn High Mass - First Sunday of Advent - 11/29/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/oZj_PCpEAMY/mqdefault.jpg?v=6b0973c3",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T15:00:00Z"
-        },
-        {
-          "id": "fpmnuaWwK60",
-          "title": "Vesper und Sakramentsandacht - 1. Adventssonntag - 29. November 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/fpmnuaWwK60/mqdefault.jpg?v=6b03403b",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T16:30:00Z"
-        },
-        {
-          "id": "-4Z8yYewiXg",
-          "title": "I Sunday of Advent | November 29th",
-          "channel": "Our Lady of the Angels",
-          "channelId": "UC9YlPkoxPrcjbqH6fL-sJ7g",
-          "thumbnail": "https://i.ytimg.com/vi/-4Z8yYewiXg/mqdefault.jpg?v=6b0b257a",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T18:00:00Z"
-        },
         {
           "id": "LLIEZ71bkjc",
           "title": "Simple II Vespers - First Sunday of Advent - 11/29/26",
@@ -66,6 +21,24 @@
           "thumbnail": "https://i.ytimg.com/vi/A36U4q2Xnjk/mqdefault.jpg?v=6b0973d5",
           "status": "upcoming",
           "scheduledTime": "2026-11-30T01:45:00Z"
+        },
+        {
+          "id": "UfwRxMarnBA",
+          "title": "Sung Mass - St. Andrew the Apostle - 11/30/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/UfwRxMarnBA/mqdefault.jpg?v=6b0a315b",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-30T11:50:00Z"
+        },
+        {
+          "id": "BY2qLMww3Rs",
+          "title": "Mon. Nov. 30, 2026   -   St. Andrew, Apostle",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/BY2qLMww3Rs/mqdefault.jpg?v=6b0a39d3",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-30T12:15:00Z"
         }
       ]
     },
@@ -73,94 +46,40 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "CorEjQk2IAA",
-          "title": "Sunday, 29 November 2026 - 1st Sunday of Advent",
+          "id": "i27zOJW98uw",
+          "title": "Sunday 1:30 PM Catholic Mass 11/29/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/i27zOJW98uw/mqdefault.jpg?v=6b0348bb",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "UrcIdoVHbWQ",
+          "title": "Santo Sacrificio de la Misa. Cantada 11:am. 29 de noviembre 2026. Primer domingo de Adviento.",
+          "channel": "FSSP en MEXICO - Oficial",
+          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
+          "thumbnail": "https://i.ytimg.com/vi/UrcIdoVHbWQ/mqdefault.jpg?v=c",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "lvgSIe722tI",
+          "title": "Monday, 30 November 2026 - Saint Andrew",
           "channel": "Sacred Heart Church - Limerick - ICKSP",
           "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/CorEjQk2IAA/mqdefault.jpg?v=6b05729d",
-          "status": "live",
-          "scheduledTime": null
+          "thumbnail": "https://i.ytimg.com/vi/lvgSIe722tI/mqdefault.jpg?v=6b0572c7",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-30T18:00:00Z"
         },
         {
-          "id": "OVBs521FSFU",
-          "title": "11am — 1st Sunday of Advent",
+          "id": "iGgO5SZyG1k",
+          "title": "Monday",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/OVBs521FSFU/mqdefault.jpg?v=6",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "wwC9iP2OPjQ",
-          "title": "Sainte messe du premier dimanche de l'Avent - AD TE LEVAVI",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/wwC9iP2OPjQ/mqdefault.jpg?v=6b0b7ad1",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "d5AA3bfNNKM",
-          "title": "Missa rezada - I Domingo do Advento - 2026",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/d5AA3bfNNKM/mqdefault.jpg?v=6b0bfdde",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "PhwAq7QW9VY",
-          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The First Sunday of Advent)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/PhwAq7QW9VY/mqdefault.jpg?v=6b0afc5f",
+          "thumbnail": "https://i.ytimg.com/vi/iGgO5SZyG1k/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-11-29T13:00:00Z"
-        },
-        {
-          "id": "s4OwOfgUVbM",
-          "title": "Live Stream Holy Mass (High) from Cleveland USA (The First Sunday of Advent)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/s4OwOfgUVbM/mqdefault.jpg?v=6b0afca1",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T15:30:00Z"
-        },
-        {
-          "id": "pxsZI51wAZk",
-          "title": "FIRST SUNDAY OF ADVENT, 2026",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/pxsZI51wAZk/mqdefault.jpg?v=6afc655e",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T16:30:00Z"
-        },
-        {
-          "id": "Qgq-_7n3Yag",
-          "title": "Premières vêpres de la fête de saint André, Apôtre - UNUS EX DUOBUS",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/Qgq-_7n3Yag/mqdefault.jpg?v=6b0b7f40",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T16:45:00Z"
-        },
-        {
-          "id": "F6ZTDbDr7T4",
-          "title": "Vespers and Benediction - 1st Sunday of Advent",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/F6ZTDbDr7T4/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T17:00:00Z"
-        },
-        {
-          "id": "xMs7KY35m_c",
-          "title": "Cast off the Works of Darkness",
-          "channel": "ICKSP",
-          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
-          "thumbnail": "https://i.ytimg.com/vi/xMs7KY35m_c/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T19:00:00Z"
+          "scheduledTime": "2026-11-30T18:00:00Z"
         }
       ]
     }
