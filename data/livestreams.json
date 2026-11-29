@@ -1,26 +1,17 @@
 {
-  "lastUpdated": "2026-11-28T21:29:57.038Z",
+  "lastUpdated": "2026-11-29T02:33:12.700Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "Ix8aAxItITc",
-          "title": "Simple I Vespers - First Sunday of Advent - 11/28/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/Ix8aAxItITc/mqdefault.jpg?v=6b08e695",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-28T23:50:00Z"
-        },
-        {
-          "id": "cLLmLA54jEM",
-          "title": "Compline - 11/28/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/cLLmLA54jEM/mqdefault.jpg?v=6b08e69c",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T01:45:00Z"
+          "id": "CgK1GB6J25Q",
+          "title": "Sung Mass - 1st Sunday of Advent",
+          "channel": "SSPX District of Asia",
+          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
+          "thumbnail": "https://i.ytimg.com/vi/CgK1GB6J25Q/mqdefault.jpg?v=69b6b58d",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "RuJRHOaYq3c",
@@ -30,6 +21,15 @@
           "thumbnail": "https://i.ytimg.com/vi/RuJRHOaYq3c/mqdefault.jpg?v=6b03401c",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T08:30:00Z"
+        },
+        {
+          "id": "CFnZRCKOLNQ",
+          "title": "I Domenica d'Avvento - Santa Messa cantata - FSSPX Italia",
+          "channel": "FSSPX Italia",
+          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
+          "thumbnail": "https://i.ytimg.com/vi/CFnZRCKOLNQ/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T09:25:00Z"
         },
         {
           "id": "xaVqvjCFd6w",
@@ -75,21 +75,30 @@
           "thumbnail": "https://i.ytimg.com/vi/-4Z8yYewiXg/mqdefault.jpg?v=6b0b257a",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T18:00:00Z"
+        },
+        {
+          "id": "LLIEZ71bkjc",
+          "title": "Simple II Vespers - First Sunday of Advent - 11/29/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/LLIEZ71bkjc/mqdefault.jpg?v=6b0973cc",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T22:00:00Z"
+        },
+        {
+          "id": "A36U4q2Xnjk",
+          "title": "Compline - 11/29/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/A36U4q2Xnjk/mqdefault.jpg?v=6b0973d5",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-30T01:45:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "X-Q-WG3yRM8",
-          "title": "7am Mass, Rosary, 9am Mass. Our Lady on Saturday. IV. November 28, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/X-Q-WG3yRM8/mqdefault.jpg?v=6af78cdd",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "-lbsRs19HU8",
           "title": "8am — 1st Sunday of Advent",
@@ -107,6 +116,15 @@
           "thumbnail": "https://i.ytimg.com/vi/BIB-SV4MmQg/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T09:30:00Z"
+        },
+        {
+          "id": "wwC9iP2OPjQ",
+          "title": "Sainte messe du premier dimanche de l'Avent - AD TE LEVAVI",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/wwC9iP2OPjQ/mqdefault.jpg?v=6b0b7ad1",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T10:00:00Z"
         },
         {
           "id": "CorEjQk2IAA",
@@ -152,6 +170,15 @@
           "thumbnail": "https://i.ytimg.com/vi/pxsZI51wAZk/mqdefault.jpg?v=6afc655e",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T16:30:00Z"
+        },
+        {
+          "id": "Qgq-_7n3Yag",
+          "title": "Premières vêpres de la fête de saint André, Apôtre - UNUS EX DUOBUS",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/Qgq-_7n3Yag/mqdefault.jpg?v=6b0b7f40",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T16:45:00Z"
         },
         {
           "id": "F6ZTDbDr7T4",
