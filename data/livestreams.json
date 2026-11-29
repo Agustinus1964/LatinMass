@@ -1,44 +1,17 @@
 {
-  "lastUpdated": "2026-11-29T02:33:12.700Z",
+  "lastUpdated": "2026-11-29T11:26:44.246Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "CgK1GB6J25Q",
-          "title": "Sung Mass - 1st Sunday of Advent",
-          "channel": "SSPX District of Asia",
-          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
-          "thumbnail": "https://i.ytimg.com/vi/CgK1GB6J25Q/mqdefault.jpg?v=69b6b58d",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "RuJRHOaYq3c",
-          "title": "Amt - 1. Adventssonntag - 29. November 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/RuJRHOaYq3c/mqdefault.jpg?v=6b03401c",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T08:30:00Z"
-        },
-        {
-          "id": "CFnZRCKOLNQ",
-          "title": "I Domenica d'Avvento - Santa Messa cantata - FSSPX Italia",
-          "channel": "FSSPX Italia",
-          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
-          "thumbnail": "https://i.ytimg.com/vi/CFnZRCKOLNQ/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T09:25:00Z"
-        },
-        {
           "id": "xaVqvjCFd6w",
           "title": "First Sunday of Advent",
           "channel": "SSPX Scotland",
           "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
-          "thumbnail": "https://i.ytimg.com/vi/xaVqvjCFd6w/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T11:00:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/xaVqvjCFd6w/mqdefault.jpg?v=6",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "2CK0sb4CXME",
@@ -100,22 +73,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "-lbsRs19HU8",
-          "title": "8am — 1st Sunday of Advent",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/-lbsRs19HU8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T08:00:00Z"
+          "id": "CorEjQk2IAA",
+          "title": "Sunday, 29 November 2026 - 1st Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/CorEjQk2IAA/mqdefault.jpg?v=6b05729d",
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "BIB-SV4MmQg",
-          "title": "9:30am — 1st Sunday of Advent",
+          "id": "OVBs521FSFU",
+          "title": "11am — 1st Sunday of Advent",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/BIB-SV4MmQg/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T09:30:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/OVBs521FSFU/mqdefault.jpg?v=6",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "wwC9iP2OPjQ",
@@ -123,30 +96,21 @@
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
           "thumbnail": "https://i.ytimg.com/vi/wwC9iP2OPjQ/mqdefault.jpg?v=6b0b7ad1",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T10:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "CorEjQk2IAA",
-          "title": "Sunday, 29 November 2026 - 1st Sunday of Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/CorEjQk2IAA/mqdefault.jpg?v=6b05729d",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T10:30:00Z"
-        },
-        {
-          "id": "OVBs521FSFU",
-          "title": "11am — 1st Sunday of Advent",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/OVBs521FSFU/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-29T11:00:00Z"
+          "id": "d5AA3bfNNKM",
+          "title": "Missa rezada - I Domingo do Advento - 2026",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/d5AA3bfNNKM/mqdefault.jpg?v=6b0bfdde",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "PhwAq7QW9VY",
-          "title": "Live Streamm Holy Mass (Low) from Cleveland USA (The First Sunday of Advent)",
+          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The First Sunday of Advent)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
           "thumbnail": "https://i.ytimg.com/vi/PhwAq7QW9VY/mqdefault.jpg?v=6b0afc5f",
@@ -188,6 +152,15 @@
           "thumbnail": "https://i.ytimg.com/vi/F6ZTDbDr7T4/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-11-29T17:00:00Z"
+        },
+        {
+          "id": "xMs7KY35m_c",
+          "title": "Cast off the Works of Darkness",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/xMs7KY35m_c/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-11-29T19:00:00Z"
         }
       ]
     }
