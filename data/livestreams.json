@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-11-30T01:32:50.773Z",
+  "lastUpdated": "2026-11-30T10:58:34.031Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "yRIWK_XW18I",
-          "title": "Saint Andrew, apostle",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/yRIWK_XW18I/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-11-30T07:15:00Z"
-        },
         {
           "id": "UfwRxMarnBA",
           "title": "Sung Mass - St. Andrew the Apostle - 11/30/26",
@@ -39,12 +30,30 @@
           "thumbnail": "https://i.ytimg.com/vi/bB71nidKgD4/mqdefault.jpg?v=6b0a3162",
           "status": "upcoming",
           "scheduledTime": "2026-12-01T00:00:00Z"
+        },
+        {
+          "id": "5eV54Q8pVRU",
+          "title": "Compline - 11/30/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/5eV54Q8pVRU/mqdefault.jpg?v=6b0a316c",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-01T01:45:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
+        {
+          "id": "v0b1nB8ISAU",
+          "title": "Monday 6 AM Traditional Catholic Mass 11/30/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/v0b1nB8ISAU/mqdefault.jpg?v=6b042975",
+          "status": "live",
+          "scheduledTime": null
+        },
         {
           "id": "lvgSIe722tI",
           "title": "Monday, 30 November 2026 - Saint Andrew",
