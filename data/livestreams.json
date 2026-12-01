@@ -1,54 +1,9 @@
 {
-  "lastUpdated": "2026-11-30T23:58:00.017Z",
+  "lastUpdated": "2026-12-01T15:09:00.691Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "geI1F63LBdA",
-          "title": "Pontifical First Vespers - Dedication of the Richmond Cathedral -  - 11/30/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/geI1F63LBdA/mqdefault.jpg?v=6b0e0a18",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "QN6HN6qevFc",
-          "title": "Hl. Messe - 01. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/QN6HN6qevFc/mqdefault.jpg?v=6b0dcb83",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-01T06:15:00Z"
-        },
-        {
-          "id": "wBD8e8iNlXY",
-          "title": "St. Edmund Campion and Companions, Priests and Martyrs",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/wBD8e8iNlXY/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-01T07:15:00Z"
-        },
-        {
-          "id": "rLsh5_eSWFE",
-          "title": "Solemn High Mass - Dedication of the Richmond Cathedral - 12/1/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/rLsh5_eSWFE/mqdefault.jpg?v=6b0d731c",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-01T11:50:00Z"
-        },
-        {
-          "id": "MJFVqWv76P8",
-          "title": "Tues. Dec. 1, 2026   -   Ferial Day of Advent",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/MJFVqWv76P8/mqdefault.jpg?v=6b0a3aa8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-01T12:15:00Z"
-        },
         {
           "id": "Kp-1cyLW5gM",
           "title": "Rosenkranz und Rorate - 01. Dezember 2026",
@@ -57,21 +12,57 @@
           "thumbnail": "https://i.ytimg.com/vi/Kp-1cyLW5gM/mqdefault.jpg?v=6b0dcbb1",
           "status": "upcoming",
           "scheduledTime": "2026-12-01T17:00:00Z"
+        },
+        {
+          "id": "4g0Y5jgGE_w",
+          "title": "Solemn II Vespers - Dedication of the Richmond Cathedral - 12/1/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/4g0Y5jgGE_w/mqdefault.jpg?v=6b0ec589",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-01T23:30:00Z"
+        },
+        {
+          "id": "gT2ljsitg-c",
+          "title": "Compline - 12/1/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/gT2ljsitg-c/mqdefault.jpg?v=6b0cbc98",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-02T01:45:00Z"
+        },
+        {
+          "id": "caf0j4_YDiA",
+          "title": "Hl. Messe - hl. Bibiana - 02. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/caf0j4_YDiA/mqdefault.jpg?v=6b0dcbd4",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-02T06:15:00Z"
+        },
+        {
+          "id": "xEnmAfyf03o",
+          "title": "Low Mass - St. Bibiana, Virgin and Martyr - 12/2/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/xEnmAfyf03o/mqdefault.jpg?v=6b0d7323",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-02T12:15:00Z"
+        },
+        {
+          "id": "ui4JiKex_LI",
+          "title": "Wed. Dec. 2, 2026   -   St. Bibiana, Virgin and Martyr    -    Ferial Day of Advent",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/ui4JiKex_LI/mqdefault.jpg?v=6b0a3bb8",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-02T12:15:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "LALjOVJD4Yw",
-          "title": "Live Stream Holy Mass from Cleveland USA (Saint Andrew, Apostle)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/LALjOVJD4Yw/mqdefault.jpg?v=6b0c7681",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "tKJb2Fu-XMM",
           "title": "Tuesday, 1 December 2026 - Mass of the 1st Sunday of Advent",
@@ -89,6 +80,15 @@
           "thumbnail": "https://i.ytimg.com/vi/sKrjh0pkxWw/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-01T18:00:00Z"
+        },
+        {
+          "id": "MFYNpvLs3Lo",
+          "title": "Live Stream Holy Mass from Cleveland USA (Feria of Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/MFYNpvLs3Lo/mqdefault.jpg?v=6b0e1b9a",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-01T23:30:00Z"
         }
       ]
     }
