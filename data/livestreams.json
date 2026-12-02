@@ -1,62 +1,62 @@
 {
-  "lastUpdated": "2026-12-01T15:09:00.691Z",
+  "lastUpdated": "2026-12-02T13:10:35.714Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "Kp-1cyLW5gM",
-          "title": "Rosenkranz und Rorate - 01. Dezember 2026",
+          "id": "aqXma-9oEM0",
+          "title": "Rosenkranz und hl. Messe - hl. Bibiana - 02. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/Kp-1cyLW5gM/mqdefault.jpg?v=6b0dcbb1",
+          "thumbnail": "https://i.ytimg.com/vi/aqXma-9oEM0/mqdefault.jpg?v=6b0dcbed",
           "status": "upcoming",
-          "scheduledTime": "2026-12-01T17:00:00Z"
+          "scheduledTime": "2026-12-02T17:00:00Z"
         },
         {
-          "id": "4g0Y5jgGE_w",
-          "title": "Solemn II Vespers - Dedication of the Richmond Cathedral - 12/1/26",
+          "id": "5qFb14QF3Bs",
+          "title": "Rosary - 12/2/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/4g0Y5jgGE_w/mqdefault.jpg?v=6b0ec589",
+          "thumbnail": "https://i.ytimg.com/vi/5qFb14QF3Bs/mqdefault.jpg?v=6b0d732a",
           "status": "upcoming",
-          "scheduledTime": "2026-12-01T23:30:00Z"
+          "scheduledTime": "2026-12-03T00:00:00Z"
         },
         {
-          "id": "gT2ljsitg-c",
-          "title": "Compline - 12/1/26",
+          "id": "eEEhJZ-n1xY",
+          "title": "Compline - 12/2/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/gT2ljsitg-c/mqdefault.jpg?v=6b0cbc98",
+          "thumbnail": "https://i.ytimg.com/vi/eEEhJZ-n1xY/mqdefault.jpg?v=6b0d7334",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T01:45:00Z"
+          "scheduledTime": "2026-12-03T01:45:00Z"
         },
         {
-          "id": "caf0j4_YDiA",
-          "title": "Hl. Messe - hl. Bibiana - 02. Dezember 2026",
+          "id": "PrvQ24j79so",
+          "title": "Hl. Messe - hl. Franz-Xaver - 03. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/caf0j4_YDiA/mqdefault.jpg?v=6b0dcbd4",
+          "thumbnail": "https://i.ytimg.com/vi/PrvQ24j79so/mqdefault.jpg?v=6b0dcc12",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T06:15:00Z"
+          "scheduledTime": "2026-12-03T06:15:00Z"
         },
         {
-          "id": "xEnmAfyf03o",
-          "title": "Low Mass - St. Bibiana, Virgin and Martyr - 12/2/26",
+          "id": "K2YAgvMmcfU",
+          "title": "Sung Mass - First Thursday - Our Lord Jesus Christ Eternal High Priest - 12/3/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/xEnmAfyf03o/mqdefault.jpg?v=6b0d7323",
+          "thumbnail": "https://i.ytimg.com/vi/K2YAgvMmcfU/mqdefault.jpg?v=6b0eb521",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T12:15:00Z"
+          "scheduledTime": "2026-12-03T11:50:00Z"
         },
         {
-          "id": "ui4JiKex_LI",
-          "title": "Wed. Dec. 2, 2026   -   St. Bibiana, Virgin and Martyr    -    Ferial Day of Advent",
+          "id": "eKIO94B5g1k",
+          "title": "Thur. Dec. 3, 2026    -    St. Francis Xavier,  Confessor    -    Ferial Day of Advent",
           "channel": "Transfiguration Church SSPX",
           "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/ui4JiKex_LI/mqdefault.jpg?v=6b0a3bb8",
+          "thumbnail": "https://i.ytimg.com/vi/eKIO94B5g1k/mqdefault.jpg?v=6b0a3ca8",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T12:15:00Z"
+          "scheduledTime": "2026-12-03T12:15:00Z"
         }
       ]
     },
@@ -64,31 +64,49 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "tKJb2Fu-XMM",
-          "title": "Tuesday, 1 December 2026 - Mass of the 1st Sunday of Advent",
+          "id": "pIMOqd62JEY",
+          "title": "Wednesday 8 AM Traditional Catholic Mass 12/02/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/pIMOqd62JEY/mqdefault.jpg?v=6b06ed81",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "jw5rYqqVT_E",
+          "title": "Wednesday, 2 December 2026 - Saint Bibiana",
           "channel": "Sacred Heart Church - Limerick - ICKSP",
           "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/tKJb2Fu-XMM/mqdefault.jpg?v=6b0572f6",
+          "thumbnail": "https://i.ytimg.com/vi/jw5rYqqVT_E/mqdefault.jpg?v=6b05731a",
           "status": "upcoming",
-          "scheduledTime": "2026-12-01T18:00:00Z"
+          "scheduledTime": "2026-12-02T18:00:00Z"
         },
         {
-          "id": "sKrjh0pkxWw",
-          "title": "Tuesday",
+          "id": "TbNxKrbrSOs",
+          "title": "Wednesday",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/sKrjh0pkxWw/mqdefault.jpg",
+          "thumbnail": "https://i.ytimg.com/vi/TbNxKrbrSOs/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-01T18:00:00Z"
+          "scheduledTime": "2026-12-02T18:00:00Z"
         },
         {
-          "id": "MFYNpvLs3Lo",
-          "title": "Live Stream Holy Mass from Cleveland USA (Feria of Advent)",
+          "id": "BkBPZaW3DIo",
+          "title": "Live Stream Holy Mass from Cleveland USA (Saint Bibiana, Virgin and Martyr)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/MFYNpvLs3Lo/mqdefault.jpg?v=6b0e1b9a",
+          "thumbnail": "https://i.ytimg.com/vi/BkBPZaW3DIo/mqdefault.jpg?v=6b0f6d5f",
           "status": "upcoming",
-          "scheduledTime": "2026-12-01T23:30:00Z"
+          "scheduledTime": "2026-12-02T23:30:00Z"
+        },
+        {
+          "id": "FgmHQ-ulzpk",
+          "title": "Thursday, 3 December 2026 - Votive Mass of Our Lord Eternal and High Priest",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/FgmHQ-ulzpk/mqdefault.jpg?v=6b057353",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-03T08:00:00Z"
         }
       ]
     }
