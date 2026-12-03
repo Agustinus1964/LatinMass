@@ -1,62 +1,89 @@
 {
-  "lastUpdated": "2026-12-02T13:10:35.714Z",
+  "lastUpdated": "2026-12-03T15:58:56.421Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "aqXma-9oEM0",
-          "title": "Rosenkranz und hl. Messe - hl. Bibiana - 02. Dezember 2026",
+          "id": "tAgEf9fiZM0",
+          "title": "FSSPX Antwerpen - 03/12 Priester-Uur-Gebed",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/tAgEf9fiZM0/mqdefault.jpg?v=6b09bb8d",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "AZ2ERK1RVmM",
+          "title": "Sakramentsandacht und hl. Messe - hl. Franz-Xaver - 03. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/aqXma-9oEM0/mqdefault.jpg?v=6b0dcbed",
+          "thumbnail": "https://i.ytimg.com/vi/AZ2ERK1RVmM/mqdefault.jpg?v=6b0dcc2d",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T17:00:00Z"
+          "scheduledTime": "2026-12-03T16:00:00Z"
         },
         {
-          "id": "5qFb14QF3Bs",
-          "title": "Rosary - 12/2/26",
+          "id": "z0O3dAVQXi0",
+          "title": "Dlaczego jesteśmy duchowo opóźnieni?",
+          "channel": "FSSPX Polska",
+          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
+          "thumbnail": "https://i.ytimg.com/vi/z0O3dAVQXi0/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-03T16:00:00Z"
+        },
+        {
+          "id": "eZYvr_nRAy0",
+          "title": "Benediction - 12/3/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/5qFb14QF3Bs/mqdefault.jpg?v=6b0d732a",
+          "thumbnail": "https://i.ytimg.com/vi/eZYvr_nRAy0/mqdefault.jpg?v=6b0eb529",
           "status": "upcoming",
-          "scheduledTime": "2026-12-03T00:00:00Z"
+          "scheduledTime": "2026-12-04T00:00:00Z"
         },
         {
-          "id": "eEEhJZ-n1xY",
-          "title": "Compline - 12/2/26",
+          "id": "UZudN0wc_UI",
+          "title": "Holy Hour followed by Mass of Jesus Christ the eternal High Priest | Dec 3rd",
+          "channel": "Our Lady of the Angels",
+          "channelId": "UC9YlPkoxPrcjbqH6fL-sJ7g",
+          "thumbnail": "https://i.ytimg.com/vi/UZudN0wc_UI/mqdefault.jpg?v=6b10ff5c",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T01:30:00Z"
+        },
+        {
+          "id": "5d2Mp3oAd0Q",
+          "title": "Compline - 12/3/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/eEEhJZ-n1xY/mqdefault.jpg?v=6b0d7334",
+          "thumbnail": "https://i.ytimg.com/vi/5d2Mp3oAd0Q/mqdefault.jpg?v=6b0eb52f",
           "status": "upcoming",
-          "scheduledTime": "2026-12-03T01:45:00Z"
+          "scheduledTime": "2026-12-04T01:45:00Z"
         },
         {
-          "id": "PrvQ24j79so",
-          "title": "Hl. Messe - hl. Franz-Xaver - 03. Dezember 2026",
+          "id": "faSFymF-21Y",
+          "title": "Hl. Messe - hl. Petrus Chrysologus - 04. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/PrvQ24j79so/mqdefault.jpg?v=6b0dcc12",
+          "thumbnail": "https://i.ytimg.com/vi/faSFymF-21Y/mqdefault.jpg?v=6b0dcc56",
           "status": "upcoming",
-          "scheduledTime": "2026-12-03T06:15:00Z"
+          "scheduledTime": "2026-12-04T06:15:00Z"
         },
         {
-          "id": "K2YAgvMmcfU",
-          "title": "Sung Mass - First Thursday - Our Lord Jesus Christ Eternal High Priest - 12/3/26",
+          "id": "bNhLgONUUYc",
+          "title": "Sung Mass - First Friday - Mass of the Sacred Heart - 12/4/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/K2YAgvMmcfU/mqdefault.jpg?v=6b0eb521",
+          "thumbnail": "https://i.ytimg.com/vi/bNhLgONUUYc/mqdefault.jpg?v=6b100b6f",
           "status": "upcoming",
-          "scheduledTime": "2026-12-03T11:50:00Z"
+          "scheduledTime": "2026-12-04T11:50:00Z"
         },
         {
-          "id": "eKIO94B5g1k",
-          "title": "Thur. Dec. 3, 2026    -    St. Francis Xavier,  Confessor    -    Ferial Day of Advent",
+          "id": "ZFMqQ1Fj7uw",
+          "title": "Fri. Dec. 4, 2026   -   St. Peter Chrysologus, Bishop, Doctor of the Church.  (First Friday)",
           "channel": "Transfiguration Church SSPX",
           "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/eKIO94B5g1k/mqdefault.jpg?v=6b0a3ca8",
+          "thumbnail": "https://i.ytimg.com/vi/ZFMqQ1Fj7uw/mqdefault.jpg?v=6b0a3e85",
           "status": "upcoming",
-          "scheduledTime": "2026-12-03T12:15:00Z"
+          "scheduledTime": "2026-12-04T12:15:00Z"
         }
       ]
     },
@@ -64,49 +91,40 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "pIMOqd62JEY",
-          "title": "Wednesday 8 AM Traditional Catholic Mass 12/02/2026",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/pIMOqd62JEY/mqdefault.jpg?v=6b06ed81",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "jw5rYqqVT_E",
-          "title": "Wednesday, 2 December 2026 - Saint Bibiana",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/jw5rYqqVT_E/mqdefault.jpg?v=6b05731a",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-02T18:00:00Z"
-        },
-        {
-          "id": "TbNxKrbrSOs",
-          "title": "Wednesday",
+          "id": "n0LLDX-rv58",
+          "title": "Thursday",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/TbNxKrbrSOs/mqdefault.jpg",
+          "thumbnail": "https://i.ytimg.com/vi/n0LLDX-rv58/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T18:00:00Z"
+          "scheduledTime": "2026-12-03T18:00:00Z"
         },
         {
-          "id": "BkBPZaW3DIo",
-          "title": "Live Stream Holy Mass from Cleveland USA (Saint Bibiana, Virgin and Martyr)",
+          "id": "3Qx4f6OsRmA",
+          "title": "Live Stream Holy Mass from Cleveland (1st Thursday—Our Lord Jesus Christ, Supreme & Eternal Priest)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/BkBPZaW3DIo/mqdefault.jpg?v=6b0f6d5f",
+          "thumbnail": "https://i.ytimg.com/vi/3Qx4f6OsRmA/mqdefault.jpg?v=6b10c1d8",
           "status": "upcoming",
-          "scheduledTime": "2026-12-02T23:30:00Z"
+          "scheduledTime": "2026-12-03T23:30:00Z"
         },
         {
-          "id": "FgmHQ-ulzpk",
-          "title": "Thursday, 3 December 2026 - Votive Mass of Our Lord Eternal and High Priest",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/FgmHQ-ulzpk/mqdefault.jpg?v=6b057353",
+          "id": "ZKmkeGEX1OI",
+          "title": "\"Mysterium Ecclesiae:\" Tema 6: El Reino de Dios y su identificación con la Iglesia. P. Daniel Heenan",
+          "channel": "FSSP en MEXICO - Oficial",
+          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
+          "thumbnail": "https://i.ytimg.com/vi/ZKmkeGEX1OI/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-03T08:00:00Z"
+          "scheduledTime": "2026-12-04T02:30:00Z"
+        },
+        {
+          "id": "7EMg8DyS-L4",
+          "title": "First Friday: 7am Mass. St. Peter Chrysologus, Bishop, Confessor & Doctor. III. December 4, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/7EMg8DyS-L4/mqdefault.jpg?v=6afb278d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T12:00:00Z"
         }
       ]
     }
