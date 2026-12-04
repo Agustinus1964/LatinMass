@@ -1,26 +1,17 @@
 {
-  "lastUpdated": "2026-12-04T08:54:19.740Z",
+  "lastUpdated": "2026-12-04T17:41:14.806Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "bNhLgONUUYc",
-          "title": "Sung Mass - First Friday - Mass of the Sacred Heart - 12/4/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/bNhLgONUUYc/mqdefault.jpg?v=6b100b6f",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T11:50:00Z"
-        },
-        {
-          "id": "ZFMqQ1Fj7uw",
-          "title": "Fri. Dec. 4, 2026   -   St. Peter Chrysologus, Bishop, Doctor of the Church.  (First Friday)",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/ZFMqQ1Fj7uw/mqdefault.jpg?v=6b0a3e85",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T12:15:00Z"
+          "id": "hosG8xLFSjU",
+          "title": "FSSPX Antwerpen - 04/12  H. PETRUS CHRYSOLOGUS",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/hosG8xLFSjU/mqdefault.jpg?v=6b09bc85",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "JLCI4FkaxFI",
@@ -28,26 +19,8 @@
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
           "thumbnail": "https://i.ytimg.com/vi/JLCI4FkaxFI/mqdefault.jpg?v=6b0dcca4",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T17:30:00Z"
-        },
-        {
-          "id": "m7ieIY4qBec",
-          "title": "Holy Hour - 12/4/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/m7ieIY4qBec/mqdefault.jpg?v=6b100b77",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T23:30:00Z"
-        },
-        {
-          "id": "nWRdgsGzzNw",
-          "title": "Compline - 12/4/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/nWRdgsGzzNw/mqdefault.jpg?v=6b100b7f",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-05T01:45:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "2kITd3Oam9Y",
@@ -57,30 +30,30 @@
           "thumbnail": "https://i.ytimg.com/vi/2kITd3Oam9Y/mqdefault.jpg?v=6b0dccdb",
           "status": "upcoming",
           "scheduledTime": "2026-12-05T05:30:00Z"
+        },
+        {
+          "id": "dpZcpvwpoZI",
+          "title": "Sung Mass - First Saturday - Immaculate Heart of Mary - 12/5/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/dpZcpvwpoZI/mqdefault.jpg?v=6b119f2e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T11:50:00Z"
+        },
+        {
+          "id": "dC0EARd2NkE",
+          "title": "Sat. Dec. 5, 2026   -   Ferial Day of Advent      -     (First Saturday)",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/dC0EARd2NkE/mqdefault.jpg?v=6b0a3f9d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T14:00:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "9cHhobgACIk",
-          "title": "Prima e Missa rezada",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/9cHhobgACIk/mqdefault.jpg?v=6b127fad",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "7EMg8DyS-L4",
-          "title": "First Friday: 7am Mass. St. Peter Chrysologus, Bishop, Confessor & Doctor. III. December 4, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/7EMg8DyS-L4/mqdefault.jpg?v=6afb278d",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T12:00:00Z"
-        },
         {
           "id": "Yk-95nZDZss",
           "title": "Friday, 4 December 2026 - Votive Mass of the Sacred Heart",
@@ -125,6 +98,42 @@
           "thumbnail": "https://i.ytimg.com/vi/Sleb61XJkkI/mqdefault.jpg?v=6b05757b",
           "status": "upcoming",
           "scheduledTime": "2026-12-05T07:00:00Z"
+        },
+        {
+          "id": "yFnm6yV6Lt0",
+          "title": "Saturday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/yFnm6yV6Lt0/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T10:00:00Z"
+        },
+        {
+          "id": "2gcGZgZb8Ss",
+          "title": "6am Rorate Candlelight Solemn Mass. Saturday, December 5, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/2gcGZgZb8Ss/mqdefault.jpg?v=6b0a13bf",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T11:00:00Z"
+        },
+        {
+          "id": "745to3_Nm8g",
+          "title": "RORATE: SATURDAY OF OUR LADY IN ADVENT, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/745to3_Nm8g/mqdefault.jpg?v=6ad285fa",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T11:00:00Z"
+        },
+        {
+          "id": "ytqTQZLnIBc",
+          "title": "ADVENT REFLECTIONS SERIES, 2026: PART II",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/ytqTQZLnIBc/mqdefault.jpg?v=6ad64380",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T14:00:00Z"
         }
       ]
     }
