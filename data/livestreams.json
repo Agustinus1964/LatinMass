@@ -1,72 +1,9 @@
 {
-  "lastUpdated": "2026-12-03T15:58:56.421Z",
+  "lastUpdated": "2026-12-04T08:54:19.740Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "tAgEf9fiZM0",
-          "title": "FSSPX Antwerpen - 03/12 Priester-Uur-Gebed",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/tAgEf9fiZM0/mqdefault.jpg?v=6b09bb8d",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "AZ2ERK1RVmM",
-          "title": "Sakramentsandacht und hl. Messe - hl. Franz-Xaver - 03. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/AZ2ERK1RVmM/mqdefault.jpg?v=6b0dcc2d",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-03T16:00:00Z"
-        },
-        {
-          "id": "z0O3dAVQXi0",
-          "title": "Dlaczego jesteśmy duchowo opóźnieni?",
-          "channel": "FSSPX Polska",
-          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
-          "thumbnail": "https://i.ytimg.com/vi/z0O3dAVQXi0/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-03T16:00:00Z"
-        },
-        {
-          "id": "eZYvr_nRAy0",
-          "title": "Benediction - 12/3/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/eZYvr_nRAy0/mqdefault.jpg?v=6b0eb529",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T00:00:00Z"
-        },
-        {
-          "id": "UZudN0wc_UI",
-          "title": "Holy Hour followed by Mass of Jesus Christ the eternal High Priest | Dec 3rd",
-          "channel": "Our Lady of the Angels",
-          "channelId": "UC9YlPkoxPrcjbqH6fL-sJ7g",
-          "thumbnail": "https://i.ytimg.com/vi/UZudN0wc_UI/mqdefault.jpg?v=6b10ff5c",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T01:30:00Z"
-        },
-        {
-          "id": "5d2Mp3oAd0Q",
-          "title": "Compline - 12/3/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/5d2Mp3oAd0Q/mqdefault.jpg?v=6b0eb52f",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T01:45:00Z"
-        },
-        {
-          "id": "faSFymF-21Y",
-          "title": "Hl. Messe - hl. Petrus Chrysologus - 04. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/faSFymF-21Y/mqdefault.jpg?v=6b0dcc56",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T06:15:00Z"
-        },
         {
           "id": "bNhLgONUUYc",
           "title": "Sung Mass - First Friday - Mass of the Sacred Heart - 12/4/26",
@@ -84,6 +21,42 @@
           "thumbnail": "https://i.ytimg.com/vi/ZFMqQ1Fj7uw/mqdefault.jpg?v=6b0a3e85",
           "status": "upcoming",
           "scheduledTime": "2026-12-04T12:15:00Z"
+        },
+        {
+          "id": "JLCI4FkaxFI",
+          "title": "Anbetung und Amt - Herz-Jesu Freitag - 04. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/JLCI4FkaxFI/mqdefault.jpg?v=6b0dcca4",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T17:30:00Z"
+        },
+        {
+          "id": "m7ieIY4qBec",
+          "title": "Holy Hour - 12/4/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/m7ieIY4qBec/mqdefault.jpg?v=6b100b77",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T23:30:00Z"
+        },
+        {
+          "id": "nWRdgsGzzNw",
+          "title": "Compline - 12/4/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/nWRdgsGzzNw/mqdefault.jpg?v=6b100b7f",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T01:45:00Z"
+        },
+        {
+          "id": "2kITd3Oam9Y",
+          "title": "Rorate - hl. Luzius - 05. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/2kITd3Oam9Y/mqdefault.jpg?v=6b0dccdb",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T05:30:00Z"
         }
       ]
     },
@@ -91,31 +64,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "n0LLDX-rv58",
-          "title": "Thursday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/n0LLDX-rv58/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-03T18:00:00Z"
-        },
-        {
-          "id": "3Qx4f6OsRmA",
-          "title": "Live Stream Holy Mass from Cleveland (1st Thursday—Our Lord Jesus Christ, Supreme & Eternal Priest)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/3Qx4f6OsRmA/mqdefault.jpg?v=6b10c1d8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-03T23:30:00Z"
-        },
-        {
-          "id": "ZKmkeGEX1OI",
-          "title": "\"Mysterium Ecclesiae:\" Tema 6: El Reino de Dios y su identificación con la Iglesia. P. Daniel Heenan",
-          "channel": "FSSP en MEXICO - Oficial",
-          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
-          "thumbnail": "https://i.ytimg.com/vi/ZKmkeGEX1OI/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T02:30:00Z"
+          "id": "9cHhobgACIk",
+          "title": "Prima e Missa rezada",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/9cHhobgACIk/mqdefault.jpg?v=6b127fad",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "7EMg8DyS-L4",
@@ -125,6 +80,51 @@
           "thumbnail": "https://i.ytimg.com/vi/7EMg8DyS-L4/mqdefault.jpg?v=6afb278d",
           "status": "upcoming",
           "scheduledTime": "2026-12-04T12:00:00Z"
+        },
+        {
+          "id": "Yk-95nZDZss",
+          "title": "Friday, 4 December 2026 - Votive Mass of the Sacred Heart",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/Yk-95nZDZss/mqdefault.jpg?v=6b0573ca",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T18:00:00Z"
+        },
+        {
+          "id": "1MH8Fnd56XY",
+          "title": "Friday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/1MH8Fnd56XY/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T18:00:00Z"
+        },
+        {
+          "id": "w6V8M__3Y-w",
+          "title": "First Friday: 6pm Mass, Holy Hour. St. Peter Chrysologus, Bishop, Confessor, Doctor. III. 12/4/2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/w6V8M__3Y-w/mqdefault.jpg?v=6afb27fa",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T23:00:00Z"
+        },
+        {
+          "id": "JoUkNCUg7G0",
+          "title": "Live Stream Holy Mass from Cleveland USA (1st Friday—Votive Mass of the Most Sacred Heart of Jesus)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/JoUkNCUg7G0/mqdefault.jpg?v=6b121122",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-04T23:30:00Z"
+        },
+        {
+          "id": "Sleb61XJkkI",
+          "title": "Saturday, 5 December 2026 - Rorate Mass",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/Sleb61XJkkI/mqdefault.jpg?v=6b05757b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T07:00:00Z"
         }
       ]
     }
