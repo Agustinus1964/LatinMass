@@ -1,27 +1,9 @@
 {
-  "lastUpdated": "2026-12-04T17:41:14.806Z",
+  "lastUpdated": "2026-12-05T00:35:12.066Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "hosG8xLFSjU",
-          "title": "FSSPX Antwerpen - 04/12  H. PETRUS CHRYSOLOGUS",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/hosG8xLFSjU/mqdefault.jpg?v=6b09bc85",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "JLCI4FkaxFI",
-          "title": "Anbetung und Amt - Herz-Jesu Freitag - 04. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/JLCI4FkaxFI/mqdefault.jpg?v=6b0dcca4",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "2kITd3Oam9Y",
           "title": "Rorate - hl. Luzius - 05. Dezember 2026",
@@ -30,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/2kITd3Oam9Y/mqdefault.jpg?v=6b0dccdb",
           "status": "upcoming",
           "scheduledTime": "2026-12-05T05:30:00Z"
+        },
+        {
+          "id": "35WNxn9v-pQ",
+          "title": "St. Birinus, Bishop and Confessor",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/35WNxn9v-pQ/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T07:30:00Z"
         },
         {
           "id": "dpZcpvwpoZI",
@@ -48,6 +39,15 @@
           "thumbnail": "https://i.ytimg.com/vi/dC0EARd2NkE/mqdefault.jpg?v=6b0a3f9d",
           "status": "upcoming",
           "scheduledTime": "2026-12-05T14:00:00Z"
+        },
+        {
+          "id": "BswyRUtMLlc",
+          "title": "Simple I Vespers - Second Sunday of Advent - 12/5/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/BswyRUtMLlc/mqdefault.jpg?v=6b119f36",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T23:50:00Z"
         }
       ]
     },
@@ -55,22 +55,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "Yk-95nZDZss",
-          "title": "Friday, 4 December 2026 - Votive Mass of the Sacred Heart",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/Yk-95nZDZss/mqdefault.jpg?v=6b0573ca",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T18:00:00Z"
+          "id": "JoUkNCUg7G0",
+          "title": "Live Stream Holy Mass from Cleveland USA (1st Friday—Votive Mass of the Most Sacred Heart of Jesus)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/JoUkNCUg7G0/mqdefault.jpg?v=6b121122",
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "1MH8Fnd56XY",
-          "title": "Friday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/1MH8Fnd56XY/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T18:00:00Z"
+          "id": "aeMb3pdGi38",
+          "title": "Mass",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/aeMb3pdGi38/mqdefault.jpg?v=2",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "w6V8M__3Y-w",
@@ -78,17 +78,17 @@
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/w6V8M__3Y-w/mqdefault.jpg?v=6afb27fa",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T23:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "JoUkNCUg7G0",
-          "title": "Live Stream Holy Mass from Cleveland USA (1st Friday—Votive Mass of the Most Sacred Heart of Jesus)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/JoUkNCUg7G0/mqdefault.jpg?v=6b121122",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-04T23:30:00Z"
+          "id": "RwYKlnr6Lac",
+          "title": "Friday 7 PM Livestream of the Traditional Latin Mass 12/04/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/RwYKlnr6Lac/mqdefault.jpg?v=7",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "Sleb61XJkkI",
@@ -107,6 +107,15 @@
           "thumbnail": "https://i.ytimg.com/vi/yFnm6yV6Lt0/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-05T10:00:00Z"
+        },
+        {
+          "id": "oKAwJ_COfSM",
+          "title": "Saturday 6 AM Catholic Mass for 12/05/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/oKAwJ_COfSM/mqdefault.jpg?v=6b1337c9",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-05T10:58:00Z"
         },
         {
           "id": "2gcGZgZb8Ss",
