@@ -1,17 +1,26 @@
 {
-  "lastUpdated": "2026-12-05T17:42:59.462Z",
+  "lastUpdated": "2026-12-05T23:47:03.693Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "Etgkxq9-N40",
-          "title": "Compline - 12/5/26",
+          "id": "BswyRUtMLlc",
+          "title": "Simple I Vespers - Second Sunday of Advent - 12/5/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/Etgkxq9-N40/mqdefault.jpg?v=6b119f3c",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-06T01:45:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/BswyRUtMLlc/mqdefault.jpg?v=6b119f36",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "sUnxTtb39F0",
+          "title": "SECOND SUNDAY OF ADVENT - 2026",
+          "channel": "SSPX ANZ-District",
+          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
+          "thumbnail": "https://i.ytimg.com/vi/sUnxTtb39F0/mqdefault.jpg?v=a",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "i8Kqn8xBpDg",
@@ -21,6 +30,15 @@
           "thumbnail": "https://i.ytimg.com/vi/i8Kqn8xBpDg/mqdefault.jpg?v=6b0dccff",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T08:30:00Z"
+        },
+        {
+          "id": "q4UKrWzKbHM",
+          "title": "II Domenica d'Avvento - Santa Messa cantata - FSSPX Italia",
+          "channel": "FSSPX Italia",
+          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
+          "thumbnail": "https://i.ytimg.com/vi/q4UKrWzKbHM/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T09:25:00Z"
         },
         {
           "id": "bixONYu48bE",
@@ -57,6 +75,15 @@
           "thumbnail": "https://i.ytimg.com/vi/H2Lqh_Uk9jg/mqdefault.jpg?v=6b0dcd1d",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T16:30:00Z"
+        },
+        {
+          "id": "A6aI5Mjw8ss",
+          "title": "Simple II Vespers - Second Sunday of Advent - 12/6/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/A6aI5Mjw8ss/mqdefault.jpg?v=6b12b931",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T22:00:00Z"
         }
       ]
     },
@@ -80,6 +107,15 @@
           "thumbnail": "https://i.ytimg.com/vi/G-KqgTxzHC8/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T09:30:00Z"
+        },
+        {
+          "id": "GxeETRPq66o",
+          "title": "Sainte messe du second dimanche de l'Avent - AD TE LEVAVI",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/GxeETRPq66o/mqdefault.jpg?v=6b14959e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T10:00:00Z"
         },
         {
           "id": "hAD0ZWmAnH8",
@@ -113,7 +149,7 @@
           "title": "Live Stream Holy Mass (Low) from Cleveland USA (The Second Sunday of Advent)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/ATNg6uHd-CU/mqdefault.jpg?v=6b142e14",
+          "thumbnail": "https://i.ytimg.com/vi/ATNg6uHd-CU/mqdefault.jpg?v=6b14519b",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T13:00:00Z"
         },
@@ -122,7 +158,7 @@
           "title": "Live Stream Holy Mass (High) from Cleveland USA (The Second Sunday of Advent)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/R_6HBo2oIDk/mqdefault.jpg?v=6b142e5e",
+          "thumbnail": "https://i.ytimg.com/vi/R_6HBo2oIDk/mqdefault.jpg?v=6b1451cf",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T15:30:00Z"
         },
@@ -152,6 +188,15 @@
           "thumbnail": "https://i.ytimg.com/vi/AKlO84_Ucl8/mqdefault.jpg?v=6b12fcdd",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T16:30:00Z"
+        },
+        {
+          "id": "HkH0MJuDA2k",
+          "title": "Secondes vêpres du second dimanche de l'Avent - TU ES QUI VENTURUS ES",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/HkH0MJuDA2k/mqdefault.jpg?v=6b149eb8",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T16:45:00Z"
         },
         {
           "id": "S-0k4Q0fTHU",
