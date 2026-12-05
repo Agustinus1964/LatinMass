@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-05T08:44:27.140Z",
+  "lastUpdated": "2026-12-05T17:42:59.462Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "or8LYqSkHOo",
-          "title": "FSSPX Antwerpen - 05/12 Uitstelling v/h Allerheiligste Sacrament en gebedsstonde i/d geest v. Fatima",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/or8LYqSkHOo/mqdefault.jpg?v=6b09bcea",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "dpZcpvwpoZI",
-          "title": "Sung Mass - First Saturday - Immaculate Heart of Mary - 12/5/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/dpZcpvwpoZI/mqdefault.jpg?v=6b119f2e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-05T11:50:00Z"
-        },
-        {
-          "id": "BswyRUtMLlc",
-          "title": "Simple I Vespers - Second Sunday of Advent - 12/5/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/BswyRUtMLlc/mqdefault.jpg?v=6b119f36",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-05T23:50:00Z"
-        },
         {
           "id": "Etgkxq9-N40",
           "title": "Compline - 12/5/26",
@@ -48,6 +21,42 @@
           "thumbnail": "https://i.ytimg.com/vi/i8Kqn8xBpDg/mqdefault.jpg?v=6b0dccff",
           "status": "upcoming",
           "scheduledTime": "2026-12-06T08:30:00Z"
+        },
+        {
+          "id": "bixONYu48bE",
+          "title": "Second Sunday of Advent",
+          "channel": "SSPX Scotland",
+          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
+          "thumbnail": "https://i.ytimg.com/vi/bixONYu48bE/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T11:00:00Z"
+        },
+        {
+          "id": "6ax5-uwBX-0",
+          "title": "Low Mass - Second Sunday of Advent - 12/6/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/6ax5-uwBX-0/mqdefault.jpg?v=6b12b921",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T12:20:00Z"
+        },
+        {
+          "id": "99Jx5qgiiX4",
+          "title": "Solemn High Mass - Second Sunday of Advent - 12/6/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/99Jx5qgiiX4/mqdefault.jpg?v=6b12b92b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T15:00:00Z"
+        },
+        {
+          "id": "H2Lqh_Uk9jg",
+          "title": "Vesper und Sakramentsandacht - 2. Adventssonntag - 06. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/H2Lqh_Uk9jg/mqdefault.jpg?v=6b0dcd1d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T16:30:00Z"
         }
       ]
     },
@@ -55,76 +64,103 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "vd_G1yT4n7w",
-          "title": "Sainte messe du samedi 5 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/vd_G1yT4n7w/mqdefault.jpg?v=6b0a912b",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "yFnm6yV6Lt0",
-          "title": "Saturday",
+          "id": "JsU55n9gooI",
+          "title": "8am — 2nd Sunday of Advent",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/yFnm6yV6Lt0/mqdefault.jpg",
+          "thumbnail": "https://i.ytimg.com/vi/JsU55n9gooI/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-05T10:00:00Z"
+          "scheduledTime": "2026-12-06T08:00:00Z"
         },
         {
-          "id": "oKAwJ_COfSM",
-          "title": "Saturday 6 AM Catholic Mass for 12/05/2026",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/oKAwJ_COfSM/mqdefault.jpg?v=6b1337c9",
+          "id": "G-KqgTxzHC8",
+          "title": "9:30am — 2nd Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/G-KqgTxzHC8/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-05T10:58:00Z"
+          "scheduledTime": "2026-12-06T09:30:00Z"
         },
         {
-          "id": "2gcGZgZb8Ss",
-          "title": "6am Rorate Candlelight Solemn Mass. First Saturday, December 5, 2026.",
+          "id": "hAD0ZWmAnH8",
+          "title": "Sunday, 6 December 2026 - 2nd Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/hAD0ZWmAnH8/mqdefault.jpg?v=6b0575bb",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T10:30:00Z"
+        },
+        {
+          "id": "2mJq2f2xR7k",
+          "title": "11am — 2nd Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/2mJq2f2xR7k/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T11:00:00Z"
+        },
+        {
+          "id": "we_4zw-l12Q",
+          "title": "7am Low Mass, Rosary, 8:30am Low Mass. Second Sunday of Advent. I. December 6, 2026.",
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/2gcGZgZb8Ss/mqdefault.jpg?v=6b0a13bf",
+          "thumbnail": "https://i.ytimg.com/vi/we_4zw-l12Q/mqdefault.jpg?v=6afb2e7a",
           "status": "upcoming",
-          "scheduledTime": "2026-12-05T11:00:00Z"
+          "scheduledTime": "2026-12-06T12:00:00Z"
         },
         {
-          "id": "745to3_Nm8g",
-          "title": "RORATE: SATURDAY OF OUR LADY IN ADVENT, 2026",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/745to3_Nm8g/mqdefault.jpg?v=6ad285fa",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-05T11:00:00Z"
-        },
-        {
-          "id": "vy0pFjH4y40",
-          "title": "Live Stream Holy Mass from Cleveland (1st Saturday—The Immaculate Heart of the Blessed Virgin Mary)",
+          "id": "ATNg6uHd-CU",
+          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The Second Sunday of Advent)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/vy0pFjH4y40/mqdefault.jpg?v=6b136252",
+          "thumbnail": "https://i.ytimg.com/vi/ATNg6uHd-CU/mqdefault.jpg?v=6b142e14",
           "status": "upcoming",
-          "scheduledTime": "2026-12-05T14:00:00Z"
+          "scheduledTime": "2026-12-06T13:00:00Z"
         },
         {
-          "id": "mdAojUQLUoA",
-          "title": "First Saturday: 9am Mass. Feria of Advent. III. Immaculate Heart of Mary. III. December 5, 2026.",
+          "id": "R_6HBo2oIDk",
+          "title": "Live Stream Holy Mass (High) from Cleveland USA (The Second Sunday of Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/R_6HBo2oIDk/mqdefault.jpg?v=6b142e5e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T15:30:00Z"
+        },
+        {
+          "id": "Gp3KhdU0Enw",
+          "title": "10:30am Sung Mass. Second Sunday of Advent. I. December 5, 2026.",
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/mdAojUQLUoA/mqdefault.jpg?v=6b13723f",
+          "thumbnail": "https://i.ytimg.com/vi/Gp3KhdU0Enw/mqdefault.jpg?v=6afb2ec3",
           "status": "upcoming",
-          "scheduledTime": "2026-12-05T14:00:00Z"
+          "scheduledTime": "2026-12-06T15:30:00Z"
         },
         {
-          "id": "ytqTQZLnIBc",
-          "title": "ADVENT REFLECTIONS SERIES, 2026: PART II",
+          "id": "Rl3KAtk8RCY",
+          "title": "Chapelet de Notre Dame des 7 Douleurs",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/Rl3KAtk8RCY/mqdefault.jpg?v=6b144085",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T15:45:00Z"
+        },
+        {
+          "id": "AKlO84_Ucl8",
+          "title": "SECOND SUNDAY OF ADVENT, 2026",
           "channel": "National Shrine of Saint Alphonsus Liguori",
           "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/ytqTQZLnIBc/mqdefault.jpg?v=6ad64380",
+          "thumbnail": "https://i.ytimg.com/vi/AKlO84_Ucl8/mqdefault.jpg?v=6b12fcdd",
           "status": "upcoming",
-          "scheduledTime": "2026-12-05T14:00:00Z"
+          "scheduledTime": "2026-12-06T16:30:00Z"
+        },
+        {
+          "id": "S-0k4Q0fTHU",
+          "title": "Vespers and Benediction - 2nd Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/S-0k4Q0fTHU/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-06T17:00:00Z"
         }
       ]
     }
