@@ -1,45 +1,9 @@
 {
-  "lastUpdated": "2026-12-07T03:41:54.586Z",
+  "lastUpdated": "2026-12-07T14:37:47.293Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "JZAWVLA_mjg",
-          "title": "Hl. Messe - hl. Nikolaus - 07. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/JZAWVLA_mjg/mqdefault.jpg?v=6b15ad68",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-07T06:15:00Z"
-        },
-        {
-          "id": "TWLuc4ku1Jk",
-          "title": "Saint Ambrose, bishop, confessor and doctor of the Church",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/TWLuc4ku1Jk/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-07T07:15:00Z"
-        },
-        {
-          "id": "jovCccNpSAc",
-          "title": "Low Mass - St. Ambrose, Bishop, Confessor and Doctor of the Church - 12/7/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/jovCccNpSAc/mqdefault.jpg?v=6b140934",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-07T12:15:00Z"
-        },
-        {
-          "id": "EjiPVGKiaoc",
-          "title": "Mon. Dec. 7, 2026   -   St. Ambrose,    Bishop, Confessor and Doctor of the Church",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/EjiPVGKiaoc/mqdefault.jpg?v=6b1370e0",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-07T12:15:00Z"
-        },
         {
           "id": "83z312mbDxI",
           "title": "Sakramentsandacht und hl. Messe - hl. Nikolaus - 07. Dezember 2026",
@@ -50,37 +14,37 @@
           "scheduledTime": "2026-12-07T16:40:00Z"
         },
         {
-          "id": "WvgFMrPZnlg",
-          "title": "Pontifical I Vespers - Immaculate Conception of the Blessed Virgin Mary - 12/7/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/WvgFMrPZnlg/mqdefault.jpg?v=6b14093c",
+          "id": "wHvNTv4IDDg",
+          "title": "Amt - Unbefleckte Empfängnis Mariä - 08. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/wHvNTv4IDDg/mqdefault.jpg?v=6b15adb6",
           "status": "upcoming",
-          "scheduledTime": "2026-12-07T23:50:00Z"
+          "scheduledTime": "2026-12-08T08:30:00Z"
         },
         {
-          "id": "cNB2_EgN7ls",
-          "title": "Compline - 12/7/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/cNB2_EgN7ls/mqdefault.jpg?v=6b140944",
+          "id": "8hCljEa_m5M",
+          "title": "FSSPX Antwerpen - 08/12  ONBEVLEKTE ONTVANGENISv/d H. MAAGD MARIA",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/8hCljEa_m5M/mqdefault.jpg?v=6b154fd7",
           "status": "upcoming",
-          "scheduledTime": "2026-12-08T01:45:00Z"
+          "scheduledTime": "2026-12-08T08:50:00Z"
+        },
+        {
+          "id": "H2kLG1iQ9UY",
+          "title": "Tues. Dec. 8, 2026   -   Feast of the Immaculate Conception",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/H2kLG1iQ9UY/mqdefault.jpg?v=6b1371ec",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-08T12:15:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "mK0j-NV0WRk",
-          "title": "7am Mass. St. Ambrose, Bishop Confessor & Doctor. III. Monday, December 7, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/mK0j-NV0WRk/mqdefault.jpg?v=6b1526b9",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-07T12:00:00Z"
-        },
         {
           "id": "bxyDQ9pQie0",
           "title": "Monday, 7 December 2026 - Saint Ambrose",
@@ -116,6 +80,15 @@
           "thumbnail": "https://i.ytimg.com/vi/lr94zeb8Zc8/mqdefault.jpg?v=6b159b3f",
           "status": "upcoming",
           "scheduledTime": "2026-12-07T23:30:00Z"
+        },
+        {
+          "id": "aRsq-WNr2cs",
+          "title": "7am Mass. Immaculate Conception of the Blessed Virgin Mary. I. Tuesday, December 8, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/aRsq-WNr2cs/mqdefault.jpg?v=6b0a0d07",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-08T12:00:00Z"
         }
       ]
     }
