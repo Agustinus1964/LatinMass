@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-09T13:12:41.100Z",
+  "lastUpdated": "2026-12-10T04:23:54.892Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "JU5OnyMcYQc",
-          "title": "Rosenkranz und hl. Messe - 09. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/JU5OnyMcYQc/mqdefault.jpg?v=6b15ae27",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-09T17:00:00Z"
-        },
         {
           "id": "M8mAToJ2WRE",
           "title": "Hl. Messe - 10. Dezember 2026",
@@ -23,6 +14,15 @@
           "scheduledTime": "2026-12-10T06:15:00Z"
         },
         {
+          "id": "2C2WCM6u0Qg",
+          "title": "Feria: 2ⁿᵈ Sunday of Advent",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/2C2WCM6u0Qg/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-10T07:15:00Z"
+        },
+        {
           "id": "919GVHEXddY",
           "title": "Thurs. Dec. 10, 2026   -   Ferial Day of Advent",
           "channel": "Transfiguration Church SSPX",
@@ -30,39 +30,39 @@
           "thumbnail": "https://i.ytimg.com/vi/919GVHEXddY/mqdefault.jpg?v=6b1378f5",
           "status": "upcoming",
           "scheduledTime": "2026-12-10T12:15:00Z"
+        },
+        {
+          "id": "FPfy8JNG5WE",
+          "title": "Sakramentsandacht und hl. Messe - 10. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/FPfy8JNG5WE/mqdefault.jpg?v=6b15ae6d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-10T16:00:00Z"
+        },
+        {
+          "id": "vzlWWUfOPys",
+          "title": "Sąd Ostateczny ujawni całą prawdę",
+          "channel": "FSSPX Polska",
+          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
+          "thumbnail": "https://i.ytimg.com/vi/vzlWWUfOPys/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-10T16:00:00Z"
+        },
+        {
+          "id": "BhDCnob4jGE",
+          "title": "FSSPX Antwerpen - 10/12  DOOR DE WEEK",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/BhDCnob4jGE/mqdefault.jpg?v=6b13ade3",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-10T17:30:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "acIOdY1UqtY",
-          "title": "Wednesday 8 AM Traditional Catholic Mass 12/09/2026",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/acIOdY1UqtY/mqdefault.jpg?v=6b102801",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "NnwiYhCVxG4",
-          "title": "Wednesday, 9 December 2026 - Mass of the 2nd Sunday of Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/NnwiYhCVxG4/mqdefault.jpg?v=6b18041d",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-09T18:00:00Z"
-        },
-        {
-          "id": "klpH5k0F8vI",
-          "title": "Sainte messe du mercredi 9 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/klpH5k0F8vI/mqdefault.jpg?v=6b105cb7",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-09T18:00:00Z"
-        },
         {
           "id": "8OuwahlbW3k",
           "title": "Thursday, 10 December 2026 - Mass of the 2nd Sunday of Advent",
@@ -71,6 +71,24 @@
           "thumbnail": "https://i.ytimg.com/vi/8OuwahlbW3k/mqdefault.jpg?v=6b180455",
           "status": "upcoming",
           "scheduledTime": "2026-12-10T08:00:00Z"
+        },
+        {
+          "id": "gU3f2oncZQA",
+          "title": "Sainte messe du jeudi 10 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/gU3f2oncZQA/mqdefault.jpg?v=6b11ae3d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-10T18:00:00Z"
+        },
+        {
+          "id": "JsiFxY5DpFU",
+          "title": "Live Stream Holy Mass from Cleveland (Anniversary of the Dedication of Immaculate Conception Church)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/JsiFxY5DpFU/mqdefault.jpg?v=6b195aa5",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-10T23:30:00Z"
         }
       ]
     }
