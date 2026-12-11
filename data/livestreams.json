@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-10T19:58:54.001Z",
+  "lastUpdated": "2026-12-11T10:03:17.817Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "a6FQc4yJB20",
-          "title": "Rorate - hl. Damasus - 11. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/a6FQc4yJB20/mqdefault.jpg?v=6b15ae9f",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T06:30:00Z"
-        },
         {
           "id": "VG5m3egZOtg",
           "title": "Fri. Dec.11, 2026   -   St. Damasus,     Pope and Confessor",
@@ -30,6 +21,24 @@
           "thumbnail": "https://i.ytimg.com/vi/GWjOEeoVFHo/mqdefault.jpg?v=6b15aebe",
           "status": "upcoming",
           "scheduledTime": "2026-12-11T17:00:00Z"
+        },
+        {
+          "id": "VdHNgUeeYBQ",
+          "title": "Rorate - 12. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/VdHNgUeeYBQ/mqdefault.jpg?v=6b15aee3",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T05:30:00Z"
+        },
+        {
+          "id": "dCppKF2Uork",
+          "title": "FSSPX Antwerpen - 12/12  DOOR DE WEEK",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/dCppKF2Uork/mqdefault.jpg?v=6b13ae4f",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T09:00:00Z"
         }
       ]
     },
@@ -37,13 +46,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "JsiFxY5DpFU",
-          "title": "Live Stream Holy Mass from Cleveland (Anniversary of the Dedication of Immaculate Conception Church)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/JsiFxY5DpFU/mqdefault.jpg?v=6b195aa5",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-10T23:30:00Z"
+          "id": "q2gI1xs1aos",
+          "title": "Prima e Missa rezada",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/q2gI1xs1aos/mqdefault.jpg?v=6b1bba0f",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "x5s_7g_mVsI",
@@ -71,6 +80,42 @@
           "thumbnail": "https://i.ytimg.com/vi/HDT3AYkxgP4/mqdefault.jpg?v=6b12ffaa",
           "status": "upcoming",
           "scheduledTime": "2026-12-11T18:00:00Z"
+        },
+        {
+          "id": "vYGwcKTC3iQ",
+          "title": "6pm Mass & Holy Hour. St. Damasus I, Pope & Confessor. III. Friday, December 11, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/vYGwcKTC3iQ/mqdefault.jpg?v=6b0a1092",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-11T23:00:00Z"
+        },
+        {
+          "id": "XmsQ36mV0c8",
+          "title": "Live Stream Holy Mass from Cleveland (Saint Damasus, Pope and Confessor)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/XmsQ36mV0c8/mqdefault.jpg?v=6b1b5b60",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-11T23:30:00Z"
+        },
+        {
+          "id": "GxfJ_jsRLhk",
+          "title": "Sainte messe du samedi 12 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/GxfJ_jsRLhk/mqdefault.jpg?v=6b13cb91",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T08:30:00Z"
+        },
+        {
+          "id": "cP-t8qYrs_g",
+          "title": "Saturday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/cP-t8qYrs_g/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T10:00:00Z"
         }
       ]
     }
