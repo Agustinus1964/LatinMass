@@ -1,35 +1,44 @@
 {
-  "lastUpdated": "2026-12-12T03:34:26.635Z",
+  "lastUpdated": "2026-12-12T19:13:59.017Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "VdHNgUeeYBQ",
-          "title": "Rorate - 12. Dezember 2026",
+          "id": "iEx3XAIWXsU",
+          "title": "Amt - 3. Adventssonntag - 13. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/VdHNgUeeYBQ/mqdefault.jpg?v=6b15aee3",
+          "thumbnail": "https://i.ytimg.com/vi/iEx3XAIWXsU/mqdefault.jpg?v=6b15af07",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T05:30:00Z"
+          "scheduledTime": "2026-12-13T08:30:00Z"
         },
         {
-          "id": "1HdchOmUyrE",
-          "title": "Feria: 2ⁿᵈ Sunday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/1HdchOmUyrE/mqdefault.jpg",
+          "id": "RjWZvCMlgZk",
+          "title": "III Domenica d'Avvento (dom. \"Gaudete\") - Santa Messa cantata - FSSPX Italia",
+          "channel": "FSSPX Italia",
+          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
+          "thumbnail": "https://i.ytimg.com/vi/RjWZvCMlgZk/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T07:30:00Z"
+          "scheduledTime": "2026-12-13T09:25:00Z"
         },
         {
-          "id": "pmsNYfxsoXo",
-          "title": "Kto kocha Boga, ten śpiewa",
-          "channel": "FSSPX Polska",
-          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
-          "thumbnail": "https://i.ytimg.com/vi/pmsNYfxsoXo/mqdefault.jpg",
+          "id": "KYpXzi4QpCY",
+          "title": "Gaudete Sunday",
+          "channel": "SSPX Scotland",
+          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
+          "thumbnail": "https://i.ytimg.com/vi/KYpXzi4QpCY/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T17:00:00Z"
+          "scheduledTime": "2026-12-13T11:00:00Z"
+        },
+        {
+          "id": "Y3w7CJSLQMo",
+          "title": "Vesper und Sakramentsandacht - 3. Adventssonntag - 13. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/Y3w7CJSLQMo/mqdefault.jpg?v=6b15af26",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T16:00:00Z"
         }
       ]
     },
@@ -37,67 +46,112 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "GxfJ_jsRLhk",
-          "title": "Sainte messe du samedi 12 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/GxfJ_jsRLhk/mqdefault.jpg?v=6b13cb91",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-12T08:30:00Z"
-        },
-        {
-          "id": "cP-t8qYrs_g",
-          "title": "Saturday",
+          "id": "HPU9Kicwd0g",
+          "title": "8am — 3rd Sunday of Advent",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/cP-t8qYrs_g/mqdefault.jpg",
+          "thumbnail": "https://i.ytimg.com/vi/HPU9Kicwd0g/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T10:00:00Z"
+          "scheduledTime": "2026-12-13T08:00:00Z"
         },
         {
-          "id": "ERwRsZr-Na4",
-          "title": "Saturday, 12 December 2026 - Mass of the 2nd Sunday of Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/ERwRsZr-Na4/mqdefault.jpg?v=6b1be970",
+          "id": "w7OjOAY__bM",
+          "title": "9:30am — 3rd Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/w7OjOAY__bM/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T10:30:00Z"
-        },
-        {
-          "id": "ct6IxXkscPY",
-          "title": "7am Sung Mass, Rosary, 9am Mass. Our Lady of Guadalupe. III. Feria of Advent. Saturday, 12/12/2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/ct6IxXkscPY/mqdefault.jpg?v=6b16ce35",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-12T12:00:00Z"
-        },
-        {
-          "id": "KQwJkCR3sSE",
-          "title": "Live Stream Holy Mass from Cleveland USA (Our Lady of Guadalupe)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/KQwJkCR3sSE/mqdefault.jpg?v=6b1ca755",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-12T14:00:00Z"
-        },
-        {
-          "id": "Aus-6HtQ9Ns",
-          "title": "ADVENT REFLECTIONS SERIES, 2026: PART III",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/Aus-6HtQ9Ns/mqdefault.jpg?v=6ad643e8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-12T14:00:00Z"
+          "scheduledTime": "2026-12-13T09:30:00Z"
         },
         {
           "id": "GQtNKeh0b9o",
-          "title": "Premières vêpres du troisième dimanche de l'Avent - ANTE ME",
+          "title": "Sainte messe du troisième dimanche de l'Avent - GAUDETE",
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/GQtNKeh0b9o/mqdefault.jpg?v=6b181d82",
+          "thumbnail": "https://i.ytimg.com/vi/GQtNKeh0b9o/mqdefault.jpg?v=6b1d7a6b",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T16:45:00Z"
+          "scheduledTime": "2026-12-13T10:00:00Z"
+        },
+        {
+          "id": "4x9YN2n2QpY",
+          "title": "Sunday, 13 December 2026 - 3rd Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/4x9YN2n2QpY/mqdefault.jpg?v=6b1d1c30",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T10:30:00Z"
+        },
+        {
+          "id": "oKKGAdLMMUk",
+          "title": "11am — 3rd Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/oKKGAdLMMUk/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T11:00:00Z"
+        },
+        {
+          "id": "Hw6ALE-h8yg",
+          "title": "7am Low Mass, Rosary, 8:30am Low Mass. Third Sunday of Advent. I. December 13, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/Hw6ALE-h8yg/mqdefault.jpg?v=6b16cef3",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T12:00:00Z"
+        },
+        {
+          "id": "5ik7yZlfmJw",
+          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The Third Sunday of Advent, “Gaudéte”)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/5ik7yZlfmJw/mqdefault.jpg?v=6b1d5d65",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T13:00:00Z"
+        },
+        {
+          "id": "Vw2O6Se5KVo",
+          "title": "Live Stream Holy Mass (High) from Cleveland USA (The Third Sunday of Advent, “Gaudéte”)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/Vw2O6Se5KVo/mqdefault.jpg?v=6b1d5dce",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T15:30:00Z"
+        },
+        {
+          "id": "CR5eQG-kYLM",
+          "title": "10:30am Sung Mass. Third Sunday of Advent. I. December 13, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/CR5eQG-kYLM/mqdefault.jpg?v=6b16cf2c",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T15:30:00Z"
+        },
+        {
+          "id": "l9MNiAarKGg",
+          "title": "Chapelet de Notre Dame des 7 Douleurs",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/l9MNiAarKGg/mqdefault.jpg?v=6b15830b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T15:45:00Z"
+        },
+        {
+          "id": "rxWZ_E-u6-A",
+          "title": "THIRD SUNDAY OF ADVENT, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/rxWZ_E-u6-A/mqdefault.jpg?v=6b144f16",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T16:30:00Z"
+        },
+        {
+          "id": "uioMBpUM5Ag",
+          "title": "Vespers and Benediction - 3rd Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/uioMBpUM5Ag/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T17:00:00Z"
         }
       ]
     }
