@@ -1,27 +1,9 @@
 {
-  "lastUpdated": "2026-12-11T10:03:17.817Z",
+  "lastUpdated": "2026-12-12T03:34:26.635Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "VG5m3egZOtg",
-          "title": "Fri. Dec.11, 2026   -   St. Damasus,     Pope and Confessor",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/VG5m3egZOtg/mqdefault.jpg?v=6b1379d2",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T12:15:00Z"
-        },
-        {
-          "id": "GWjOEeoVFHo",
-          "title": "Rosenkranz und hl. Messe - hl. Damasus - 11. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/GWjOEeoVFHo/mqdefault.jpg?v=6b15aebe",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T17:00:00Z"
-        },
         {
           "id": "VdHNgUeeYBQ",
           "title": "Rorate - 12. Dezember 2026",
@@ -32,73 +14,28 @@
           "scheduledTime": "2026-12-12T05:30:00Z"
         },
         {
-          "id": "dCppKF2Uork",
-          "title": "FSSPX Antwerpen - 12/12  DOOR DE WEEK",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/dCppKF2Uork/mqdefault.jpg?v=6b13ae4f",
+          "id": "1HdchOmUyrE",
+          "title": "Feria: 2ⁿᵈ Sunday of Advent",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/1HdchOmUyrE/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-12T09:00:00Z"
+          "scheduledTime": "2026-12-12T07:30:00Z"
+        },
+        {
+          "id": "pmsNYfxsoXo",
+          "title": "Kto kocha Boga, ten śpiewa",
+          "channel": "FSSPX Polska",
+          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
+          "thumbnail": "https://i.ytimg.com/vi/pmsNYfxsoXo/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T17:00:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "q2gI1xs1aos",
-          "title": "Prima e Missa rezada",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/q2gI1xs1aos/mqdefault.jpg?v=6b1bba0f",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "x5s_7g_mVsI",
-          "title": "Friday, 11 December 2026 - Saint Damasus I",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/x5s_7g_mVsI/mqdefault.jpg?v=6b18048b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T18:00:00Z"
-        },
-        {
-          "id": "PXjwfQGDUcw",
-          "title": "Friday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/PXjwfQGDUcw/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T18:00:00Z"
-        },
-        {
-          "id": "HDT3AYkxgP4",
-          "title": "Sainte messe du vendredi 11 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/HDT3AYkxgP4/mqdefault.jpg?v=6b12ffaa",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T18:00:00Z"
-        },
-        {
-          "id": "vYGwcKTC3iQ",
-          "title": "6pm Mass & Holy Hour. St. Damasus I, Pope & Confessor. III. Friday, December 11, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/vYGwcKTC3iQ/mqdefault.jpg?v=6b0a1092",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T23:00:00Z"
-        },
-        {
-          "id": "XmsQ36mV0c8",
-          "title": "Live Stream Holy Mass from Cleveland (Saint Damasus, Pope and Confessor)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/XmsQ36mV0c8/mqdefault.jpg?v=6b1b5b60",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-11T23:30:00Z"
-        },
         {
           "id": "GxfJ_jsRLhk",
           "title": "Sainte messe du samedi 12 décembre 2026",
@@ -116,6 +53,51 @@
           "thumbnail": "https://i.ytimg.com/vi/cP-t8qYrs_g/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-12T10:00:00Z"
+        },
+        {
+          "id": "ERwRsZr-Na4",
+          "title": "Saturday, 12 December 2026 - Mass of the 2nd Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/ERwRsZr-Na4/mqdefault.jpg?v=6b1be970",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T10:30:00Z"
+        },
+        {
+          "id": "ct6IxXkscPY",
+          "title": "7am Sung Mass, Rosary, 9am Mass. Our Lady of Guadalupe. III. Feria of Advent. Saturday, 12/12/2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/ct6IxXkscPY/mqdefault.jpg?v=6b16ce35",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T12:00:00Z"
+        },
+        {
+          "id": "KQwJkCR3sSE",
+          "title": "Live Stream Holy Mass from Cleveland USA (Our Lady of Guadalupe)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/KQwJkCR3sSE/mqdefault.jpg?v=6b1ca755",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T14:00:00Z"
+        },
+        {
+          "id": "Aus-6HtQ9Ns",
+          "title": "ADVENT REFLECTIONS SERIES, 2026: PART III",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/Aus-6HtQ9Ns/mqdefault.jpg?v=6ad643e8",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T14:00:00Z"
+        },
+        {
+          "id": "GQtNKeh0b9o",
+          "title": "Premières vêpres du troisième dimanche de l'Avent - ANTE ME",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/GQtNKeh0b9o/mqdefault.jpg?v=6b181d82",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-12T16:45:00Z"
         }
       ]
     }
