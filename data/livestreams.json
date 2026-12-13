@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:13:59.017Z",
+  "lastUpdated": "2026-12-13T08:03:30.201Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
@@ -50,9 +50,9 @@
           "title": "8am — 3rd Sunday of Advent",
           "channel": "Oxford Oratory",
           "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/HPU9Kicwd0g/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-13T08:00:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/HPU9Kicwd0g/mqdefault.jpg?v=1",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "w7OjOAY__bM",
@@ -127,15 +127,6 @@
           "scheduledTime": "2026-12-13T15:30:00Z"
         },
         {
-          "id": "l9MNiAarKGg",
-          "title": "Chapelet de Notre Dame des 7 Douleurs",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/l9MNiAarKGg/mqdefault.jpg?v=6b15830b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-13T15:45:00Z"
-        },
-        {
           "id": "rxWZ_E-u6-A",
           "title": "THIRD SUNDAY OF ADVENT, 2026",
           "channel": "National Shrine of Saint Alphonsus Liguori",
@@ -145,6 +136,15 @@
           "scheduledTime": "2026-12-13T16:30:00Z"
         },
         {
+          "id": "HRNmu9O5D9Y",
+          "title": "Secondes vêpres du troisième dimanche de l'Avent - BEATA ES MARIA",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/HRNmu9O5D9Y/mqdefault.jpg?v=6b1dc9c9",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T16:45:00Z"
+        },
+        {
           "id": "uioMBpUM5Ag",
           "title": "Vespers and Benediction - 3rd Sunday of Advent",
           "channel": "Oxford Oratory",
@@ -152,6 +152,24 @@
           "thumbnail": "https://i.ytimg.com/vi/uioMBpUM5Ag/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-13T17:00:00Z"
+        },
+        {
+          "id": "HOm6eksYthA",
+          "title": "God Alone Suffices",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/HOm6eksYthA/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T19:00:00Z"
+        },
+        {
+          "id": "BuLNYtZxltc",
+          "title": "CHORAL VESPERS ON GAUDETE SUNDAY, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/BuLNYtZxltc/mqdefault.jpg?v=6afc5ecf",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-13T20:30:00Z"
         }
       ]
     }
