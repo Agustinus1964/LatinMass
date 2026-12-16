@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-16T16:11:53.737Z",
+  "lastUpdated": "2026-12-16T23:09:19.841Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "HYDRwGqwKVQ",
-          "title": "Rosenkranz und hl. Messe - Quatembermittwoch im Advent - 16. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/HYDRwGqwKVQ/mqdefault.jpg?v=6b1f031e",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "V5YohlKOb3M",
           "title": "Hl. Messe - 17. Dezember 2026",
@@ -21,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/V5YohlKOb3M/mqdefault.jpg?v=6b1f0333",
           "status": "upcoming",
           "scheduledTime": "2026-12-17T06:15:00Z"
+        },
+        {
+          "id": "2O5wzMQu9Y8",
+          "title": "Feria: 3ʳᵈ Sunday of Advent",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/2O5wzMQu9Y8/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T07:30:00Z"
         },
         {
           "id": "shKskZedifI",
@@ -57,57 +57,21 @@
           "thumbnail": "https://i.ytimg.com/vi/nShlptpf3yM/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-17T16:00:00Z"
+        },
+        {
+          "id": "_pi9qlcwpq8",
+          "title": "FSSPX Antwerpen - 17/12  DOOR DE WEEK",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/_pi9qlcwpq8/mqdefault.jpg?v=6b1d0fc2",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T17:30:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "g754xAsCX-k",
-          "title": "Santo Sacrificio de la Misa, Misa Requiem Martha Sanchéz",
-          "channel": "FSSP en MEXICO - Oficial",
-          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
-          "thumbnail": "https://i.ytimg.com/vi/g754xAsCX-k/mqdefault.jpg?v=6",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "J_piZ0HgiV4",
-          "title": "Wednesday, 16 December 2026 - Ember Wednesday in Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/J_piZ0HgiV4/mqdefault.jpg?v=6b1bea08",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T18:00:00Z"
-        },
-        {
-          "id": "tNWxn-WPmh4",
-          "title": "Wednesday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/tNWxn-WPmh4/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T18:00:00Z"
-        },
-        {
-          "id": "K0qynNBTGmE",
-          "title": "Sainte messe du mercredi 16 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/K0qynNBTGmE/mqdefault.jpg?v=6b199739",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T18:00:00Z"
-        },
-        {
-          "id": "ATYow_GlQ5s",
-          "title": "Christmas Carol Service",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/ATYow_GlQ5s/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T20:00:00Z"
-        },
         {
           "id": "JqaZWQIjkkE",
           "title": "\"Mysterium Ecclesiae:\" Tema 7: Misión y apostolicidad en la Iglesia. Segunda parte. P. Daniel Heenan",
@@ -143,6 +107,33 @@
           "thumbnail": "https://i.ytimg.com/vi/0HuU5diIzAo/mqdefault.jpg?v=6b228f18",
           "status": "upcoming",
           "scheduledTime": "2026-12-17T12:30:00Z"
+        },
+        {
+          "id": "2Hm4Pxz5gl4",
+          "title": "Thursday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/2Hm4Pxz5gl4/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T18:00:00Z"
+        },
+        {
+          "id": "j4f_JUUnUDs",
+          "title": "Sainte messe du jeudi 17 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/j4f_JUUnUDs/mqdefault.jpg?v=6b1ae8c5",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T18:00:00Z"
+        },
+        {
+          "id": "4FygLyqY-0U",
+          "title": "6pm Mass. Major Feria of Advent. II. Thursday, December 17, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/4FygLyqY-0U/mqdefault.jpg?v=6b1703b3",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T23:00:00Z"
         }
       ]
     }
