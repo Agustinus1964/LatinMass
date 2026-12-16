@@ -1,44 +1,62 @@
 {
-  "lastUpdated": "2026-12-16T05:07:34.828Z",
+  "lastUpdated": "2026-12-16T16:11:53.737Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "5T0yNVBaQZ4",
-          "title": "Hl. Messe - Quatembermittwoch im Advent - 16. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/5T0yNVBaQZ4/mqdefault.jpg?v=6b1f0305",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T06:15:00Z"
-        },
-        {
-          "id": "5KLNDSmDdSo",
-          "title": "Ember Wednesday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/5KLNDSmDdSo/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T07:30:00Z"
-        },
-        {
-          "id": "R67RlKh_PUs",
-          "title": "Wed. Dec. 16, 2026   -   Ember Wednesday in Advent",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/R67RlKh_PUs/mqdefault.jpg?v=6b1cac6e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T12:15:00Z"
-        },
         {
           "id": "HYDRwGqwKVQ",
           "title": "Rosenkranz und hl. Messe - Quatembermittwoch im Advent - 16. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
           "thumbnail": "https://i.ytimg.com/vi/HYDRwGqwKVQ/mqdefault.jpg?v=6b1f031e",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "V5YohlKOb3M",
+          "title": "Hl. Messe - 17. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/V5YohlKOb3M/mqdefault.jpg?v=6b1f0333",
           "status": "upcoming",
-          "scheduledTime": "2026-12-16T17:00:00Z"
+          "scheduledTime": "2026-12-17T06:15:00Z"
+        },
+        {
+          "id": "shKskZedifI",
+          "title": "Thurs. Dec. 17, 2026   -   Ferial Day of Advent",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/shKskZedifI/mqdefault.jpg?v=6b1cad34",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T12:15:00Z"
+        },
+        {
+          "id": "nLmPJ0oCNnc",
+          "title": "FSSPX Antwerpen - 17/12 Priester-Uur-Gebed",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/nLmPJ0oCNnc/mqdefault.jpg?v=6b1d0f74",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T14:30:00Z"
+        },
+        {
+          "id": "prlU8MzCUDQ",
+          "title": "Sakramentsandacht und hl. Messe - 17. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/prlU8MzCUDQ/mqdefault.jpg?v=6b1f0351",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T16:00:00Z"
+        },
+        {
+          "id": "nShlptpf3yM",
+          "title": "Miłość pociąga do wielkich czynów - IV nauka rekolekcyjna",
+          "channel": "FSSPX Polska",
+          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
+          "thumbnail": "https://i.ytimg.com/vi/nShlptpf3yM/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T16:00:00Z"
         }
       ]
     },
@@ -46,22 +64,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "_se7UcOD2KQ",
-          "title": "7am Mass. Ember Wednesday of Advent. II. December 16, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/_se7UcOD2KQ/mqdefault.jpg?v=6b170256",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T12:00:00Z"
-        },
-        {
-          "id": "-koHW3P8re0",
-          "title": "Live Stream Holy Mass from Cleveland USA (Ember Wednesday in Advent)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/-koHW3P8re0/mqdefault.jpg?v=6b214067",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-16T12:30:00Z"
+          "id": "g754xAsCX-k",
+          "title": "Santo Sacrificio de la Misa, Misa Requiem Martha Sanchéz",
+          "channel": "FSSP en MEXICO - Oficial",
+          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
+          "thumbnail": "https://i.ytimg.com/vi/g754xAsCX-k/mqdefault.jpg?v=6",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "J_piZ0HgiV4",
@@ -107,6 +116,33 @@
           "thumbnail": "https://i.ytimg.com/vi/JqaZWQIjkkE/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-17T02:30:00Z"
+        },
+        {
+          "id": "M-V-W9HfP-k",
+          "title": "Thursday, 17 December 2026 - Mass of the 3rd Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/M-V-W9HfP-k/mqdefault.jpg?v=6b1bea2b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T08:00:00Z"
+        },
+        {
+          "id": "ymRHFMHSMJQ",
+          "title": "7am Mass. Major Feria of Advent. II. Thursday, December 17, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/ymRHFMHSMJQ/mqdefault.jpg?v=6b170380",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T12:00:00Z"
+        },
+        {
+          "id": "0HuU5diIzAo",
+          "title": "Live Stream Holy Mass from Cleveland USA (Feria of the Third Sunday of Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/0HuU5diIzAo/mqdefault.jpg?v=6b228f18",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-17T12:30:00Z"
         }
       ]
     }
