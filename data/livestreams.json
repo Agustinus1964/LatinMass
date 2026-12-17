@@ -1,27 +1,9 @@
 {
-  "lastUpdated": "2026-12-17T03:23:36.720Z",
+  "lastUpdated": "2026-12-17T10:16:23.566Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "V5YohlKOb3M",
-          "title": "Hl. Messe - 17. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/V5YohlKOb3M/mqdefault.jpg?v=6b1f0333",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-17T06:15:00Z"
-        },
-        {
-          "id": "2O5wzMQu9Y8",
-          "title": "Feria: 3ʳᵈ Sunday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/2O5wzMQu9Y8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-17T07:30:00Z"
-        },
         {
           "id": "shKskZedifI",
           "title": "Thurs. Dec. 17, 2026   -   Ferial Day of Advent",
@@ -66,21 +48,21 @@
           "thumbnail": "https://i.ytimg.com/vi/_pi9qlcwpq8/mqdefault.jpg?v=6b1d0fc2",
           "status": "upcoming",
           "scheduledTime": "2026-12-17T17:30:00Z"
+        },
+        {
+          "id": "GAlnlBrwu8M",
+          "title": "Hl. Messe - Quatemberfreitag im Advent - 18. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/GAlnlBrwu8M/mqdefault.jpg?v=6b1f037a",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-18T06:15:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "M-V-W9HfP-k",
-          "title": "Thursday, 17 December 2026 - Mass of the 3rd Sunday of Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/M-V-W9HfP-k/mqdefault.jpg?v=6b1bea2b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-17T08:00:00Z"
-        },
         {
           "id": "ymRHFMHSMJQ",
           "title": "7am Mass. Major Feria of Advent. II. Thursday, December 17, 2026.",
