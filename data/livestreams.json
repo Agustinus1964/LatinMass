@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T20:54:51.215Z",
+  "lastUpdated": "2026-12-18T00:09:45.385Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
+        {
+          "id": "-vPqUt-vW6Y",
+          "title": "Benediction - 12/17/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/-vPqUt-vW6Y/mqdefault.jpg?v=6b2042d4",
+          "status": "live",
+          "scheduledTime": null
+        },
         {
           "id": "GAlnlBrwu8M",
           "title": "Hl. Messe - Quatemberfreitag im Advent - 18. Dezember 2026",
@@ -73,22 +82,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "hYuuhpfqMVI",
-          "title": "Adoração Ao Santíssimo e Missa Rezada, Feria maior do Advento",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/hYuuhpfqMVI/mqdefault.jpg?v=6b2448c1",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
           "id": "4FygLyqY-0U",
           "title": "6pm Mass. Major Feria of Advent. II. Thursday, December 17, 2026.",
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/4FygLyqY-0U/mqdefault.jpg?v=6b1703b3",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-17T23:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "p3mldXtbQPg",
@@ -116,6 +116,24 @@
           "thumbnail": "https://i.ytimg.com/vi/cb1z7iGrFm8/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-18T18:00:00Z"
+        },
+        {
+          "id": "sY1ZgCqtK4Q",
+          "title": "Sainte messe du Vendredi des Quatre-Temps de l'Avent - PROPE ES TU",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/sY1ZgCqtK4Q/mqdefault.jpg?v=6b246391",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-18T18:00:00Z"
+        },
+        {
+          "id": "wQGSYbb7RF8",
+          "title": "Live Stream Holy Mass from Cleveland USA (Ember Friday in Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/wQGSYbb7RF8/mqdefault.jpg?v=6b23df48",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-18T23:30:00Z"
         }
       ]
     }
