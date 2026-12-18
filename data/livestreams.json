@@ -1,35 +1,17 @@
 {
-  "lastUpdated": "2026-12-18T17:24:04.445Z",
+  "lastUpdated": "2026-12-18T21:15:25.032Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "INsMESW3v24",
-          "title": "FSSPX Antwerpen - 18/12 H. Kruisweg",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/INsMESW3v24/mqdefault.jpg?v=6b1d104c",
+          "id": "Q-Zp-HSxTCw",
+          "title": "Ember Saturday Mass - 19th December 2026",
+          "channel": "SSPX ANZ-District",
+          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
+          "thumbnail": "https://i.ytimg.com/vi/Q-Zp-HSxTCw/mqdefault.jpg?v=3",
           "status": "live",
           "scheduledTime": null
-        },
-        {
-          "id": "wCbUdP1tKLk",
-          "title": "Rosenkranz und hl. Messe - Quatemberfreitag im Advent - 18. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/wCbUdP1tKLk/mqdefault.jpg?v=6b1f0393",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "Yp7zZMWq27E",
-          "title": "FSSPX Antwerpen - 18/12  QUATERTEMPERVRIJDAG",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/Yp7zZMWq27E/mqdefault.jpg?v=6b1d10d1",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T17:30:00Z"
         },
         {
           "id": "CLyX_zVBZdw",
@@ -41,13 +23,13 @@
           "scheduledTime": "2026-12-19T06:15:00Z"
         },
         {
-          "id": "NwmlBMLuKQM",
-          "title": "FSSPX Antwerpen - 19/12  QUATERTEMPERZATERDAG",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/NwmlBMLuKQM/mqdefault.jpg?v=6b1d111b",
+          "id": "59TUvV00xjo",
+          "title": "Ember Saturday of Advent",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/59TUvV00xjo/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-19T09:00:00Z"
+          "scheduledTime": "2026-12-19T07:30:00Z"
         },
         {
           "id": "86V2v9jEB9w",
@@ -64,31 +46,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "BaYbCa-UG60",
-          "title": "Friday, 18 December 2026 - Ember Friday in Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/BaYbCa-UG60/mqdefault.jpg?v=6b1bea54",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T18:00:00Z"
-        },
-        {
-          "id": "2etRMz51Am8",
-          "title": "Friday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/2etRMz51Am8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T18:00:00Z"
-        },
-        {
-          "id": "sY1ZgCqtK4Q",
-          "title": "Sainte messe du Vendredi des Quatre-Temps de l'Avent - PROPE ES TU",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/sY1ZgCqtK4Q/mqdefault.jpg?v=6b246391",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T18:00:00Z"
+          "id": "BhUKaP8wDLk",
+          "title": "Ofício do terço e Missa Rezada",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/BhUKaP8wDLk/mqdefault.jpg?v=6b259e53",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "wQGSYbb7RF8",
