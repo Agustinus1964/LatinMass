@@ -1,26 +1,17 @@
 {
-  "lastUpdated": "2026-12-18T05:43:40.092Z",
+  "lastUpdated": "2026-12-18T11:56:02.673Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "GAlnlBrwu8M",
-          "title": "Hl. Messe - Quatemberfreitag im Advent - 18. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/GAlnlBrwu8M/mqdefault.jpg?v=6b1f037a",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T06:15:00Z"
-        },
-        {
-          "id": "AEaFBxhsblg",
-          "title": "Ember Friday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/AEaFBxhsblg/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T07:30:00Z"
+          "id": "t9h9rV3NS38",
+          "title": "The Fullness of Time [Part 2]: Preparation For Christmas",
+          "channel": "SSPX District of Asia",
+          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
+          "thumbnail": "https://i.ytimg.com/vi/t9h9rV3NS38/mqdefault.jpg?v=6b251517",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "tmi0HOB2vzc",
@@ -66,6 +57,24 @@
           "thumbnail": "https://i.ytimg.com/vi/Yp7zZMWq27E/mqdefault.jpg?v=6b1d10d1",
           "status": "upcoming",
           "scheduledTime": "2026-12-18T17:30:00Z"
+        },
+        {
+          "id": "CLyX_zVBZdw",
+          "title": "Hl. Messe - Quatembersamstag im Advent - 19. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/CLyX_zVBZdw/mqdefault.jpg?v=6b1f03ce",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-19T06:15:00Z"
+        },
+        {
+          "id": "NwmlBMLuKQM",
+          "title": "FSSPX Antwerpen - 19/12  QUATERTEMPERZATERDAG",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/NwmlBMLuKQM/mqdefault.jpg?v=6b1d111b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-19T09:00:00Z"
         }
       ]
     },
@@ -78,8 +87,8 @@
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/p3mldXtbQPg/mqdefault.jpg?v=6b170464",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T12:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "BaYbCa-UG60",
@@ -87,15 +96,6 @@
           "channel": "Sacred Heart Church - Limerick - ICKSP",
           "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
           "thumbnail": "https://i.ytimg.com/vi/BaYbCa-UG60/mqdefault.jpg?v=6b1bea54",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T18:00:00Z"
-        },
-        {
-          "id": "cb1z7iGrFm8",
-          "title": "Friday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/cb1z7iGrFm8/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-18T18:00:00Z"
         },
@@ -116,6 +116,33 @@
           "thumbnail": "https://i.ytimg.com/vi/wQGSYbb7RF8/mqdefault.jpg?v=6b23df48",
           "status": "upcoming",
           "scheduledTime": "2026-12-18T23:30:00Z"
+        },
+        {
+          "id": "BqXnMZDMFrE",
+          "title": "Sainte messe du samedi 19 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/BqXnMZDMFrE/mqdefault.jpg?v=6b1d060c",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-19T08:30:00Z"
+        },
+        {
+          "id": "Szn1oV7Yj5U",
+          "title": "Saturday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/Szn1oV7Yj5U/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-19T10:00:00Z"
+        },
+        {
+          "id": "heTb1TcDE5o",
+          "title": "Saturday, 19 December 2026 - Ember Saturday in Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/heTb1TcDE5o/mqdefault.jpg?v=6b1bea75",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-19T10:30:00Z"
         }
       ]
     }
