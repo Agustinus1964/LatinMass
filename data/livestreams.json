@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-18T21:15:25.032Z",
+  "lastUpdated": "2026-12-19T00:47:03.723Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "Q-Zp-HSxTCw",
-          "title": "Ember Saturday Mass - 19th December 2026",
-          "channel": "SSPX ANZ-District",
-          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
-          "thumbnail": "https://i.ytimg.com/vi/Q-Zp-HSxTCw/mqdefault.jpg?v=3",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "CLyX_zVBZdw",
           "title": "Hl. Messe - Quatembersamstag im Advent - 19. Dezember 2026",
@@ -46,22 +37,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "BhUKaP8wDLk",
-          "title": "Ofício do terço e Missa Rezada",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/BhUKaP8wDLk/mqdefault.jpg?v=6b259e53",
+          "id": "5D9R-EgT93U",
+          "title": "Mass",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/5D9R-EgT93U/mqdefault.jpg?v=4",
           "status": "live",
           "scheduledTime": null
         },
         {
-          "id": "wQGSYbb7RF8",
-          "title": "Live Stream Holy Mass from Cleveland USA (Ember Friday in Advent)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/wQGSYbb7RF8/mqdefault.jpg?v=6b23df48",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-18T23:30:00Z"
+          "id": "qnl8_m-3e2o",
+          "title": "Friday 7 PM Livestream of the Traditional Latin Mass 12/18/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/qnl8_m-3e2o/mqdefault.jpg?v=b",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "BqXnMZDMFrE",
@@ -107,6 +98,15 @@
           "thumbnail": "https://i.ytimg.com/vi/RhdBIvl0Oi0/mqdefault.jpg?v=6b1704fb",
           "status": "upcoming",
           "scheduledTime": "2026-12-19T12:00:00Z"
+        },
+        {
+          "id": "SJ0grk8xl-Q",
+          "title": "Live Stream Holy Mass from Cleveland USA (Ember Saturday in Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/SJ0grk8xl-Q/mqdefault.jpg?v=6b25cb17",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-19T14:00:00Z"
         },
         {
           "id": "zY8mGibvVyQ",
