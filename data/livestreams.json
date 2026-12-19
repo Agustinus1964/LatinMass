@@ -1,59 +1,32 @@
 {
-  "lastUpdated": "2026-12-19T05:53:54.681Z",
+  "lastUpdated": "2026-12-19T11:26:37.967Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "CLyX_zVBZdw",
-          "title": "Hl. Messe - Quatembersamstag im Advent - 19. Dezember 2026",
+          "id": "3JpJhARRi7c",
+          "title": "Amt - 4. Adventssonntag - 20. Dezember 2026",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/CLyX_zVBZdw/mqdefault.jpg?v=6b1f03ce",
+          "thumbnail": "https://i.ytimg.com/vi/3JpJhARRi7c/mqdefault.jpg?v=6b1f03f3",
           "status": "upcoming",
-          "scheduledTime": "2026-12-19T06:15:00Z"
+          "scheduledTime": "2026-12-20T08:30:00Z"
         },
         {
-          "id": "59TUvV00xjo",
-          "title": "Ember Saturday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/59TUvV00xjo/mqdefault.jpg",
+          "id": "bI3KljX7IqY",
+          "title": "Last Sunday of Advent",
+          "channel": "SSPX Scotland",
+          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
+          "thumbnail": "https://i.ytimg.com/vi/bI3KljX7IqY/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-19T07:30:00Z"
+          "scheduledTime": "2026-12-20T11:00:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "BqXnMZDMFrE",
-          "title": "Sainte messe du samedi 19 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/BqXnMZDMFrE/mqdefault.jpg?v=6b1d060c",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-19T08:30:00Z"
-        },
-        {
-          "id": "6WYyJWI08xc",
-          "title": "Jésus a-t-il voulu une Église hiérarchique ? — Les difficultés de la foi catholique (4/10)",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/6WYyJWI08xc/mqdefault.jpg?v=6b25610b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-19T09:30:00Z"
-        },
-        {
-          "id": "lkTZ6yht_EE",
-          "title": "Saturday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/lkTZ6yht_EE/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-19T10:00:00Z"
-        },
         {
           "id": "heTb1TcDE5o",
           "title": "Saturday, 19 December 2026 - Ember Saturday in Advent",
@@ -89,6 +62,42 @@
           "thumbnail": "https://i.ytimg.com/vi/zY8mGibvVyQ/mqdefault.jpg?v=6ad6443b",
           "status": "upcoming",
           "scheduledTime": "2026-12-19T14:00:00Z"
+        },
+        {
+          "id": "GosDsPiGC88",
+          "title": "8am — 4th Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/GosDsPiGC88/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T08:00:00Z"
+        },
+        {
+          "id": "c3_5uYxtZfo",
+          "title": "9:30am — 4th Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/c3_5uYxtZfo/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T09:30:00Z"
+        },
+        {
+          "id": "-AJyaEI2Qdg",
+          "title": "Sunday, 20 December 2026 - 4th Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/-AJyaEI2Qdg/mqdefault.jpg?v=6b1bea99",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T10:30:00Z"
+        },
+        {
+          "id": "-udhevKV0_8",
+          "title": "11am — 4th Sunday of Advent",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/-udhevKV0_8/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T11:00:00Z"
         }
       ]
     }
