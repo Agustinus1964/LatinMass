@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T00:47:03.723Z",
+  "lastUpdated": "2026-12-19T05:53:54.681Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
@@ -21,39 +21,12 @@
           "thumbnail": "https://i.ytimg.com/vi/59TUvV00xjo/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-19T07:30:00Z"
-        },
-        {
-          "id": "86V2v9jEB9w",
-          "title": "Sat. Dec. 19, 2026   -   Ember Saturday in Advent",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/86V2v9jEB9w/mqdefault.jpg?v=6b1cb052",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-19T13:00:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "5D9R-EgT93U",
-          "title": "Mass",
-          "channel": "ICKSP",
-          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
-          "thumbnail": "https://i.ytimg.com/vi/5D9R-EgT93U/mqdefault.jpg?v=4",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "qnl8_m-3e2o",
-          "title": "Friday 7 PM Livestream of the Traditional Latin Mass 12/18/2026",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/qnl8_m-3e2o/mqdefault.jpg?v=b",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "BqXnMZDMFrE",
           "title": "Sainte messe du samedi 19 décembre 2026",
