@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-20T14:02:04.081Z",
+  "lastUpdated": "2026-12-20T18:42:06.735Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "0_a0tiltxgI",
-          "title": "Vesper und Sakramentsandacht - 4. Adventssonntag - 20. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/0_a0tiltxgI/mqdefault.jpg?v=6b1f040b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T16:30:00Z"
-        },
         {
           "id": "eGeDEQmiuyg",
           "title": "Sung Mass - St. Thomas the Apostle - 12/21/26",
@@ -30,6 +21,15 @@
           "thumbnail": "https://i.ytimg.com/vi/Kz9u9S3Bn1U/mqdefault.jpg?v=6b25e689",
           "status": "upcoming",
           "scheduledTime": "2026-12-21T12:15:00Z"
+        },
+        {
+          "id": "RJ1Cs1-b2QA",
+          "title": "FSSPX Antwerpen - 21/12 H. THOMAS",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/RJ1Cs1-b2QA/mqdefault.jpg?v=6b257600",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T17:30:00Z"
         }
       ]
     },
@@ -37,94 +37,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "PeYotb7oIZI",
-          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The Fourth Sunday of Advent, “Roráte”)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/PeYotb7oIZI/mqdefault.jpg?v=6b269db1",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "SfvEVgf1_34",
-          "title": "Mass",
-          "channel": "ICKSP",
-          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
-          "thumbnail": "https://i.ytimg.com/vi/SfvEVgf1_34/mqdefault.jpg?v=7",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "ubbv64cQr5Y",
-          "title": "7am Low Mass, Rosary, 8:30am Low Mass. Fourth Sunday of Advent. I. December 20, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/ubbv64cQr5Y/mqdefault.jpg?v=6b1705aa",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "fP4am54aId4",
-          "title": "Sunday 8:45 AM Catholic Mass for 12/20/2026",
+          "id": "CHxkMnnrxUU",
+          "title": "Sunday 1:30 PM Catholic Mass 12/20/2026",
           "channel": "St. Benedict Parish",
           "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/fP4am54aId4/mqdefault.jpg?v=6b1eb2d1",
+          "thumbnail": "https://i.ytimg.com/vi/CHxkMnnrxUU/mqdefault.jpg?v=6b1ef830",
           "status": "live",
           "scheduledTime": null
-        },
-        {
-          "id": "YVkWSfAyX9M",
-          "title": "Santa Misa Dominical. 20 de diciembre del 2026.",
-          "channel": "FSSP en MEXICO - Oficial",
-          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
-          "thumbnail": "https://i.ytimg.com/vi/YVkWSfAyX9M/mqdefault.jpg",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "kgS7hcWnK8g",
-          "title": "Missa Cantada IV Domingo do Advento 2026",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/kgS7hcWnK8g/mqdefault.jpg?v=6b27c874",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "qTL1aiawMOw",
-          "title": "Live Stream Holy Mass (High) from Cleveland USA (The Fourth Sunday of Advent, “Roráte”)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/qTL1aiawMOw/mqdefault.jpg?v=6b26a001",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T15:30:00Z"
-        },
-        {
-          "id": "tKEUbdJ9pwU",
-          "title": "10:30am Sung Mass. Fourth Sunday of Advent. I. December 20, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/tKEUbdJ9pwU/mqdefault.jpg?v=6b1705e2",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T15:30:00Z"
-        },
-        {
-          "id": "1YE1zI3ljR8",
-          "title": "FOURTH SUNDAY OF ADVENT, 2026",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/1YE1zI3ljR8/mqdefault.jpg?v=6b1457a4",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T16:30:00Z"
-        },
-        {
-          "id": "_gj9bhaPTXE",
-          "title": "Premières vêpres de saint Thomas, apôtre - O THOMA DIDYME",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/_gj9bhaPTXE/mqdefault.jpg?v=6b273d3f",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T16:45:00Z"
         },
         {
           "id": "h8Ql9JKC-30",
@@ -143,6 +62,42 @@
           "thumbnail": "https://i.ytimg.com/vi/FfLWdbjmmKM/mqdefault.jpg?v=6b1f5069",
           "status": "upcoming",
           "scheduledTime": "2026-12-21T12:00:00Z"
+        },
+        {
+          "id": "sb2ourPGXmg",
+          "title": "Live Stream Holy Mass from Cleveland USA (Saint Thomas, Apostle)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/sb2ourPGXmg/mqdefault.jpg?v=6b28193e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T12:30:00Z"
+        },
+        {
+          "id": "-3TYQ5bpFg4",
+          "title": "10am Solemn High Requiem Mass for Norma Anne (Bizier) Marcello. Monday, December 21, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/-3TYQ5bpFg4/mqdefault.jpg?v=6b21a0b9",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T15:00:00Z"
+        },
+        {
+          "id": "hB9vCmM70NY",
+          "title": "Monday, 21 December 2026 - Saint Thomas",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/hB9vCmM70NY/mqdefault.jpg?v=6b1beab9",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T18:00:00Z"
+        },
+        {
+          "id": "HpF8rOLtG5I",
+          "title": "Sainte messe du lundi 21 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/HpF8rOLtG5I/mqdefault.jpg?v=6b202ff8",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T18:00:00Z"
         }
       ]
     }
