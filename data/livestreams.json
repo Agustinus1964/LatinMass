@@ -1,9 +1,27 @@
 {
-  "lastUpdated": "2026-12-20T18:42:06.735Z",
+  "lastUpdated": "2026-12-20T22:05:20.326Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
+        {
+          "id": "jQrtcNOPxU4",
+          "title": "Hl. Messe - hl. Apostel Thomas - 21. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/jQrtcNOPxU4/mqdefault.jpg?v=6b282a0b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T06:15:00Z"
+        },
+        {
+          "id": "oTFshkCmLSU",
+          "title": "Saint Thomas, apostle",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/oTFshkCmLSU/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T07:30:00Z"
+        },
         {
           "id": "eGeDEQmiuyg",
           "title": "Sung Mass - St. Thomas the Apostle - 12/21/26",
@@ -23,6 +41,15 @@
           "scheduledTime": "2026-12-21T12:15:00Z"
         },
         {
+          "id": "mgoqANTb7QA",
+          "title": "Rosenkranz und hl. Messe - hl. Apostel Thomas - 21. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/mgoqANTb7QA/mqdefault.jpg?v=6b282b2e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T17:00:00Z"
+        },
+        {
           "id": "RJ1Cs1-b2QA",
           "title": "FSSPX Antwerpen - 21/12 H. THOMAS",
           "channel": "FSSPX Antwerpen",
@@ -37,22 +64,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "CHxkMnnrxUU",
-          "title": "Sunday 1:30 PM Catholic Mass 12/20/2026",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/CHxkMnnrxUU/mqdefault.jpg?v=6b1ef830",
+          "id": "NAJI2MtjXTE",
+          "title": "Ofício do Rosário",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/NAJI2MtjXTE/mqdefault.jpg?v=6b284872",
           "status": "live",
           "scheduledTime": null
         },
         {
-          "id": "h8Ql9JKC-30",
-          "title": "Prepare Thy Soul for Christ",
-          "channel": "ICKSP",
-          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
-          "thumbnail": "https://i.ytimg.com/vi/h8Ql9JKC-30/mqdefault.jpg",
+          "id": "XTmImRJEBiA",
+          "title": "Mission - 1st Talk - Fr. Joseph Tuscan - Repent and Believe the Gospel",
+          "channel": "St. Clement's Parish Paroisse St-Clement",
+          "channelId": "UC-k7cYplIu_EGCi7iKsLwig",
+          "thumbnail": "https://i.ytimg.com/vi/XTmImRJEBiA/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-20T19:00:00Z"
+          "scheduledTime": "2026-12-20T23:45:00Z"
         },
         {
           "id": "FfLWdbjmmKM",
