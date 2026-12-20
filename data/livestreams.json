@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-20T07:32:44.458Z",
+  "lastUpdated": "2026-12-20T14:02:04.081Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "3JpJhARRi7c",
-          "title": "Amt - 4. Adventssonntag - 20. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/3JpJhARRi7c/mqdefault.jpg?v=6b1f03f3",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T08:30:00Z"
-        },
-        {
-          "id": "e7h2AKgwX70",
-          "title": "IV Domenica d'Avvento - Santa Messa cantata - FSSPX Italia",
-          "channel": "FSSPX Italia",
-          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
-          "thumbnail": "https://i.ytimg.com/vi/e7h2AKgwX70/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T09:25:00Z"
-        },
-        {
-          "id": "bI3KljX7IqY",
-          "title": "Last Sunday of Advent",
-          "channel": "SSPX Scotland",
-          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
-          "thumbnail": "https://i.ytimg.com/vi/bI3KljX7IqY/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T11:00:00Z"
-        },
         {
           "id": "0_a0tiltxgI",
           "title": "Vesper und Sakramentsandacht - 4. Adventssonntag - 20. Dezember 2026",
@@ -39,6 +12,24 @@
           "thumbnail": "https://i.ytimg.com/vi/0_a0tiltxgI/mqdefault.jpg?v=6b1f040b",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T16:30:00Z"
+        },
+        {
+          "id": "eGeDEQmiuyg",
+          "title": "Sung Mass - St. Thomas the Apostle - 12/21/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/eGeDEQmiuyg/mqdefault.jpg?v=6b26f6dc",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T11:50:00Z"
+        },
+        {
+          "id": "Kz9u9S3Bn1U",
+          "title": "Mon. Dec. 21, 2026   -  St. Thomas,    Apostle",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/Kz9u9S3Bn1U/mqdefault.jpg?v=6b25e689",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T12:15:00Z"
         }
       ]
     },
@@ -46,40 +37,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "c3_5uYxtZfo",
-          "title": "9:30am — 4th Sunday of Advent",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/c3_5uYxtZfo/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T09:30:00Z"
+          "id": "PeYotb7oIZI",
+          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The Fourth Sunday of Advent, “Roráte”)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/PeYotb7oIZI/mqdefault.jpg?v=6b269db1",
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "xmE5SWHuF44",
-          "title": "Sainte messe du quatrième dimanche de l'Avent - RORATE",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/xmE5SWHuF44/mqdefault.jpg?v=6b273afe",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T10:00:00Z"
-        },
-        {
-          "id": "-AJyaEI2Qdg",
-          "title": "Sunday, 20 December 2026 - 4th Sunday of Advent",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/-AJyaEI2Qdg/mqdefault.jpg?v=6b1bea99",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T10:30:00Z"
-        },
-        {
-          "id": "-udhevKV0_8",
-          "title": "11am — 4th Sunday of Advent",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/-udhevKV0_8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T11:00:00Z"
+          "id": "SfvEVgf1_34",
+          "title": "Mass",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/SfvEVgf1_34/mqdefault.jpg?v=7",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "ubbv64cQr5Y",
@@ -87,17 +60,35 @@
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/ubbv64cQr5Y/mqdefault.jpg?v=6b1705aa",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T12:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "PeYotb7oIZI",
-          "title": "Live Stream Holy Mass (Low) from Cleveland USA (The Fourth Sunday of Advent, “Roráte”)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/PeYotb7oIZI/mqdefault.jpg?v=6b269db1",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T13:00:00Z"
+          "id": "fP4am54aId4",
+          "title": "Sunday 8:45 AM Catholic Mass for 12/20/2026",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/fP4am54aId4/mqdefault.jpg?v=6b1eb2d1",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "YVkWSfAyX9M",
+          "title": "Santa Misa Dominical. 20 de diciembre del 2026.",
+          "channel": "FSSP en MEXICO - Oficial",
+          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
+          "thumbnail": "https://i.ytimg.com/vi/YVkWSfAyX9M/mqdefault.jpg",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "kgS7hcWnK8g",
+          "title": "Missa Cantada IV Domingo do Advento 2026",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/kgS7hcWnK8g/mqdefault.jpg?v=6b27c874",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "qTL1aiawMOw",
@@ -136,15 +127,6 @@
           "scheduledTime": "2026-12-20T16:45:00Z"
         },
         {
-          "id": "ysuKtMHn3vQ",
-          "title": "Vespers and Benediction - 4th Sunday of Advent",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/ysuKtMHn3vQ/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T17:00:00Z"
-        },
-        {
           "id": "h8Ql9JKC-30",
           "title": "Prepare Thy Soul for Christ",
           "channel": "ICKSP",
@@ -152,6 +134,15 @@
           "thumbnail": "https://i.ytimg.com/vi/h8Ql9JKC-30/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T19:00:00Z"
+        },
+        {
+          "id": "FfLWdbjmmKM",
+          "title": "7am Mass. St. Thomas, Apostle. II. Major Feria of Advent. II. Monday, December 21, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/FfLWdbjmmKM/mqdefault.jpg?v=6b1f5069",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-21T12:00:00Z"
         }
       ]
     }
