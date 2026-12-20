@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-20T01:39:18.258Z",
+  "lastUpdated": "2026-12-20T07:32:44.458Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "0rgUF8yD65U",
-          "title": "Sung Mass - 4th Sunday of Advent",
-          "channel": "SSPX District of Asia",
-          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
-          "thumbnail": "https://i.ytimg.com/vi/0rgUF8yD65U/mqdefault.jpg?v=69b6b612",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "3JpJhARRi7c",
           "title": "Amt - 4. Adventssonntag - 20. Dezember 2026",
@@ -68,7 +59,7 @@
           "title": "Sainte messe du quatrième dimanche de l'Avent - RORATE",
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/xmE5SWHuF44/mqdefault.jpg?v=6b270e66",
+          "thumbnail": "https://i.ytimg.com/vi/xmE5SWHuF44/mqdefault.jpg?v=6b273afe",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T10:00:00Z"
         },
@@ -137,10 +128,10 @@
         },
         {
           "id": "_gj9bhaPTXE",
-          "title": "Premières vêpres de saint Thomas, apôtre -",
+          "title": "Premières vêpres de saint Thomas, apôtre - O THOMA DIDYME",
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/_gj9bhaPTXE/mqdefault.jpg?v=6b270fef",
+          "thumbnail": "https://i.ytimg.com/vi/_gj9bhaPTXE/mqdefault.jpg?v=6b273d3f",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T16:45:00Z"
         },
@@ -152,6 +143,15 @@
           "thumbnail": "https://i.ytimg.com/vi/ysuKtMHn3vQ/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T17:00:00Z"
+        },
+        {
+          "id": "h8Ql9JKC-30",
+          "title": "Prepare Thy Soul for Christ",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/h8Ql9JKC-30/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T19:00:00Z"
         }
       ]
     }
