@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-19T22:44:39.021Z",
+  "lastUpdated": "2026-12-20T01:39:18.258Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
+        {
+          "id": "0rgUF8yD65U",
+          "title": "Sung Mass - 4th Sunday of Advent",
+          "channel": "SSPX District of Asia",
+          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
+          "thumbnail": "https://i.ytimg.com/vi/0rgUF8yD65U/mqdefault.jpg?v=69b6b612",
+          "status": "live",
+          "scheduledTime": null
+        },
         {
           "id": "3JpJhARRi7c",
           "title": "Amt - 4. Adventssonntag - 20. Dezember 2026",
@@ -53,6 +62,15 @@
           "thumbnail": "https://i.ytimg.com/vi/c3_5uYxtZfo/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T09:30:00Z"
+        },
+        {
+          "id": "xmE5SWHuF44",
+          "title": "Sainte messe du quatrième dimanche de l'Avent - RORATE",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/xmE5SWHuF44/mqdefault.jpg?v=6b270e66",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T10:00:00Z"
         },
         {
           "id": "-AJyaEI2Qdg",
@@ -109,15 +127,6 @@
           "scheduledTime": "2026-12-20T15:30:00Z"
         },
         {
-          "id": "9QxFZDNzgbQ",
-          "title": "Chapelet de Notre Dame des 7 Douleurs",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/9QxFZDNzgbQ/mqdefault.jpg?v=6b1ebda8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-20T15:45:00Z"
-        },
-        {
           "id": "1YE1zI3ljR8",
           "title": "FOURTH SUNDAY OF ADVENT, 2026",
           "channel": "National Shrine of Saint Alphonsus Liguori",
@@ -125,6 +134,15 @@
           "thumbnail": "https://i.ytimg.com/vi/1YE1zI3ljR8/mqdefault.jpg?v=6b1457a4",
           "status": "upcoming",
           "scheduledTime": "2026-12-20T16:30:00Z"
+        },
+        {
+          "id": "_gj9bhaPTXE",
+          "title": "Premières vêpres de saint Thomas, apôtre -",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/_gj9bhaPTXE/mqdefault.jpg?v=6b270fef",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-20T16:45:00Z"
         },
         {
           "id": "ysuKtMHn3vQ",
