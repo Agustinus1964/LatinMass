@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T01:26:30.814Z",
+  "lastUpdated": "2026-12-21T07:39:48.430Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
@@ -9,9 +9,9 @@
           "title": "Saint Thomas, apostle",
           "channel": "SSPX Great Britain",
           "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/oTFshkCmLSU/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-21T07:30:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/oTFshkCmLSU/mqdefault.jpg?v=3",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "eGeDEQmiuyg",
@@ -32,15 +32,6 @@
           "scheduledTime": "2026-12-21T12:15:00Z"
         },
         {
-          "id": "mgoqANTb7QA",
-          "title": "Rosenkranz und hl. Messe - hl. Apostel Thomas - 21. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/mgoqANTb7QA/mqdefault.jpg?v=6b282b2e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-21T17:00:00Z"
-        },
-        {
           "id": "RJ1Cs1-b2QA",
           "title": "FSSPX Antwerpen - 21/12 H. THOMAS",
           "channel": "FSSPX Antwerpen",
@@ -57,6 +48,15 @@
           "thumbnail": "https://i.ytimg.com/vi/hJ-1wtumzqA/mqdefault.jpg?v=6b26f6e7",
           "status": "upcoming",
           "scheduledTime": "2026-12-22T00:00:00Z"
+        },
+        {
+          "id": "RFdi2YNn8WU",
+          "title": "Compline - 12/21/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/RFdi2YNn8WU/mqdefault.jpg?v=6b26f6f1",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-22T01:45:00Z"
         }
       ]
     },
