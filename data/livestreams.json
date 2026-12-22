@@ -1,45 +1,9 @@
 {
-  "lastUpdated": "2026-12-22T06:29:41.731Z",
+  "lastUpdated": "2026-12-22T14:30:23.002Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "U0KS8gs_Z_w",
-          "title": "Hl. Messe - 22. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/U0KS8gs_Z_w/mqdefault.jpg?v=6b282b67",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "u8buTEHF3ZM",
-          "title": "Feria: 4ᵗʰ Sunday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/u8buTEHF3ZM/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T07:30:00Z"
-        },
-        {
-          "id": "jmr8wsCqOko",
-          "title": "Low Mass - Feria of Advent - 12/22/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/jmr8wsCqOko/mqdefault.jpg?v=6b26f71e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T12:15:00Z"
-        },
-        {
-          "id": "D_lUVAkk-30",
-          "title": "Tues. Dec. 22, 2026   -   Ferial Day of Advent",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/D_lUVAkk-30/mqdefault.jpg?v=6b25e768",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T12:15:00Z"
-        },
         {
           "id": "WyYsRAbAExI",
           "title": "FSSPX Antwerpen - 22/12  DOOR DE WEEK",
@@ -50,22 +14,31 @@
           "scheduledTime": "2026-12-22T17:30:00Z"
         },
         {
-          "id": "Ah-KZAirTLU",
-          "title": "Rosary - 12/22/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/Ah-KZAirTLU/mqdefault.jpg?v=6b26f725",
+          "id": "1dgGs7FfXJE",
+          "title": "FSSPX Antwerpen - 23/12  DOOR DE WEEK",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/1dgGs7FfXJE/mqdefault.jpg?v=6b2576a7",
           "status": "upcoming",
-          "scheduledTime": "2026-12-23T00:00:00Z"
+          "scheduledTime": "2026-12-23T06:30:00Z"
         },
         {
-          "id": "917EspxWO5E",
-          "title": "Compline - 12/22/26",
+          "id": "4GB-TsRwEQE",
+          "title": "Low Mass - Feria of Advent - 12/23/26",
           "channel": "SSPX Seminary - USA",
           "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/917EspxWO5E/mqdefault.jpg?v=6b26f72b",
+          "thumbnail": "https://i.ytimg.com/vi/4GB-TsRwEQE/mqdefault.jpg?v=6b29284f",
           "status": "upcoming",
-          "scheduledTime": "2026-12-23T01:45:00Z"
+          "scheduledTime": "2026-12-23T12:15:00Z"
+        },
+        {
+          "id": "xPAm6KOjlgQ",
+          "title": "Wed. Dec. 23, 2026   -   Ferial Day of Advent",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/xPAm6KOjlgQ/mqdefault.jpg?v=6b25e7ff",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-23T12:15:00Z"
         }
       ]
     },
@@ -73,22 +46,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "UyW3W7xp_fU",
-          "title": "7am Mass. Major Feria of Advent. II. Tuesday, December 22, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/UyW3W7xp_fU/mqdefault.jpg?v=6b1f50b0",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "EAJ4FvNVKWs",
-          "title": "Live Stream Holy Mass from Cleveland USA (Feria of the Fourth Sunday of Advent)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/EAJ4FvNVKWs/mqdefault.jpg?v=6b2925b7",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T12:30:00Z"
+          "id": "rPKPgXNnR8Y",
+          "title": "Santo Sacrificio de la Misa, Feria Mayor de Adviento, 22 de diciembre del 2026.",
+          "channel": "FSSP en MEXICO - Oficial",
+          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
+          "thumbnail": "https://i.ytimg.com/vi/rPKPgXNnR8Y/mqdefault.jpg?v=14",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "34fUqr-Werk",
@@ -107,6 +71,24 @@
           "thumbnail": "https://i.ytimg.com/vi/tQcfR60kDIM/mqdefault.jpg?v=6b21817d",
           "status": "upcoming",
           "scheduledTime": "2026-12-22T18:00:00Z"
+        },
+        {
+          "id": "H4nDAjBL8Do",
+          "title": "7am Mass. Major Feria of Advent. II. Wednesday, December 23, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/H4nDAjBL8Do/mqdefault.jpg?v=6b1f510b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-23T12:00:00Z"
+        },
+        {
+          "id": "kqdVs5YUx-M",
+          "title": "Live Stream Holy Mass from Cleveland USA (Feria of the Fourth Sunday of Advent)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/kqdVs5YUx-M/mqdefault.jpg?v=6b2a764e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-23T12:30:00Z"
         }
       ]
     }
