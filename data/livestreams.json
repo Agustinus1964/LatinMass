@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-21T17:31:08.309Z",
+  "lastUpdated": "2026-12-21T23:59:44.452Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "RJ1Cs1-b2QA",
-          "title": "FSSPX Antwerpen - 21/12 H. THOMAS",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/RJ1Cs1-b2QA/mqdefault.jpg?v=6b257600",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "mgoqANTb7QA",
-          "title": "Rosenkranz und hl. Messe - hl. Apostel Thomas - 21. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/mgoqANTb7QA/mqdefault.jpg?v=6b282b2e",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "hJ-1wtumzqA",
-          "title": "Benediction - 12/21/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/hJ-1wtumzqA/mqdefault.jpg?v=6b26f6e7",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T00:00:00Z"
-        },
         {
           "id": "RFdi2YNn8WU",
           "title": "Compline - 12/21/26",
@@ -39,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/RFdi2YNn8WU/mqdefault.jpg?v=6b26f6f1",
           "status": "upcoming",
           "scheduledTime": "2026-12-22T01:45:00Z"
+        },
+        {
+          "id": "u8buTEHF3ZM",
+          "title": "Feria: 4ᵗʰ Sunday of Advent",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/u8buTEHF3ZM/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-22T07:30:00Z"
         },
         {
           "id": "jmr8wsCqOko",
@@ -73,22 +55,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "hB9vCmM70NY",
-          "title": "Monday, 21 December 2026 - Saint Thomas",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/hB9vCmM70NY/mqdefault.jpg?v=6b1beab9",
+          "id": "M5MbUEdCbnI",
+          "title": "Mission - 2nd Talk - Fr. Joseph Tuscan - Repent and Believe the Gospel",
+          "channel": "St. Clement's Parish Paroisse St-Clement",
+          "channelId": "UC-k7cYplIu_EGCi7iKsLwig",
+          "thumbnail": "https://i.ytimg.com/vi/M5MbUEdCbnI/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2026-12-21T18:00:00Z"
-        },
-        {
-          "id": "HpF8rOLtG5I",
-          "title": "Sainte messe du lundi 21 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/HpF8rOLtG5I/mqdefault.jpg?v=6b202ff8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-21T18:00:00Z"
+          "scheduledTime": "2026-12-22T00:15:00Z"
         },
         {
           "id": "UyW3W7xp_fU",
@@ -107,6 +80,24 @@
           "thumbnail": "https://i.ytimg.com/vi/EAJ4FvNVKWs/mqdefault.jpg?v=6b2925b7",
           "status": "upcoming",
           "scheduledTime": "2026-12-22T12:30:00Z"
+        },
+        {
+          "id": "34fUqr-Werk",
+          "title": "Tuesday, 22 December 2026 - Mass of the 4th Sunday of Advent",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/34fUqr-Werk/mqdefault.jpg?v=6b1beae0",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-22T18:00:00Z"
+        },
+        {
+          "id": "tQcfR60kDIM",
+          "title": "Sainte messe du mardi 22 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/tQcfR60kDIM/mqdefault.jpg?v=6b21817d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-22T18:00:00Z"
         }
       ]
     }
