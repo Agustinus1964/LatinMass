@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-21T23:59:44.452Z",
+  "lastUpdated": "2026-12-22T06:29:41.731Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "RFdi2YNn8WU",
-          "title": "Compline - 12/21/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/RFdi2YNn8WU/mqdefault.jpg?v=6b26f6f1",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T01:45:00Z"
+          "id": "U0KS8gs_Z_w",
+          "title": "Hl. Messe - 22. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/U0KS8gs_Z_w/mqdefault.jpg?v=6b282b67",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "u8buTEHF3ZM",
@@ -48,21 +48,30 @@
           "thumbnail": "https://i.ytimg.com/vi/WyYsRAbAExI/mqdefault.jpg?v=6b257665",
           "status": "upcoming",
           "scheduledTime": "2026-12-22T17:30:00Z"
+        },
+        {
+          "id": "Ah-KZAirTLU",
+          "title": "Rosary - 12/22/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/Ah-KZAirTLU/mqdefault.jpg?v=6b26f725",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-23T00:00:00Z"
+        },
+        {
+          "id": "917EspxWO5E",
+          "title": "Compline - 12/22/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/917EspxWO5E/mqdefault.jpg?v=6b26f72b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-23T01:45:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "M5MbUEdCbnI",
-          "title": "Mission - 2nd Talk - Fr. Joseph Tuscan - Repent and Believe the Gospel",
-          "channel": "St. Clement's Parish Paroisse St-Clement",
-          "channelId": "UC-k7cYplIu_EGCi7iKsLwig",
-          "thumbnail": "https://i.ytimg.com/vi/M5MbUEdCbnI/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-22T00:15:00Z"
-        },
         {
           "id": "UyW3W7xp_fU",
           "title": "7am Mass. Major Feria of Advent. II. Tuesday, December 22, 2026.",
