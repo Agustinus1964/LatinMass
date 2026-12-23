@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-23T14:45:10.039Z",
+  "lastUpdated": "2026-12-23T20:25:55.523Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
+        {
+          "id": "0QNEg7dCSoE",
+          "title": "Mass of the Vigil of the Nativity of Our Lord - 24/12/26",
+          "channel": "SSPX ANZ-District",
+          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
+          "thumbnail": "https://i.ytimg.com/vi/0QNEg7dCSoE/mqdefault.jpg?v=3",
+          "status": "live",
+          "scheduledTime": null
+        },
         {
           "id": "c5MIRjKk6EE",
           "title": "Rosary - 12/23/26",
@@ -55,24 +64,6 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "i-YeQ0SFn8s",
-          "title": "Sainte messe du mercredi 23 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/i-YeQ0SFn8s/mqdefault.jpg?v=6b22d300",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-23T18:00:00Z"
-        },
-        {
-          "id": "0crFyTfNDJo",
-          "title": "Thursday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/0crFyTfNDJo/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-24T07:30:00Z"
-        },
-        {
           "id": "JiN-twx50-s",
           "title": "Thursday, 24 December 2026 - Vigil of the Nativity of Our Lord",
           "channel": "Sacred Heart Church - Limerick - ICKSP",
@@ -98,6 +89,24 @@
           "thumbnail": "https://i.ytimg.com/vi/7AJDo0f5qjc/mqdefault.jpg?v=6b2bc853",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T12:30:00Z"
+        },
+        {
+          "id": "rzZYQk49BLk",
+          "title": "First Vespers of Christmas",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/rzZYQk49BLk/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T16:00:00Z"
+        },
+        {
+          "id": "NwY5ZKSRTvM",
+          "title": "Sainte messe du jeudi 24 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/NwY5ZKSRTvM/mqdefault.jpg?v=6b242359",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T18:00:00Z"
         }
       ]
     }
