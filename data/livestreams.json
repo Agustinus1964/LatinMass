@@ -1,45 +1,9 @@
 {
-  "lastUpdated": "2026-12-23T06:59:45.768Z",
+  "lastUpdated": "2026-12-23T14:45:10.039Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "1dgGs7FfXJE",
-          "title": "FSSPX Antwerpen - 23/12  DOOR DE WEEK",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/1dgGs7FfXJE/mqdefault.jpg?v=6b2576a7",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "6hnwpVAXfds",
-          "title": "Feria: 4ᵗʰ Sunday of Advent",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/6hnwpVAXfds/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-23T07:30:00Z"
-        },
-        {
-          "id": "4GB-TsRwEQE",
-          "title": "Low Mass - Feria of Advent - 12/23/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/4GB-TsRwEQE/mqdefault.jpg?v=6b29284f",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-23T12:15:00Z"
-        },
-        {
-          "id": "xPAm6KOjlgQ",
-          "title": "Wed. Dec. 23, 2026   -   Ferial Day of Advent",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/xPAm6KOjlgQ/mqdefault.jpg?v=6b25e7ff",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-23T12:15:00Z"
-        },
         {
           "id": "c5MIRjKk6EE",
           "title": "Rosary - 12/23/26",
@@ -66,30 +30,30 @@
           "thumbnail": "https://i.ytimg.com/vi/xEE_TvPkjt8/mqdefault.jpg?v=6b25771e",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T06:30:00Z"
+        },
+        {
+          "id": "GHBj970hu2w",
+          "title": "Prime & Solemn High Mass - Vigil of the Nativity - 12/24/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/GHBj970hu2w/mqdefault.jpg?v=6b2a7c3d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T11:30:00Z"
+        },
+        {
+          "id": "-Uk9IGoiwso",
+          "title": "Thurs. Dec. 24, 2026   -   Vigil of the Nativity of the Lord",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/-Uk9IGoiwso/mqdefault.jpg?v=6b25edc6",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T12:15:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "H4nDAjBL8Do",
-          "title": "7am Mass. Major Feria of Advent. II. Wednesday, December 23, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/H4nDAjBL8Do/mqdefault.jpg?v=6b1f510b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-23T12:00:00Z"
-        },
-        {
-          "id": "kqdVs5YUx-M",
-          "title": "Live Stream Holy Mass from Cleveland USA (Feria of the Fourth Sunday of Advent)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/kqdVs5YUx-M/mqdefault.jpg?v=6b2a764e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-23T12:30:00Z"
-        },
         {
           "id": "i-YeQ0SFn8s",
           "title": "Sainte messe du mercredi 23 décembre 2026",
@@ -98,6 +62,42 @@
           "thumbnail": "https://i.ytimg.com/vi/i-YeQ0SFn8s/mqdefault.jpg?v=6b22d300",
           "status": "upcoming",
           "scheduledTime": "2026-12-23T18:00:00Z"
+        },
+        {
+          "id": "0crFyTfNDJo",
+          "title": "Thursday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/0crFyTfNDJo/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T07:30:00Z"
+        },
+        {
+          "id": "JiN-twx50-s",
+          "title": "Thursday, 24 December 2026 - Vigil of the Nativity of Our Lord",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/JiN-twx50-s/mqdefault.jpg?v=6b2abf67",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T08:00:00Z"
+        },
+        {
+          "id": "9N0fHTeq4tA",
+          "title": "7am Mass & 9am Mass. Office of Prime. Vigil of Christmas. I. Thursday, Dec. 24, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/9N0fHTeq4tA/mqdefault.jpg?v=6b1f696a",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T12:00:00Z"
+        },
+        {
+          "id": "7AJDo0f5qjc",
+          "title": "Live Stream Holy Mass from Cleveland USA (The Vigil of the Nativity of Our Lord)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/7AJDo0f5qjc/mqdefault.jpg?v=6b2bc853",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T12:30:00Z"
         }
       ]
     }
