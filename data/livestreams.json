@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-23T20:25:55.523Z",
+  "lastUpdated": "2026-12-24T00:37:49.381Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "0QNEg7dCSoE",
-          "title": "Mass of the Vigil of the Nativity of Our Lord - 24/12/26",
-          "channel": "SSPX ANZ-District",
-          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
-          "thumbnail": "https://i.ytimg.com/vi/0QNEg7dCSoE/mqdefault.jpg?v=3",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "c5MIRjKk6EE",
-          "title": "Rosary - 12/23/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/c5MIRjKk6EE/mqdefault.jpg?v=6b292857",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-24T00:00:00Z"
-        },
-        {
-          "id": "62CkCUN7m6c",
-          "title": "Compline - 12/23/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/62CkCUN7m6c/mqdefault.jpg?v=6b292860",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-24T01:45:00Z"
-        },
         {
           "id": "xEE_TvPkjt8",
           "title": "FSSPX Antwerpen - 24/12  VIGILIE van KERSTMIS",
@@ -39,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/xEE_TvPkjt8/mqdefault.jpg?v=6b25771e",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T06:30:00Z"
+        },
+        {
+          "id": "7QXUuxtpqWE",
+          "title": "Vigil of the Nativity of the Lord",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/7QXUuxtpqWE/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T07:30:00Z"
         },
         {
           "id": "GHBj970hu2w",
@@ -57,6 +39,51 @@
           "thumbnail": "https://i.ytimg.com/vi/-Uk9IGoiwso/mqdefault.jpg?v=6b25edc6",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T12:15:00Z"
+        },
+        {
+          "id": "p7JZjApznYE",
+          "title": "Matutin - Vigil von Weihnachten - 24. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/p7JZjApznYE/mqdefault.jpg?v=6b28304d",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T20:30:00Z"
+        },
+        {
+          "id": "6Bi4Ew7VM9E",
+          "title": "Pontifical I Vespers of Christmas - 12/24/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/6Bi4Ew7VM9E/mqdefault.jpg?v=6b2a7c47",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T21:30:00Z"
+        },
+        {
+          "id": "YuvyMLJzhKk",
+          "title": "FSSPX Antwerpen - 24/12  GEBOORTE des HEREN",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/YuvyMLJzhKk/mqdefault.jpg?v=6b2577ce",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T22:00:00Z"
+        },
+        {
+          "id": "K2ZWtj_P2SQ",
+          "title": "Compline - 12/24/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/K2ZWtj_P2SQ/mqdefault.jpg?v=6b2a7c51",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T23:00:00Z"
+        },
+        {
+          "id": "JXipvjL8Cxw",
+          "title": "Mitternachtsmesse - Weihnachten - 25. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/JXipvjL8Cxw/mqdefault.jpg?v=6b283082",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T23:00:00Z"
         }
       ]
     },
@@ -107,6 +134,24 @@
           "thumbnail": "https://i.ytimg.com/vi/NwY5ZKSRTvM/mqdefault.jpg?v=6b242359",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T18:00:00Z"
+        },
+        {
+          "id": "8HvFO8kr8RY",
+          "title": "Thursday, 24th December 2026 - Christmas Carols followed by Midnight Mass",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/8HvFO8kr8RY/mqdefault.jpg?v=6b2abba7",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-24T22:45:00Z"
+        },
+        {
+          "id": "JMIn2mDtagg",
+          "title": "Midnight Mass of Christmas",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/JMIn2mDtagg/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T00:00:00Z"
         }
       ]
     }
