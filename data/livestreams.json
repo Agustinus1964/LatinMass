@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:37:49.381Z",
+  "lastUpdated": "2026-12-24T06:59:53.322Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
@@ -10,8 +10,8 @@
           "channel": "FSSPX Antwerpen",
           "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
           "thumbnail": "https://i.ytimg.com/vi/xEE_TvPkjt8/mqdefault.jpg?v=6b25771e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-24T06:30:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "7QXUuxtpqWE",
@@ -23,15 +23,6 @@
           "scheduledTime": "2026-12-24T07:30:00Z"
         },
         {
-          "id": "GHBj970hu2w",
-          "title": "Prime & Solemn High Mass - Vigil of the Nativity - 12/24/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/GHBj970hu2w/mqdefault.jpg?v=6b2a7c3d",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-24T11:30:00Z"
-        },
-        {
           "id": "-Uk9IGoiwso",
           "title": "Thurs. Dec. 24, 2026   -   Vigil of the Nativity of the Lord",
           "channel": "Transfiguration Church SSPX",
@@ -39,15 +30,6 @@
           "thumbnail": "https://i.ytimg.com/vi/-Uk9IGoiwso/mqdefault.jpg?v=6b25edc6",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T12:15:00Z"
-        },
-        {
-          "id": "p7JZjApznYE",
-          "title": "Matutin - Vigil von Weihnachten - 24. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/p7JZjApznYE/mqdefault.jpg?v=6b28304d",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-24T20:30:00Z"
         },
         {
           "id": "6Bi4Ew7VM9E",
@@ -84,6 +66,33 @@
           "thumbnail": "https://i.ytimg.com/vi/JXipvjL8Cxw/mqdefault.jpg?v=6b283082",
           "status": "upcoming",
           "scheduledTime": "2026-12-24T23:00:00Z"
+        },
+        {
+          "id": "nG2iFHJtLSA",
+          "title": "Christmas Matins, Midnight Mass, and Lauds - 12/24/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/nG2iFHJtLSA/mqdefault.jpg?v=6b2a7cf6",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T02:45:00Z"
+        },
+        {
+          "id": "Iec4a7mLpa0",
+          "title": "Fri. Dec. 25, 2026   -   Vigil of Christmas Eve,     (Midnight Mass)",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/Iec4a7mLpa0/mqdefault.jpg?v=6b25eb3e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T05:00:00Z"
+        },
+        {
+          "id": "A9-8ZVU9b3A",
+          "title": "Christmas Midnight Mass, December 24, 2026",
+          "channel": "Saint Isidore Catholic Church - Watkins, Colorado",
+          "channelId": "UCwcR47Gy6U2StngG6FW9OEg",
+          "thumbnail": "https://i.ytimg.com/vi/A9-8ZVU9b3A/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T05:45:00Z"
         }
       ]
     },
@@ -152,6 +161,24 @@
           "thumbnail": "https://i.ytimg.com/vi/JMIn2mDtagg/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-25T00:00:00Z"
+        },
+        {
+          "id": "TXxLdInZYnM",
+          "title": "CHRISTMAS: MIDNIGHT MASS, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/TXxLdInZYnM/mqdefault.jpg?v=6afc7863",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T04:00:00Z"
+        },
+        {
+          "id": "VVrVAPWr-HM",
+          "title": "11:30pm Christmas Carols & Midnight Mass. The Nativity of Our Lord. I. Friday, December 25, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/VVrVAPWr-HM/mqdefault.jpg?v=6b1f6ac4",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T05:00:00Z"
         }
       ]
     }
