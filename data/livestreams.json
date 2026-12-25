@@ -1,80 +1,26 @@
 {
-  "lastUpdated": "2026-12-25T00:33:21.885Z",
+  "lastUpdated": "2026-12-25T07:21:33.563Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "IkgmHPfcHnM",
-          "title": "Carols and Midnight Mass",
-          "channel": "SSPX Scotland",
-          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
-          "thumbnail": "https://i.ytimg.com/vi/IkgmHPfcHnM/mqdefault.jpg?v=11",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "YuvyMLJzhKk",
-          "title": "FSSPX Antwerpen - 24/12  GEBOORTE des HEREN",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/YuvyMLJzhKk/mqdefault.jpg?v=6b2577ce",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "p7JZjApznYE",
-          "title": "Matutin - Vigil von Weihnachten - 24. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/p7JZjApznYE/mqdefault.jpg?v=6b28304d",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "_u0czuU3SZg",
-          "title": "Mass Nativity of our Lord 25/12/2026",
-          "channel": "SSPX ANZ-District",
-          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
-          "thumbnail": "https://i.ytimg.com/vi/_u0czuU3SZg/mqdefault.jpg?v=36",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "95hwuC4tTeM",
-          "title": "Sung Mass - Christmas Day",
-          "channel": "SSPX District of Asia",
-          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
-          "thumbnail": "https://i.ytimg.com/vi/95hwuC4tTeM/mqdefault.jpg?v=6b2d59d8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T01:30:00Z"
-        },
         {
           "id": "fkzukdnEwq4",
           "title": "Christmas Matins & Candlelight Midnight Mass Live Stream - 2026 - The Immaculata",
           "channel": "The Immaculata",
           "channelId": "UC7b-QQ7PbrZs6yAUdJkSL7w",
           "thumbnail": "https://i.ytimg.com/vi/fkzukdnEwq4/mqdefault.jpg?v=6b2d6488",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T03:30:00Z"
-        },
-        {
-          "id": "Iec4a7mLpa0",
-          "title": "Fri. Dec. 25, 2026   -   Vigil of Christmas Eve,     (Midnight Mass)",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/Iec4a7mLpa0/mqdefault.jpg?v=6b25eb3e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T05:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "A9-8ZVU9b3A",
           "title": "Christmas Midnight Mass, December 24, 2026",
           "channel": "Saint Isidore Catholic Church - Watkins, Colorado",
           "channelId": "UCwcR47Gy6U2StngG6FW9OEg",
-          "thumbnail": "https://i.ytimg.com/vi/A9-8ZVU9b3A/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T05:45:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/A9-8ZVU9b3A/mqdefault.jpg?v=13",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "NoZc8yAqFjY",
@@ -120,6 +66,15 @@
           "thumbnail": "https://i.ytimg.com/vi/6eRi_fceByc/mqdefault.jpg?v=6b2d8223",
           "status": "upcoming",
           "scheduledTime": "2026-12-25T22:00:00Z"
+        },
+        {
+          "id": "5WsjxqEHWWk",
+          "title": "Compline - 12/25/26",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/5WsjxqEHWWk/mqdefault.jpg?v=6b2c5211",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-26T01:45:00Z"
         }
       ]
     },
@@ -127,58 +82,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "8HvFO8kr8RY",
-          "title": "Thursday, 24th December 2026 - Christmas Carols followed by Midnight Mass",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/8HvFO8kr8RY/mqdefault.jpg?v=6b2abba7",
+          "id": "qIySRruNSXw",
+          "title": "Concert, Procession & Midnight Mass",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/qIySRruNSXw/mqdefault.jpg?v=1d",
           "status": "live",
           "scheduledTime": null
-        },
-        {
-          "id": "JMIn2mDtagg",
-          "title": "Midnight Mass of Christmas",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/JMIn2mDtagg/mqdefault.jpg?v=1e",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "my1y_NQWmcs",
-          "title": "Sainte messe du jour de Noël - PUER NATUS EST NOBIS",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/my1y_NQWmcs/mqdefault.jpg?v=6b2d43a0",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "TXxLdInZYnM",
-          "title": "CHRISTMAS: MIDNIGHT MASS, 2026",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/TXxLdInZYnM/mqdefault.jpg?v=6afc7863",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T04:00:00Z"
-        },
-        {
-          "id": "wsRA7ENF-vo",
-          "title": "Traditional Midnight Latin Mass",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/wsRA7ENF-vo/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T04:15:00Z"
-        },
-        {
-          "id": "SvSQQ8nD5sU",
-          "title": "Live Stream Holy Mass from Cleveland USA (The Nativity of Our Lord — The First Mass, at Midnight)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/SvSQQ8nD5sU/mqdefault.jpg?v=6b2d19f8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T04:59:00Z"
         },
         {
           "id": "VVrVAPWr-HM",
@@ -186,8 +96,17 @@
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/VVrVAPWr-HM/mqdefault.jpg?v=6b1f6ac4",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T05:00:00Z"
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "vb3__yqyMqw",
+          "title": "Santa Misa: Natividad de Nuestro Señor Jesucristo.25 de diciembre del 2026.",
+          "channel": "FSSP en MEXICO - Oficial",
+          "channelId": "UCM-i8QqB--VNgGERPRKX1WQ",
+          "thumbnail": "https://i.ytimg.com/vi/vb3__yqyMqw/mqdefault.jpg?v=12",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "ES_3_4nSlNs",
@@ -206,6 +125,15 @@
           "thumbnail": "https://i.ytimg.com/vi/TdqVMDYa6Og/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-25T09:30:00Z"
+        },
+        {
+          "id": "78hNLOtJ9rk",
+          "title": "Sainte messe du jour de Noël - PUER NATUS EST NOBIS",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/78hNLOtJ9rk/mqdefault.jpg?v=6b2dbc6c",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-25T10:00:00Z"
         },
         {
           "id": "Ti9rV86YoPQ",
@@ -296,15 +224,6 @@
           "thumbnail": "https://i.ytimg.com/vi/bT-Z8sFkZc8/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-25T17:30:00Z"
-        },
-        {
-          "id": "P3KcWTikTmY",
-          "title": "Sainte messe du vendredi 25 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/P3KcWTikTmY/mqdefault.jpg?v=6b2574db",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T18:00:00Z"
         }
       ]
     }
