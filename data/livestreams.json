@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-25T20:28:28.667Z",
+  "lastUpdated": "2026-12-26T00:26:20.374Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "6eRi_fceByc",
-          "title": "Pontifical II Vespers of Christmas - 12/25/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/6eRi_fceByc/mqdefault.jpg?v=6b2d8223",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-25T22:00:00Z"
-        },
         {
           "id": "5WsjxqEHWWk",
           "title": "Compline - 12/25/26",
@@ -21,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/5WsjxqEHWWk/mqdefault.jpg?v=6b2c5211",
           "status": "upcoming",
           "scheduledTime": "2026-12-26T01:45:00Z"
+        },
+        {
+          "id": "ZRT9r4lkYQk",
+          "title": "Saint Stephen, protomartyr",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/ZRT9r4lkYQk/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-26T07:30:00Z"
         },
         {
           "id": "YXeYyK17bVs",
@@ -60,15 +60,6 @@
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
           "thumbnail": "https://i.ytimg.com/vi/zcY42sSZ_-Q/mqdefault.jpg?v=6b2d450d",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "XhgLWRmpYRs",
-          "title": "Missa do Dia de Natal",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/XhgLWRmpYRs/mqdefault.jpg?v=6b2ecae1",
           "status": "live",
           "scheduledTime": null
         },
