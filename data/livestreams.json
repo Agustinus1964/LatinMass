@@ -1,41 +1,32 @@
 {
-  "lastUpdated": "2026-12-26T13:35:45.812Z",
+  "lastUpdated": "2026-12-26T18:37:03.718Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "9Xmnxw5Sk7g",
-          "title": "Sat. Dec. 26, 2026   -   St. Stephen,      Protomartyr",
+          "id": "oi5PoP6sqxY",
+          "title": "Sun. Dec. 27, 2026   -   Sunday within the Octave of the Nativity",
           "channel": "Transfiguration Church SSPX",
           "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/9Xmnxw5Sk7g/mqdefault.jpg?v=6b25f3b4",
+          "thumbnail": "https://i.ytimg.com/vi/oi5PoP6sqxY/mqdefault.jpg?v=6b25f56b",
           "status": "upcoming",
-          "scheduledTime": "2026-12-26T16:00:00Z"
+          "scheduledTime": "2026-12-27T15:00:00Z"
+        },
+        {
+          "id": "2zapsJv23uY",
+          "title": "Vesper und Sakramentsandacht - Sonntag in der Weihnachtsoktav - 27. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/2zapsJv23uY/mqdefault.jpg?v=6b28314a",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T16:30:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "Xjq-OxLNdJU",
-          "title": "7am & 9am Mass. St. Stephen, Deacon & Protomartyr. II. 2nd Day in the Octave of Christmas. 12-26-26.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/Xjq-OxLNdJU/mqdefault.jpg?v=6b2e67f8",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "loTdP3yOtxo",
-          "title": "Live Stream Holy Mass from Cleveland USA (Saint Stephen, Protomartyr)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/loTdP3yOtxo/mqdefault.jpg?v=6b2ebb75",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T14:00:00Z"
-        },
         {
           "id": "yd5_ngVhSg8",
           "title": "8am — Sunday within the Christmas Octave",
@@ -55,6 +46,15 @@
           "scheduledTime": "2026-12-27T09:30:00Z"
         },
         {
+          "id": "vDsQbji9JbA",
+          "title": "SUNDAY, 27th DECEMBER 2026 - SUNDAY WITHIN THE OCTAVE OF THE NATIVITY",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/vDsQbji9JbA/mqdefault.jpg?v=6b3004a4",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T10:30:00Z"
+        },
+        {
           "id": "XRSMoK3ooNA",
           "title": "11am — Holy Family",
           "channel": "Oxford Oratory",
@@ -71,6 +71,42 @@
           "thumbnail": "https://i.ytimg.com/vi/oF9WfnQNIQM/mqdefault.jpg?v=6b2eaa6b",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T12:00:00Z"
+        },
+        {
+          "id": "uDTpcorkah8",
+          "title": "Live Stream Holy Mass (Low) from Cleveland USA (Sunday in the Octave of the Nativity)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/uDTpcorkah8/mqdefault.jpg?v=6b2ff755",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T13:00:00Z"
+        },
+        {
+          "id": "wOGXJGgj8NI",
+          "title": "10:30am Sung Mass. Sunday in the Octave of Christmas. II. December 27, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/wOGXJGgj8NI/mqdefault.jpg?v=6b2eaaae",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T15:30:00Z"
+        },
+        {
+          "id": "EAM0zg_L8vo",
+          "title": "Chapelet de Notre Dame des 7 Douleurs",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/EAM0zg_L8vo/mqdefault.jpg?v=6b27f839",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T15:45:00Z"
+        },
+        {
+          "id": "lSLBU1fOEqM",
+          "title": "SUNDAY IN THE OCTAVE OF CHRISTMAS, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/lSLBU1fOEqM/mqdefault.jpg?v=6b2942c4",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T16:30:00Z"
         }
       ]
     }
