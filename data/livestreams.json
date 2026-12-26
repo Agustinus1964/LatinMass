@@ -1,36 +1,9 @@
 {
-  "lastUpdated": "2026-12-26T06:26:16.704Z",
+  "lastUpdated": "2026-12-26T13:35:45.812Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "ZRT9r4lkYQk",
-          "title": "Saint Stephen, protomartyr",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/ZRT9r4lkYQk/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T07:30:00Z"
-        },
-        {
-          "id": "YXeYyK17bVs",
-          "title": "FSSPX Antwerpen - 26/12  H. STEPHANUS",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/YXeYyK17bVs/mqdefault.jpg?v=6b257880",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T09:00:00Z"
-        },
-        {
-          "id": "HXrZIGGrs5Y",
-          "title": "Sung Mass - St. Stephen the First Martyr - 12/26/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/HXrZIGGrs5Y/mqdefault.jpg?v=6b2d17fd",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T11:50:00Z"
-        },
         {
           "id": "9Xmnxw5Sk7g",
           "title": "Sat. Dec. 26, 2026   -   St. Stephen,      Protomartyr",
@@ -46,31 +19,13 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "uf4oZc-BfuA",
-          "title": "Sainte messe du samedi 26 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/uf4oZc-BfuA/mqdefault.jpg?v=6b2640c3",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T08:30:00Z"
-        },
-        {
-          "id": "nM3-1568fJk",
-          "title": "Saturday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/nM3-1568fJk/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T10:00:00Z"
-        },
-        {
           "id": "Xjq-OxLNdJU",
           "title": "7am & 9am Mass. St. Stephen, Deacon & Protomartyr. II. 2nd Day in the Octave of Christmas. 12-26-26.",
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/Xjq-OxLNdJU/mqdefault.jpg?v=6b2e67f8",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T12:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "loTdP3yOtxo",
@@ -80,6 +35,42 @@
           "thumbnail": "https://i.ytimg.com/vi/loTdP3yOtxo/mqdefault.jpg?v=6b2ebb75",
           "status": "upcoming",
           "scheduledTime": "2026-12-26T14:00:00Z"
+        },
+        {
+          "id": "yd5_ngVhSg8",
+          "title": "8am — Sunday within the Christmas Octave",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/yd5_ngVhSg8/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T08:00:00Z"
+        },
+        {
+          "id": "q2YKe7-HmQs",
+          "title": "9:30am — Holy Family",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/q2YKe7-HmQs/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T09:30:00Z"
+        },
+        {
+          "id": "XRSMoK3ooNA",
+          "title": "11am — Holy Family",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/XRSMoK3ooNA/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T11:00:00Z"
+        },
+        {
+          "id": "oF9WfnQNIQM",
+          "title": "7am Low Mass, Rosary, 8:30am Low Mass. Sunday in the Octave of Christmas. II. December 27, 2026.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/oF9WfnQNIQM/mqdefault.jpg?v=6b2eaa6b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T12:00:00Z"
         }
       ]
     }
