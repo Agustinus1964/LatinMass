@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-26T00:26:20.374Z",
+  "lastUpdated": "2026-12-26T06:26:16.704Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "5WsjxqEHWWk",
-          "title": "Compline - 12/25/26",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/5WsjxqEHWWk/mqdefault.jpg?v=6b2c5211",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-26T01:45:00Z"
-        },
         {
           "id": "ZRT9r4lkYQk",
           "title": "Saint Stephen, protomartyr",
@@ -54,15 +45,6 @@
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "zcY42sSZ_-Q",
-          "title": "Secondes vêpres de Noël - HODIE CHRISTUS NATUS EST",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/zcY42sSZ_-Q/mqdefault.jpg?v=6b2d450d",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "uf4oZc-BfuA",
           "title": "Sainte messe du samedi 26 décembre 2026",
