@@ -1,9 +1,18 @@
 {
-  "lastUpdated": "2026-12-26T22:36:48.453Z",
+  "lastUpdated": "2026-12-27T02:12:29.254Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
+        {
+          "id": "2mbvUAC0-_w",
+          "title": "Sung Mass - Sunday in the Octave of Christmas",
+          "channel": "SSPX District of Asia",
+          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
+          "thumbnail": "https://i.ytimg.com/vi/2mbvUAC0-_w/mqdefault.jpg?v=69b6b651",
+          "status": "live",
+          "scheduledTime": null
+        },
         {
           "id": "qeLQHHBKhT4",
           "title": "Domenica nell'Ottava di Natale - Santa Messa cantata - FSSPX Italia",
@@ -21,15 +30,6 @@
           "thumbnail": "https://i.ytimg.com/vi/ubU3W-8bf3Y/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T11:00:00Z"
-        },
-        {
-          "id": "oi5PoP6sqxY",
-          "title": "Sun. Dec. 27, 2026   -   Sunday within the Octave of the Nativity",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/oi5PoP6sqxY/mqdefault.jpg?v=6b25f56b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T15:00:00Z"
         },
         {
           "id": "2zapsJv23uY",
@@ -71,6 +71,15 @@
           "thumbnail": "https://i.ytimg.com/vi/q2YKe7-HmQs/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T09:30:00Z"
+        },
+        {
+          "id": "JBIdkU2zrKI",
+          "title": "Sainte messe de la fête de saint Jean, Apôtre & Evangéliste - IN MEDIO",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/JBIdkU2zrKI/mqdefault.jpg?v=6b30571b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T10:00:00Z"
         },
         {
           "id": "vDsQbji9JbA",
@@ -119,7 +128,7 @@
         },
         {
           "id": "wOGXJGgj8NI",
-          "title": "10:30am Sung Mass. Sunday in the Octave of Christmas. II. December 27, 2026.",
+          "title": "10:30am Sung Mass. Octave of Christmas. II. Inductions into Guild of St. Stephen. December 27, 2026.",
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/wOGXJGgj8NI/mqdefault.jpg?v=6b2eaaae",
@@ -143,6 +152,15 @@
           "thumbnail": "https://i.ytimg.com/vi/lSLBU1fOEqM/mqdefault.jpg?v=6b2942c4",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T16:30:00Z"
+        },
+        {
+          "id": "gL1CLCcY_Ts",
+          "title": "Secondes vêpres de la fête de saint Jean, Apôtre & Evangéliste - EXIIT",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/gL1CLCcY_Ts/mqdefault.jpg?v=6b30579f",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T16:45:00Z"
         }
       ]
     }
