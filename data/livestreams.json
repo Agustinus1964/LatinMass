@@ -1,15 +1,24 @@
 {
-  "lastUpdated": "2026-12-27T02:12:29.254Z",
+  "lastUpdated": "2026-12-27T09:10:03.920Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "2mbvUAC0-_w",
-          "title": "Sung Mass - Sunday in the Octave of Christmas",
-          "channel": "SSPX District of Asia",
-          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
-          "thumbnail": "https://i.ytimg.com/vi/2mbvUAC0-_w/mqdefault.jpg?v=69b6b651",
+          "id": "ZmNAZTY8_s8",
+          "title": "FSSPX Antwerpen - 27/12  ZONDAG onder het OCTAAF",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/ZmNAZTY8_s8/mqdefault.jpg?v=6b2578f1",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "5ymtXiRVckc",
+          "title": "Amt - Sonntag in der Weihnachtsoktav - 27. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/5ymtXiRVckc/mqdefault.jpg?v=6b283126",
           "status": "live",
           "scheduledTime": null
         },
@@ -32,15 +41,6 @@
           "scheduledTime": "2026-12-27T11:00:00Z"
         },
         {
-          "id": "2zapsJv23uY",
-          "title": "Vesper und Sakramentsandacht - Sonntag in der Weihnachtsoktav - 27. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/2zapsJv23uY/mqdefault.jpg?v=6b28314a",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T16:30:00Z"
-        },
-        {
           "id": "JiS4BeDppxQ",
           "title": "Christmas Concert 2026 - St. Thomas Aquinas Seminary",
           "channel": "SSPX Seminary - USA",
@@ -54,15 +54,6 @@
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "yd5_ngVhSg8",
-          "title": "8am — Sunday within the Christmas Octave",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/yd5_ngVhSg8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T08:00:00Z"
-        },
         {
           "id": "q2YKe7-HmQs",
           "title": "9:30am — Holy Family",
@@ -161,6 +152,15 @@
           "thumbnail": "https://i.ytimg.com/vi/gL1CLCcY_Ts/mqdefault.jpg?v=6b30579f",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T16:45:00Z"
+        },
+        {
+          "id": "uMA9YcRrDHY",
+          "title": "Thy Will Be Done",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/uMA9YcRrDHY/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-27T19:00:00Z"
         }
       ]
     }
