@@ -1,53 +1,44 @@
 {
-  "lastUpdated": "2026-12-27T09:10:03.920Z",
+  "lastUpdated": "2026-12-27T16:27:17.470Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "ZmNAZTY8_s8",
-          "title": "FSSPX Antwerpen - 27/12  ZONDAG onder het OCTAAF",
+          "id": "jTEfIBitSUI",
+          "title": "Sunday in the Octave of Christmas, December 27, 2026",
+          "channel": "Saint Isidore Catholic Church - Watkins, Colorado",
+          "channelId": "UCwcR47Gy6U2StngG6FW9OEg",
+          "thumbnail": "https://i.ytimg.com/vi/jTEfIBitSUI/mqdefault.jpg?v=8",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "oi5PoP6sqxY",
+          "title": "Sun. Dec. 27, 2026   -   Sunday within the Octave of the Nativity",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/oi5PoP6sqxY/mqdefault.jpg?v=6b25f56b",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "U5qW0Lr4joo",
+          "title": "FSSPX Antwerpen - 27/12 Gebed voor het Vaderland",
           "channel": "FSSPX Antwerpen",
           "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/ZmNAZTY8_s8/mqdefault.jpg?v=6b2578f1",
+          "thumbnail": "https://i.ytimg.com/vi/U5qW0Lr4joo/mqdefault.jpg?v=6b25793f",
           "status": "live",
           "scheduledTime": null
         },
         {
-          "id": "5ymtXiRVckc",
-          "title": "Amt - Sonntag in der Weihnachtsoktav - 27. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/5ymtXiRVckc/mqdefault.jpg?v=6b283126",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "qeLQHHBKhT4",
-          "title": "Domenica nell'Ottava di Natale - Santa Messa cantata - FSSPX Italia",
-          "channel": "FSSPX Italia",
-          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
-          "thumbnail": "https://i.ytimg.com/vi/qeLQHHBKhT4/mqdefault.jpg",
+          "id": "_te4eCqi5ys",
+          "title": "Mon. Dec.28, 2026   -   The Holy Innocents,  Martyrs",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/_te4eCqi5ys/mqdefault.jpg?v=6b305632",
           "status": "upcoming",
-          "scheduledTime": "2026-12-27T09:25:00Z"
-        },
-        {
-          "id": "ubU3W-8bf3Y",
-          "title": "Sunday in the Christmas Octave",
-          "channel": "SSPX Scotland",
-          "channelId": "UCYTLXswwX616jHMRmpNvj5Q",
-          "thumbnail": "https://i.ytimg.com/vi/ubU3W-8bf3Y/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T11:00:00Z"
-        },
-        {
-          "id": "JiS4BeDppxQ",
-          "title": "Christmas Concert 2026 - St. Thomas Aquinas Seminary",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/JiS4BeDppxQ/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T22:00:00Z"
+          "scheduledTime": "2026-12-28T13:00:00Z"
         }
       ]
     },
@@ -55,67 +46,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "q2YKe7-HmQs",
-          "title": "9:30am — Holy Family",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/q2YKe7-HmQs/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T09:30:00Z"
-        },
-        {
-          "id": "JBIdkU2zrKI",
-          "title": "Sainte messe de la fête de saint Jean, Apôtre & Evangéliste - IN MEDIO",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/JBIdkU2zrKI/mqdefault.jpg?v=6b30571b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T10:00:00Z"
-        },
-        {
-          "id": "vDsQbji9JbA",
-          "title": "SUNDAY, 27th DECEMBER 2026 - SUNDAY WITHIN THE OCTAVE OF THE NATIVITY",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/vDsQbji9JbA/mqdefault.jpg?v=6b3004a4",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T10:30:00Z"
-        },
-        {
-          "id": "XRSMoK3ooNA",
-          "title": "11am — Holy Family",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/XRSMoK3ooNA/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T11:00:00Z"
-        },
-        {
-          "id": "oF9WfnQNIQM",
-          "title": "7am Low Mass, Rosary, 8:30am Low Mass. Sunday in the Octave of Christmas. II. December 27, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/oF9WfnQNIQM/mqdefault.jpg?v=6b2eaa6b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T12:00:00Z"
-        },
-        {
-          "id": "uDTpcorkah8",
-          "title": "Live Stream Holy Mass (Low) from Cleveland USA (Sunday in the Octave of the Nativity)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/uDTpcorkah8/mqdefault.jpg?v=6b2ff755",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T13:00:00Z"
-        },
-        {
           "id": "cP8JREf2xLU",
           "title": "Live Stream Holy Mass (High) from Cleveland USA (Sunday in the Octave of the Nativity)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
           "thumbnail": "https://i.ytimg.com/vi/cP8JREf2xLU/mqdefault.jpg?v=6b303710",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T15:30:00Z"
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "ka0fYYqDYj4",
+          "title": "Mass",
+          "channel": "ICKSP",
+          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
+          "thumbnail": "https://i.ytimg.com/vi/ka0fYYqDYj4/mqdefault.jpg?v=6",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "wOGXJGgj8NI",
@@ -123,8 +69,35 @@
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/wOGXJGgj8NI/mqdefault.jpg?v=6b2eaaae",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T15:30:00Z"
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "lSLBU1fOEqM",
+          "title": "SUNDAY IN THE OCTAVE OF CHRISTMAS, 2026",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/lSLBU1fOEqM/mqdefault.jpg?v=6b2942c4",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "7s7ygIjfUyI",
+          "title": "Sunday 11:15 AM Sung Mass 2026-12-27",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/7s7ygIjfUyI/mqdefault.jpg?v=6b281b41",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "lj9vbhDoGu4",
+          "title": "Sunday within the Octave of Christmas/Dimanche dans l'Octave de Noël",
+          "channel": "St. Clement's Parish Paroisse St-Clement",
+          "channelId": "UC-k7cYplIu_EGCi7iKsLwig",
+          "thumbnail": "https://i.ytimg.com/vi/lj9vbhDoGu4/mqdefault.jpg?v=d",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "EAM0zg_L8vo",
@@ -134,15 +107,6 @@
           "thumbnail": "https://i.ytimg.com/vi/EAM0zg_L8vo/mqdefault.jpg?v=6b27f839",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T15:45:00Z"
-        },
-        {
-          "id": "lSLBU1fOEqM",
-          "title": "SUNDAY IN THE OCTAVE OF CHRISTMAS, 2026",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/lSLBU1fOEqM/mqdefault.jpg?v=6b2942c4",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-27T16:30:00Z"
         },
         {
           "id": "gL1CLCcY_Ts",
@@ -161,6 +125,15 @@
           "thumbnail": "https://i.ytimg.com/vi/uMA9YcRrDHY/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2026-12-27T19:00:00Z"
+        },
+        {
+          "id": "7nhjspqTmmU",
+          "title": "7am Mass. Holy Innocents, Martyrs. II. 4th Day in the Octave of Christmas. Monday, December 28, 2026",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/7nhjspqTmmU/mqdefault.jpg?v=6b2f8c34",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-28T12:00:00Z"
         }
       ]
     }
