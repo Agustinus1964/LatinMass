@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-27T20:52:52.472Z",
+  "lastUpdated": "2026-12-28T00:32:25.712Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "a9AfIWfVBb8",
-          "title": "Holy Innocents 28/12/2026",
-          "channel": "SSPX ANZ-District",
-          "channelId": "UCBqo4pYIxecfKNS8gyvl_7A",
-          "thumbnail": "https://i.ytimg.com/vi/a9AfIWfVBb8/mqdefault.jpg?v=9",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "r2rYk5zcQ1Y",
           "title": "Hl. Messe - Hll. Unschuldige Kinder - 28. Dezember 2026",
@@ -64,15 +55,6 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "ChMvZmwfGyo",
-          "title": "Missa Domingo na Oitava de Natal",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/ChMvZmwfGyo/mqdefault.jpg?v=6b316d2c",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
           "id": "7nhjspqTmmU",
           "title": "7am Mass. Holy Innocents, Martyrs. II. 4th Day in the Octave of Christmas. Monday, December 28, 2026",
           "channel": "St. Mary's on Broadway, FSSP",
@@ -98,6 +80,15 @@
           "thumbnail": "https://i.ytimg.com/vi/eha-XTbpAuY/mqdefault.jpg?v=6b29695e",
           "status": "upcoming",
           "scheduledTime": "2026-12-28T18:00:00Z"
+        },
+        {
+          "id": "_CN1wmL8Xm0",
+          "title": "Live Stream Holy Mass from Cleveland USA (The Holy Innocents, Martyrs)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/_CN1wmL8Xm0/mqdefault.jpg?v=6b31816b",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-28T23:30:00Z"
         }
       ]
     }
