@@ -1,26 +1,17 @@
 {
-  "lastUpdated": "2026-12-28T00:32:25.712Z",
+  "lastUpdated": "2026-12-28T07:41:08.202Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "r2rYk5zcQ1Y",
-          "title": "Hl. Messe - Hll. Unschuldige Kinder - 28. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/r2rYk5zcQ1Y/mqdefault.jpg?v=6b315d01",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-28T06:15:00Z"
-        },
-        {
           "id": "c35IjWc0VPA",
           "title": "The Holy Innocents, martyrs",
           "channel": "SSPX Great Britain",
           "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/c35IjWc0VPA/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-28T07:30:00Z"
+          "thumbnail": "https://i.ytimg.com/vi/c35IjWc0VPA/mqdefault.jpg?v=3",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "_te4eCqi5ys",
@@ -48,6 +39,15 @@
           "thumbnail": "https://i.ytimg.com/vi/q2nco4-MYmM/mqdefault.jpg?v=6b2f60a4",
           "status": "upcoming",
           "scheduledTime": "2026-12-28T17:30:00Z"
+        },
+        {
+          "id": "Ye4PkoBVOsM",
+          "title": "Hl. Messe - 29. Dezember 2026",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/Ye4PkoBVOsM/mqdefault.jpg?v=6b315d3e",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-29T06:15:00Z"
         }
       ]
     },
