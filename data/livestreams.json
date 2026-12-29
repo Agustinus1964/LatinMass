@@ -1,27 +1,9 @@
 {
-  "lastUpdated": "2026-12-29T17:41:03.541Z",
+  "lastUpdated": "2026-12-29T23:01:11.742Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "d6mxukNpBC0",
-          "title": "FSSPX Antwerpen - 29/12  ONDER het OCTAAF van KERSTMIS",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/d6mxukNpBC0/mqdefault.jpg?v=6b2f60ef",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "z7tPmTgXU8w",
-          "title": "Rosenkranz und hl. Messe - 29. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/z7tPmTgXU8w/mqdefault.jpg?v=6b315d57",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "YX-Yekg7HV4",
           "title": "Hl. Messe - 30. Dezember 2026",
@@ -39,6 +21,15 @@
           "thumbnail": "https://i.ytimg.com/vi/R-LJDjdYw-k/mqdefault.jpg?v=6b2f61b0",
           "status": "upcoming",
           "scheduledTime": "2026-12-30T06:30:00Z"
+        },
+        {
+          "id": "YMVy05orJA8",
+          "title": "Day in the Octave of Christmas",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/YMVy05orJA8/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-30T07:30:00Z"
         },
         {
           "id": "nvB7jsZ6vlQ",
@@ -64,24 +55,6 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "wsz91hRVnJ8",
-          "title": "Tuesday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/wsz91hRVnJ8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-29T18:00:00Z"
-        },
-        {
-          "id": "MUkH7t664mE",
-          "title": "Sainte messe du mardi 29 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/MUkH7t664mE/mqdefault.jpg?v=6b2abaa3",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-29T18:00:00Z"
-        },
-        {
           "id": "P-nWix7Evxk",
           "title": "7am Mass. 6th Day in the Octave of Christmas. II. Wednesday, December 30, 2026.",
           "channel": "St. Mary's on Broadway, FSSP",
@@ -98,6 +71,15 @@
           "thumbnail": "https://i.ytimg.com/vi/l-IMRbGwnT0/mqdefault.jpg?v=6b33bd1e",
           "status": "upcoming",
           "scheduledTime": "2026-12-30T12:30:00Z"
+        },
+        {
+          "id": "S-L4P_Z1QQk",
+          "title": "Sainte messe du mercredi 30 décembre 2026",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/S-L4P_Z1QQk/mqdefault.jpg?v=6b2c0c52",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-30T18:00:00Z"
         }
       ]
     }
