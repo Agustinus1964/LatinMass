@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T18:29:20.797Z",
+  "lastUpdated": "2026-12-29T02:02:52.719Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
@@ -12,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/Ye4PkoBVOsM/mqdefault.jpg?v=6b315d3e",
           "status": "upcoming",
           "scheduledTime": "2026-12-29T06:15:00Z"
+        },
+        {
+          "id": "w4TNocmC5xU",
+          "title": "St. Thomas of Canterbury, Bishop and Martyr",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/w4TNocmC5xU/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-29T07:30:00Z"
         },
         {
           "id": "NDOSxWEneDg",
@@ -46,33 +55,6 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "SxVyzsuP7mg",
-          "title": "Mass",
-          "channel": "ICKSP",
-          "channelId": "UCBb7H5dkIrNjCmwBSwUX9Zw",
-          "thumbnail": "https://i.ytimg.com/vi/SxVyzsuP7mg/mqdefault.jpg?v=7",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "eha-XTbpAuY",
-          "title": "Sainte messe du lundi 28 décembre 2026",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/eha-XTbpAuY/mqdefault.jpg?v=6b29695e",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-28T18:00:00Z"
-        },
-        {
-          "id": "_CN1wmL8Xm0",
-          "title": "Live Stream Holy Mass from Cleveland USA (The Holy Innocents, Martyrs)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/_CN1wmL8Xm0/mqdefault.jpg?v=6b31816b",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-28T23:30:00Z"
-        },
-        {
           "id": "99XR9r5mdZ4",
           "title": "Tuesday, 29 December 2026 - 5th Day within the Octave of the Nativity",
           "channel": "Sacred Heart Church - Limerick - ICKSP",
@@ -89,6 +71,15 @@
           "thumbnail": "https://i.ytimg.com/vi/OD-ChJJ5qL0/mqdefault.jpg?v=6b30ca71",
           "status": "upcoming",
           "scheduledTime": "2026-12-29T12:00:00Z"
+        },
+        {
+          "id": "BklsXQG4LJ0",
+          "title": "Live Stream Holy Mass from Cleveland USA (The Fifth Day in the Octave of the Nativity)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/BklsXQG4LJ0/mqdefault.jpg?v=6b32fbad",
+          "status": "upcoming",
+          "scheduledTime": "2026-12-29T12:30:00Z"
         },
         {
           "id": "wsz91hRVnJ8",
