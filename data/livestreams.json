@@ -1,45 +1,9 @@
 {
-  "lastUpdated": "2026-12-31T15:35:01.053Z",
+  "lastUpdated": "2026-12-31T21:41:38.465Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "81sVsX7YrsI",
-          "title": "FSSPX Antwerpen - 31/12 Priester-Uur-Gebed",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/81sVsX7YrsI/mqdefault.jpg?v=6b2f621c",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "e94gCJ5f8DE",
-          "title": "Jahresschlussandacht und hl. Messe - 31. Dezember 2026",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/e94gCJ5f8DE/mqdefault.jpg?v=6b315def",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T16:00:00Z"
-        },
-        {
-          "id": "dPISokO7w3M",
-          "title": "Bractwo znakiem sprzeciwu dla wrogów wiary",
-          "channel": "FSSPX Polska",
-          "channelId": "UCnV-tygITtUk-rMC9PqEIpg",
-          "thumbnail": "https://i.ytimg.com/vi/dPISokO7w3M/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T16:00:00Z"
-        },
-        {
-          "id": "QQ9DnPeosYg",
-          "title": "FSSPX Antwerpen - 31/12  ONDER het OCTAAF van KERSTMIS",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/QQ9DnPeosYg/mqdefault.jpg?v=6b2f62c2",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T17:30:00Z"
-        },
         {
           "id": "RaK0s_-1p8M",
           "title": "Thurs. Dec. 31, 2026   -   Seventh day within the Octave of the Nativity",
@@ -48,6 +12,15 @@
           "thumbnail": "https://i.ytimg.com/vi/RaK0s_-1p8M/mqdefault.jpg?v=6b306b57",
           "status": "upcoming",
           "scheduledTime": "2026-12-31T23:00:00Z"
+        },
+        {
+          "id": "ZgcNkVqAnJQ",
+          "title": "Octave of the Nativity of Our Lord",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/ZgcNkVqAnJQ/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T07:30:00Z"
         },
         {
           "id": "NlNd5SexLGg",
@@ -59,15 +32,6 @@
           "scheduledTime": "2027-01-01T08:30:00Z"
         },
         {
-          "id": "W6RolojzcUQ",
-          "title": "FSSPX Antwerpen - 01/01  BESNIJDENIS des HEREN",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/W6RolojzcUQ/mqdefault.jpg?v=6b2f6310",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T09:30:00Z"
-        },
-        {
           "id": "cQw6GL0qBnc",
           "title": "Fri. Jan. 1, 2026   -   Octave Day of the Nativity of Our Lord      (First Friday)",
           "channel": "Transfiguration Church SSPX",
@@ -75,6 +39,15 @@
           "thumbnail": "https://i.ytimg.com/vi/cQw6GL0qBnc/mqdefault.jpg?v=6b306863",
           "status": "upcoming",
           "scheduledTime": "2027-01-01T15:00:00Z"
+        },
+        {
+          "id": "GU08X_vBTNY",
+          "title": "Vesper und Sühneandacht - Beschneidung des Herrn - 01. Januar 2027",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/GU08X_vBTNY/mqdefault.jpg?v=6b315e59",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T16:00:00Z"
         }
       ]
     },
@@ -82,22 +55,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "8Oh9cyD7QDg",
-          "title": "Thursday, 31 December 2026 - 7th Day within the Octave of the Nativity & TE DEUM",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/8Oh9cyD7QDg/mqdefault.jpg?v=6b2ace13",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T17:00:00Z"
+          "id": "wRvkwd7kyqU",
+          "title": "Missa Rezada na Oitava de Natal e sermão da retrospectiva",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/wRvkwd7kyqU/mqdefault.jpg?v=6b36b20f",
+          "status": "live",
+          "scheduledTime": null
         },
         {
-          "id": "LGeTaDczjZo",
-          "title": "Sainte messe de la fête de Saint Silvestre & Te Deum - SI DILIGIS ME",
+          "id": "s2sjB8TBqxE",
+          "title": "Sainte messe de la fête de la Circoncision de Notre Seigneur - PUER NATUS EST NOBIS",
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/LGeTaDczjZo/mqdefault.jpg?v=6b30582a",
+          "thumbnail": "https://i.ytimg.com/vi/s2sjB8TBqxE/mqdefault.jpg?v=6b36a265",
           "status": "upcoming",
-          "scheduledTime": "2026-12-31T18:00:00Z"
+          "scheduledTime": "2027-01-01T10:00:00Z"
         },
         {
           "id": "Xxpcepvxhls",
@@ -107,6 +80,24 @@
           "thumbnail": "https://i.ytimg.com/vi/Xxpcepvxhls/mqdefault.jpg?v=6b2ace55",
           "status": "upcoming",
           "scheduledTime": "2027-01-01T10:30:00Z"
+        },
+        {
+          "id": "h2E7m50VKK0",
+          "title": "First Friday 6 AM New Year's Mass",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/h2E7m50VKK0/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T10:59:00Z"
+        },
+        {
+          "id": "xjW5rABm52I",
+          "title": "First Friday 8 AM New Year's Mass",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/xjW5rABm52I/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T12:58:00Z"
         },
         {
           "id": "57LlLqYQVDo",
