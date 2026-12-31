@@ -1,26 +1,17 @@
 {
-  "lastUpdated": "2026-12-31T07:00:52.063Z",
+  "lastUpdated": "2026-12-31T15:35:01.053Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "RkW4i29HbV8",
-          "title": "Day within the Octave of Christmas",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/RkW4i29HbV8/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T07:30:00Z"
-        },
         {
           "id": "81sVsX7YrsI",
           "title": "FSSPX Antwerpen - 31/12 Priester-Uur-Gebed",
           "channel": "FSSPX Antwerpen",
           "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
           "thumbnail": "https://i.ytimg.com/vi/81sVsX7YrsI/mqdefault.jpg?v=6b2f621c",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T14:30:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "e94gCJ5f8DE",
@@ -57,30 +48,39 @@
           "thumbnail": "https://i.ytimg.com/vi/RaK0s_-1p8M/mqdefault.jpg?v=6b306b57",
           "status": "upcoming",
           "scheduledTime": "2026-12-31T23:00:00Z"
+        },
+        {
+          "id": "NlNd5SexLGg",
+          "title": "Amt - Beschneidung des Herrn - 01. Januar 2027",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/NlNd5SexLGg/mqdefault.jpg?v=6b315e2d",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T08:30:00Z"
+        },
+        {
+          "id": "W6RolojzcUQ",
+          "title": "FSSPX Antwerpen - 01/01  BESNIJDENIS des HEREN",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/W6RolojzcUQ/mqdefault.jpg?v=6b2f6310",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T09:30:00Z"
+        },
+        {
+          "id": "cQw6GL0qBnc",
+          "title": "Fri. Jan. 1, 2026   -   Octave Day of the Nativity of Our Lord      (First Friday)",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/cQw6GL0qBnc/mqdefault.jpg?v=6b306863",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T15:00:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "ttJkzH39Abw",
-          "title": "7am Mass & 9am Mass. 7th Day in the Octave of Christmas. II. Thursday, December 31, 2026.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/ttJkzH39Abw/mqdefault.jpg?v=6b35fcf5",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T12:00:00Z"
-        },
-        {
-          "id": "7Xkp2zye4i4",
-          "title": "Live Stream Holy Mass from Cleveland USA (The Seventh Day in the Octave of the Nativity)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/7Xkp2zye4i4/mqdefault.jpg?v=6b350b60",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T12:30:00Z"
-        },
         {
           "id": "8Oh9cyD7QDg",
           "title": "Thursday, 31 December 2026 - 7th Day within the Octave of the Nativity & TE DEUM",
@@ -98,6 +98,33 @@
           "thumbnail": "https://i.ytimg.com/vi/LGeTaDczjZo/mqdefault.jpg?v=6b30582a",
           "status": "upcoming",
           "scheduledTime": "2026-12-31T18:00:00Z"
+        },
+        {
+          "id": "Xxpcepvxhls",
+          "title": "Friday, 1 January 2027 - VENI CREATOR - Octave Day of the Nativity",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/Xxpcepvxhls/mqdefault.jpg?v=6b2ace55",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T10:30:00Z"
+        },
+        {
+          "id": "57LlLqYQVDo",
+          "title": "First Friday: 8:30am Low Mass & 10:30am Solemn Mass. The Octave of Christmas. II. January 1, 2027.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/57LlLqYQVDo/mqdefault.jpg?v=6b30cc72",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T13:30:00Z"
+        },
+        {
+          "id": "03J2-JJgL_A",
+          "title": "Live Stream Holy Mass from Cleveland USA (The Circumcision of the Lord, Octave-Day of the Nativity)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/03J2-JJgL_A/mqdefault.jpg?v=6b365679",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T14:00:00Z"
         }
       ]
     }
