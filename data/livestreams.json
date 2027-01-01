@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2027-01-01T02:23:17.167Z",
+  "lastUpdated": "2027-01-01T09:59:53.245Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "ZgcNkVqAnJQ",
-          "title": "Octave of the Nativity of Our Lord",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/ZgcNkVqAnJQ/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T07:30:00Z"
+          "id": "W6RolojzcUQ",
+          "title": "FSSPX Antwerpen - 01/01  BESNIJDENIS des HEREN",
+          "channel": "FSSPX Antwerpen",
+          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
+          "thumbnail": "https://i.ytimg.com/vi/W6RolojzcUQ/mqdefault.jpg?v=6b2f6310",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "NlNd5SexLGg",
@@ -19,17 +19,35 @@
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
           "thumbnail": "https://i.ytimg.com/vi/NlNd5SexLGg/mqdefault.jpg?v=6b315e2d",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T08:30:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "hbkVIip61pI",
           "title": "Ottava della Natività di Nostro Signore Gesù Cristo - Santa Messa cantata - FSSPX Italia",
           "channel": "FSSPX Italia",
           "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
-          "thumbnail": "https://i.ytimg.com/vi/hbkVIip61pI/mqdefault.jpg",
+          "thumbnail": "https://i.ytimg.com/vi/hbkVIip61pI/mqdefault.jpg?v=1",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "K481gCIyDOE",
+          "title": "Low Mass -Most Holy Name of Jesus -1/1/27",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/K481gCIyDOE/mqdefault.jpg?v=6b370e1d",
           "status": "upcoming",
-          "scheduledTime": "2027-01-01T09:25:00Z"
+          "scheduledTime": "2027-01-01T12:20:00Z"
+        },
+        {
+          "id": "O5MHGB6DOv0",
+          "title": "Sung Mass -Most Holy Name of Jesus -1/1/27",
+          "channel": "SSPX Seminary - USA",
+          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
+          "thumbnail": "https://i.ytimg.com/vi/O5MHGB6DOv0/mqdefault.jpg?v=6b370e42",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T15:00:00Z"
         },
         {
           "id": "cQw6GL0qBnc",
@@ -48,6 +66,15 @@
           "thumbnail": "https://i.ytimg.com/vi/GU08X_vBTNY/mqdefault.jpg?v=6b315e59",
           "status": "upcoming",
           "scheduledTime": "2027-01-01T16:00:00Z"
+        },
+        {
+          "id": "Wg5BZ9pUlgU",
+          "title": "Hl. Messe - 02. Januar 2027",
+          "channel": "Kirchgemeinde Sancta Maria Wil",
+          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
+          "thumbnail": "https://i.ytimg.com/vi/Wg5BZ9pUlgU/mqdefault.jpg?v=6b315e80",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T06:15:00Z"
         }
       ]
     },
@@ -55,13 +82,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
+          "id": "0ymXNu71oYk",
+          "title": "Friday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/0ymXNu71oYk/mqdefault.jpg",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
           "id": "s2sjB8TBqxE",
           "title": "Sainte messe de la fête de la Circoncision de Notre Seigneur - PUER NATUS EST NOBIS",
           "channel": "Ite Missa Est",
           "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
           "thumbnail": "https://i.ytimg.com/vi/s2sjB8TBqxE/mqdefault.jpg?v=6b36a265",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T10:00:00Z"
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "Xxpcepvxhls",
@@ -125,6 +161,15 @@
           "thumbnail": "https://i.ytimg.com/vi/E6OKNf5j1o0/mqdefault.jpg?v=6b1979af",
           "status": "upcoming",
           "scheduledTime": "2027-01-02T00:00:00Z"
+        },
+        {
+          "id": "o1ZRr_iIcdc",
+          "title": "Saturday",
+          "channel": "Oxford Oratory",
+          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
+          "thumbnail": "https://i.ytimg.com/vi/o1ZRr_iIcdc/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T10:00:00Z"
         }
       ]
     }
