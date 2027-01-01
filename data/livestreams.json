@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2026-12-31T21:41:38.465Z",
+  "lastUpdated": "2027-01-01T02:23:17.167Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "RaK0s_-1p8M",
-          "title": "Thurs. Dec. 31, 2026   -   Seventh day within the Octave of the Nativity",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/RaK0s_-1p8M/mqdefault.jpg?v=6b306b57",
-          "status": "upcoming",
-          "scheduledTime": "2026-12-31T23:00:00Z"
-        },
         {
           "id": "ZgcNkVqAnJQ",
           "title": "Octave of the Nativity of Our Lord",
@@ -30,6 +21,15 @@
           "thumbnail": "https://i.ytimg.com/vi/NlNd5SexLGg/mqdefault.jpg?v=6b315e2d",
           "status": "upcoming",
           "scheduledTime": "2027-01-01T08:30:00Z"
+        },
+        {
+          "id": "hbkVIip61pI",
+          "title": "Ottava della Natività di Nostro Signore Gesù Cristo - Santa Messa cantata - FSSPX Italia",
+          "channel": "FSSPX Italia",
+          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
+          "thumbnail": "https://i.ytimg.com/vi/hbkVIip61pI/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T09:25:00Z"
         },
         {
           "id": "cQw6GL0qBnc",
@@ -54,15 +54,6 @@
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "wRvkwd7kyqU",
-          "title": "Missa Rezada na Oitava de Natal e sermão da retrospectiva",
-          "channel": "Missa Tridentina em Brasília",
-          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
-          "thumbnail": "https://i.ytimg.com/vi/wRvkwd7kyqU/mqdefault.jpg?v=6b36b20f",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "s2sjB8TBqxE",
           "title": "Sainte messe de la fête de la Circoncision de Notre Seigneur - PUER NATUS EST NOBIS",
@@ -116,6 +107,24 @@
           "thumbnail": "https://i.ytimg.com/vi/03J2-JJgL_A/mqdefault.jpg?v=6b365679",
           "status": "upcoming",
           "scheduledTime": "2027-01-01T14:00:00Z"
+        },
+        {
+          "id": "1N1l8HQ0bAs",
+          "title": "First Friday 7 PM Traditional Latin Mass and Benediction 01/01/2027",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/1N1l8HQ0bAs/mqdefault.jpg",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-01T23:55:00Z"
+        },
+        {
+          "id": "E6OKNf5j1o0",
+          "title": "OCTAVE OF CHRISTMAS, 2027",
+          "channel": "National Shrine of Saint Alphonsus Liguori",
+          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
+          "thumbnail": "https://i.ytimg.com/vi/E6OKNf5j1o0/mqdefault.jpg?v=6b1979af",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T00:00:00Z"
         }
       ]
     }
