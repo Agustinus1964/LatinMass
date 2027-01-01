@@ -1,71 +1,17 @@
 {
-  "lastUpdated": "2027-01-01T09:59:53.245Z",
+  "lastUpdated": "2027-01-01T18:04:15.434Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "W6RolojzcUQ",
-          "title": "FSSPX Antwerpen - 01/01  BESNIJDENIS des HEREN",
-          "channel": "FSSPX Antwerpen",
-          "channelId": "UCOSyx9ZAMY0c3mE4aGDPA-Q",
-          "thumbnail": "https://i.ytimg.com/vi/W6RolojzcUQ/mqdefault.jpg?v=6b2f6310",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "NlNd5SexLGg",
-          "title": "Amt - Beschneidung des Herrn - 01. Januar 2027",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/NlNd5SexLGg/mqdefault.jpg?v=6b315e2d",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "hbkVIip61pI",
-          "title": "Ottava della Natività di Nostro Signore Gesù Cristo - Santa Messa cantata - FSSPX Italia",
-          "channel": "FSSPX Italia",
-          "channelId": "UC-2rfS6vNWzKMYrfb4t2d5Q",
-          "thumbnail": "https://i.ytimg.com/vi/hbkVIip61pI/mqdefault.jpg?v=1",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "K481gCIyDOE",
-          "title": "Low Mass -Most Holy Name of Jesus -1/1/27",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/K481gCIyDOE/mqdefault.jpg?v=6b370e1d",
+          "id": "JKPGUmrHQT0",
+          "title": "Sung Mass - Saturday of Our Lady (First Saturday)",
+          "channel": "SSPX District of Asia",
+          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
+          "thumbnail": "https://i.ytimg.com/vi/JKPGUmrHQT0/mqdefault.jpg?v=6b379e39",
           "status": "upcoming",
-          "scheduledTime": "2027-01-01T12:20:00Z"
-        },
-        {
-          "id": "O5MHGB6DOv0",
-          "title": "Sung Mass -Most Holy Name of Jesus -1/1/27",
-          "channel": "SSPX Seminary - USA",
-          "channelId": "UCZoB5_BphShGRovMZ2AsG5A",
-          "thumbnail": "https://i.ytimg.com/vi/O5MHGB6DOv0/mqdefault.jpg?v=6b370e42",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T15:00:00Z"
-        },
-        {
-          "id": "cQw6GL0qBnc",
-          "title": "Fri. Jan. 1, 2026   -   Octave Day of the Nativity of Our Lord      (First Friday)",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/cQw6GL0qBnc/mqdefault.jpg?v=6b306863",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T15:00:00Z"
-        },
-        {
-          "id": "GU08X_vBTNY",
-          "title": "Vesper und Sühneandacht - Beschneidung des Herrn - 01. Januar 2027",
-          "channel": "Kirchgemeinde Sancta Maria Wil",
-          "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/GU08X_vBTNY/mqdefault.jpg?v=6b315e59",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T16:00:00Z"
+          "scheduledTime": "2027-01-02T03:30:00Z"
         },
         {
           "id": "Wg5BZ9pUlgU",
@@ -75,75 +21,21 @@
           "thumbnail": "https://i.ytimg.com/vi/Wg5BZ9pUlgU/mqdefault.jpg?v=6b315e80",
           "status": "upcoming",
           "scheduledTime": "2027-01-02T06:15:00Z"
+        },
+        {
+          "id": "jyLROwThizk",
+          "title": "Sat. Jan. 2, 2027   -   Blessed Virgin Mary on Saturday    (First Saturday)",
+          "channel": "Transfiguration Church SSPX",
+          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
+          "thumbnail": "https://i.ytimg.com/vi/jyLROwThizk/mqdefault.jpg?v=6b306339",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T14:00:00Z"
         }
       ]
     },
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "0ymXNu71oYk",
-          "title": "Friday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/0ymXNu71oYk/mqdefault.jpg",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "s2sjB8TBqxE",
-          "title": "Sainte messe de la fête de la Circoncision de Notre Seigneur - PUER NATUS EST NOBIS",
-          "channel": "Ite Missa Est",
-          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
-          "thumbnail": "https://i.ytimg.com/vi/s2sjB8TBqxE/mqdefault.jpg?v=6b36a265",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "Xxpcepvxhls",
-          "title": "Friday, 1 January 2027 - VENI CREATOR - Octave Day of the Nativity",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/Xxpcepvxhls/mqdefault.jpg?v=6b2ace55",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T10:30:00Z"
-        },
-        {
-          "id": "h2E7m50VKK0",
-          "title": "First Friday 6 AM New Year's Mass",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/h2E7m50VKK0/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T10:59:00Z"
-        },
-        {
-          "id": "xjW5rABm52I",
-          "title": "First Friday 8 AM New Year's Mass",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/xjW5rABm52I/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T12:58:00Z"
-        },
-        {
-          "id": "57LlLqYQVDo",
-          "title": "First Friday: 8:30am Low Mass & 10:30am Solemn Mass. The Octave of Christmas. II. January 1, 2027.",
-          "channel": "St. Mary's on Broadway, FSSP",
-          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
-          "thumbnail": "https://i.ytimg.com/vi/57LlLqYQVDo/mqdefault.jpg?v=6b30cc72",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T13:30:00Z"
-        },
-        {
-          "id": "03J2-JJgL_A",
-          "title": "Live Stream Holy Mass from Cleveland USA (The Circumcision of the Lord, Octave-Day of the Nativity)",
-          "channel": "Usus Antiquior",
-          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/03J2-JJgL_A/mqdefault.jpg?v=6b365679",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T14:00:00Z"
-        },
         {
           "id": "1N1l8HQ0bAs",
           "title": "First Friday 7 PM Traditional Latin Mass and Benediction 01/01/2027",
@@ -170,6 +62,33 @@
           "thumbnail": "https://i.ytimg.com/vi/o1ZRr_iIcdc/mqdefault.jpg",
           "status": "upcoming",
           "scheduledTime": "2027-01-02T10:00:00Z"
+        },
+        {
+          "id": "5S9zeckSJnk",
+          "title": "Saturday, 2 January 2027 - Blessed Virgin Mary on Saturday",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/5S9zeckSJnk/mqdefault.jpg?v=6b37b27a",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T10:30:00Z"
+        },
+        {
+          "id": "T_smrOVwEUk",
+          "title": "First Saturday: 7am & 9am Mass. Our Lady on Saturday. IV. January 2, 2027.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/T_smrOVwEUk/mqdefault.jpg?v=6b37d222",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T12:00:00Z"
+        },
+        {
+          "id": "BYdiv5q8Cfw",
+          "title": "Live Stream Holy Mass from Cleveland (1st Saturday—The Immaculate Heart of the Blessed Virgin Mary)",
+          "channel": "Usus Antiquior",
+          "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
+          "thumbnail": "https://i.ytimg.com/vi/BYdiv5q8Cfw/mqdefault.jpg?v=6b37c0bd",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-02T14:00:00Z"
         }
       ]
     }
