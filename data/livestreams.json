@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T18:04:15.434Z",
+  "lastUpdated": "2027-01-01T23:56:24.407Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
@@ -23,13 +23,13 @@
           "scheduledTime": "2027-01-02T06:15:00Z"
         },
         {
-          "id": "jyLROwThizk",
-          "title": "Sat. Jan. 2, 2027   -   Blessed Virgin Mary on Saturday    (First Saturday)",
-          "channel": "Transfiguration Church SSPX",
-          "channelId": "UC_W1sjtJTk7pE1j-EUbR5Tg",
-          "thumbnail": "https://i.ytimg.com/vi/jyLROwThizk/mqdefault.jpg?v=6b306339",
+          "id": "E6RtoVq7N7Q",
+          "title": "Our Lady on Saturday",
+          "channel": "SSPX Great Britain",
+          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
+          "thumbnail": "https://i.ytimg.com/vi/E6RtoVq7N7Q/mqdefault.jpg",
           "status": "upcoming",
-          "scheduledTime": "2027-01-02T14:00:00Z"
+          "scheduledTime": "2027-01-02T07:30:00Z"
         }
       ]
     },
@@ -37,22 +37,22 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "1N1l8HQ0bAs",
-          "title": "First Friday 7 PM Traditional Latin Mass and Benediction 01/01/2027",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/1N1l8HQ0bAs/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-01T23:55:00Z"
-        },
-        {
           "id": "E6OKNf5j1o0",
           "title": "OCTAVE OF CHRISTMAS, 2027",
           "channel": "National Shrine of Saint Alphonsus Liguori",
           "channelId": "UCItp3GIpTS67DvqOLuWuWig",
           "thumbnail": "https://i.ytimg.com/vi/E6OKNf5j1o0/mqdefault.jpg?v=6b1979af",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-02T00:00:00Z"
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "1N1l8HQ0bAs",
+          "title": "First Friday 7 PM Traditional Latin Mass and Benediction 01/01/2027",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/1N1l8HQ0bAs/mqdefault.jpg",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "o1ZRr_iIcdc",
@@ -86,7 +86,7 @@
           "title": "Live Stream Holy Mass from Cleveland (1st Saturday—The Immaculate Heart of the Blessed Virgin Mary)",
           "channel": "Usus Antiquior",
           "channelId": "UC-HuFJsZMy5CdwfXp9j-J0Q",
-          "thumbnail": "https://i.ytimg.com/vi/BYdiv5q8Cfw/mqdefault.jpg?v=6b37c0bd",
+          "thumbnail": "https://i.ytimg.com/vi/BYdiv5q8Cfw/mqdefault.jpg?v=6b37eb1d",
           "status": "upcoming",
           "scheduledTime": "2027-01-02T14:00:00Z"
         }
