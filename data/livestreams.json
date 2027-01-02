@@ -1,26 +1,17 @@
 {
-  "lastUpdated": "2027-01-02T04:59:51.538Z",
+  "lastUpdated": "2027-01-02T12:02:02.387Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
         {
-          "id": "Wg5BZ9pUlgU",
-          "title": "Hl. Messe - 02. Januar 2027",
+          "id": "FhRulWcaQ0w",
+          "title": "Amt - Fest des allerheiligsten Namen Jesu - 03. Januar 2027",
           "channel": "Kirchgemeinde Sancta Maria Wil",
           "channelId": "UC6qx2PRO71pPHKgrSIfNVOw",
-          "thumbnail": "https://i.ytimg.com/vi/Wg5BZ9pUlgU/mqdefault.jpg?v=6b315e80",
+          "thumbnail": "https://i.ytimg.com/vi/FhRulWcaQ0w/mqdefault.jpg?v=6b315eb9",
           "status": "upcoming",
-          "scheduledTime": "2027-01-02T06:15:00Z"
-        },
-        {
-          "id": "E6RtoVq7N7Q",
-          "title": "Our Lady on Saturday",
-          "channel": "SSPX Great Britain",
-          "channelId": "UCQKWgHLZxKCmIIRmok8tNuw",
-          "thumbnail": "https://i.ytimg.com/vi/E6RtoVq7N7Q/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-02T07:30:00Z"
+          "scheduledTime": "2027-01-03T08:30:00Z"
         }
       ]
     },
@@ -28,31 +19,31 @@
       "name": "Non-SSPX Latin Mass",
       "videos": [
         {
-          "id": "o1ZRr_iIcdc",
-          "title": "Saturday",
-          "channel": "Oxford Oratory",
-          "channelId": "UCZ6YQ4ZBs0fbeNPHl16YyFw",
-          "thumbnail": "https://i.ytimg.com/vi/o1ZRr_iIcdc/mqdefault.jpg",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-02T10:00:00Z"
-        },
-        {
-          "id": "5S9zeckSJnk",
-          "title": "Saturday, 2 January 2027 - Blessed Virgin Mary on Saturday",
-          "channel": "Sacred Heart Church - Limerick - ICKSP",
-          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
-          "thumbnail": "https://i.ytimg.com/vi/5S9zeckSJnk/mqdefault.jpg?v=6b37b27a",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-02T10:30:00Z"
-        },
-        {
           "id": "T_smrOVwEUk",
           "title": "First Saturday: 7am & 9am Mass. Our Lady on Saturday. IV. January 2, 2027.",
           "channel": "St. Mary's on Broadway, FSSP",
           "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
           "thumbnail": "https://i.ytimg.com/vi/T_smrOVwEUk/mqdefault.jpg?v=6b37d222",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-02T12:00:00Z"
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "8zBqmEqlh5M",
+          "title": "Saturday 7 AM Catholic Mass for 01/02/2027",
+          "channel": "St. Benedict Parish",
+          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
+          "thumbnail": "https://i.ytimg.com/vi/8zBqmEqlh5M/mqdefault.jpg?v=6b2fb814",
+          "status": "live",
+          "scheduledTime": null
+        },
+        {
+          "id": "9M67m4ZolNg",
+          "title": "Missa Rezada",
+          "channel": "Missa Tridentina em Brasília",
+          "channelId": "UCYTjPJ08-aYoFddIcdRDRaA",
+          "thumbnail": "https://i.ytimg.com/vi/9M67m4ZolNg/mqdefault.jpg?v=6b38df0b",
+          "status": "live",
+          "scheduledTime": null
         },
         {
           "id": "BYdiv5q8Cfw",
@@ -62,6 +53,33 @@
           "thumbnail": "https://i.ytimg.com/vi/BYdiv5q8Cfw/mqdefault.jpg?v=6b37eb1d",
           "status": "upcoming",
           "scheduledTime": "2027-01-02T14:00:00Z"
+        },
+        {
+          "id": "G4F5-fqnvaU",
+          "title": "Sainte messe de la fête de sainte Geneviève, patronne de Paris - GAUDENS GAUDEBO",
+          "channel": "Ite Missa Est",
+          "channelId": "UCIz1_vK-gfwd26Q3cIvDxPg",
+          "thumbnail": "https://i.ytimg.com/vi/G4F5-fqnvaU/mqdefault.jpg?v=6b378210",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-03T10:00:00Z"
+        },
+        {
+          "id": "R4rDNcqWgJ4",
+          "title": "Sunday, 3 January 2027 - Most Holy Name of Jesus",
+          "channel": "Sacred Heart Church - Limerick - ICKSP",
+          "channelId": "UCHhWuGhHEo7HCEKJ1MObM9g",
+          "thumbnail": "https://i.ytimg.com/vi/R4rDNcqWgJ4/mqdefault.jpg?v=6b37b2ae",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-03T10:30:00Z"
+        },
+        {
+          "id": "zLQQQQLwlA8",
+          "title": "7am Low Mass, Rosary, 8:30am Low Mass. The Holy Name of Jesus. II. Sunday, December 3, 2027.",
+          "channel": "St. Mary's on Broadway, FSSP",
+          "channelId": "UCKyyBg-7STnPDO_-oEQWY0g",
+          "thumbnail": "https://i.ytimg.com/vi/zLQQQQLwlA8/mqdefault.jpg?v=6b37d158",
+          "status": "upcoming",
+          "scheduledTime": "2027-01-03T12:00:00Z"
         }
       ]
     }
