@@ -1,18 +1,9 @@
 {
-  "lastUpdated": "2027-01-01T23:56:24.407Z",
+  "lastUpdated": "2027-01-02T04:59:51.538Z",
   "categories": {
     "sspx": {
       "name": "SSPX Latin Mass",
       "videos": [
-        {
-          "id": "JKPGUmrHQT0",
-          "title": "Sung Mass - Saturday of Our Lady (First Saturday)",
-          "channel": "SSPX District of Asia",
-          "channelId": "UCm44MLLBK5wohdkgL7L0I8g",
-          "thumbnail": "https://i.ytimg.com/vi/JKPGUmrHQT0/mqdefault.jpg?v=6b379e39",
-          "status": "upcoming",
-          "scheduledTime": "2027-01-02T03:30:00Z"
-        },
         {
           "id": "Wg5BZ9pUlgU",
           "title": "Hl. Messe - 02. Januar 2027",
@@ -36,24 +27,6 @@
     "non-sspx": {
       "name": "Non-SSPX Latin Mass",
       "videos": [
-        {
-          "id": "E6OKNf5j1o0",
-          "title": "OCTAVE OF CHRISTMAS, 2027",
-          "channel": "National Shrine of Saint Alphonsus Liguori",
-          "channelId": "UCItp3GIpTS67DvqOLuWuWig",
-          "thumbnail": "https://i.ytimg.com/vi/E6OKNf5j1o0/mqdefault.jpg?v=6b1979af",
-          "status": "live",
-          "scheduledTime": null
-        },
-        {
-          "id": "1N1l8HQ0bAs",
-          "title": "First Friday 7 PM Traditional Latin Mass and Benediction 01/01/2027",
-          "channel": "St. Benedict Parish",
-          "channelId": "UCy7sVkgogsfm3tBpWyNHhEQ",
-          "thumbnail": "https://i.ytimg.com/vi/1N1l8HQ0bAs/mqdefault.jpg",
-          "status": "live",
-          "scheduledTime": null
-        },
         {
           "id": "o1ZRr_iIcdc",
           "title": "Saturday",
